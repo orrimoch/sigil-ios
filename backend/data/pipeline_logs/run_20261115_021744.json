@@ -1,0 +1,57 @@
+{
+  "run_id": "20261115_021744",
+  "started_at": "2026-11-15T02:17:44.743622",
+  "completed_at": "2026-11-15T02:33:09.661074",
+  "status": "success",
+  "total_duration_seconds": 924.917452,
+  "steps": [
+    {
+      "name": "stock_universe",
+      "status": "success",
+      "duration_seconds": 241.979949,
+      "records_processed": 912,
+      "error": null,
+      "retries": 0
+    },
+    {
+      "name": "price_data",
+      "status": "success",
+      "duration_seconds": 650.539122,
+      "records_processed": 911,
+      "error": null,
+      "retries": 0
+    },
+    {
+      "name": "fundamental_data",
+      "status": "success",
+      "duration_seconds": 0.885869,
+      "records_processed": 1100,
+      "error": null,
+      "retries": 0
+    },
+    {
+      "name": "news_data",
+      "status": "success",
+      "duration_seconds": 0.366355,
+      "records_processed": 110,
+      "error": null,
+      "retries": 0
+    },
+    {
+      "name": "macro_data",
+      "status": "success",
+      "duration_seconds": 5.292223,
+      "records_processed": 17,
+      "error": null,
+      "retries": 0
+    },
+    {
+      "name": "scoring",
+      "status": "success",
+      "duration_seconds": 25.83696,
+      "records_processed": 1,
+      "error": null,
+      "retries": 0
+    }
+  ]
+}

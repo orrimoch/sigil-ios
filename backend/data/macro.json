@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-08T02:11:16.309015",
+  "updated_at": "2026-11-15T02:32:43.823363",
   "indicators": {
     "fed_funds_rate": {
       "series_id": "FEDFUNDS",
@@ -8,34 +8,34 @@
       "change": 0.13,
       "change_percent": 3.47,
       "date": "2026-10-01",
-      "fetched_at": "2026-11-08T02:11:11.339866"
+      "fetched_at": "2026-11-15T02:32:38.924956"
     },
     "treasury_10y": {
       "series_id": "DGS10",
-      "value": 4.84,
-      "previous": 4.9,
-      "change": -0.06,
-      "change_percent": -1.22,
-      "date": "2026-11-05",
-      "fetched_at": "2026-11-08T02:11:11.395072"
+      "value": 5.1,
+      "previous": 4.98,
+      "change": 0.12,
+      "change_percent": 2.41,
+      "date": "2026-11-12",
+      "fetched_at": "2026-11-15T02:32:38.986053"
     },
     "treasury_2y": {
       "series_id": "DGS2",
-      "value": 4.46,
-      "previous": 4.58,
-      "change": -0.12,
-      "change_percent": -2.62,
-      "date": "2026-11-05",
-      "fetched_at": "2026-11-08T02:11:11.711148"
+      "value": 4.86,
+      "previous": 4.73,
+      "change": 0.13,
+      "change_percent": 2.75,
+      "date": "2026-11-12",
+      "fetched_at": "2026-11-15T02:32:39.349960"
     },
     "cpi_yoy": {
       "series_id": "CPIAUCSL",
-      "value": 336.298,
-      "previous": 334.131,
-      "change": 2.167,
-      "change_percent": 0.65,
-      "date": "2026-09-01",
-      "fetched_at": "2026-11-08T02:11:12.002592"
+      "value": 337.476,
+      "previous": 336.298,
+      "change": 1.178,
+      "change_percent": 0.35,
+      "date": "2026-10-01",
+      "fetched_at": "2026-11-15T02:32:39.798285"
     },
     "core_pce": {
       "series_id": "PCEPILFE",
@@ -44,7 +44,7 @@
       "change": 0.413,
       "change_percent": 0.32,
       "date": "2026-09-01",
-      "fetched_at": "2026-11-08T02:11:12.274524"
+      "fetched_at": "2026-11-15T02:32:40.112055"
     },
     "unemployment_rate": {
       "series_id": "UNRATE",
@@ -53,7 +53,7 @@
       "change": -0.1,
       "change_percent": -2.38,
       "date": "2026-10-01",
-      "fetched_at": "2026-11-08T02:11:12.571389"
+      "fetched_at": "2026-11-15T02:32:40.416024"
     },
     "nonfarm_payrolls": {
       "series_id": "PAYEMS",
@@ -62,16 +62,16 @@
       "change": 165.0,
       "change_percent": 0.1,
       "date": "2026-10-01",
-      "fetched_at": "2026-11-08T02:11:12.893977"
+      "fetched_at": "2026-11-15T02:32:40.797433"
     },
     "initial_claims": {
       "series_id": "ICSA",
-      "value": 189000.0,
-      "previous": 195000.0,
-      "change": -6000.0,
-      "change_percent": -3.08,
-      "date": "2026-10-31",
-      "fetched_at": "2026-11-08T02:11:13.187042"
+      "value": 200000.0,
+      "previous": 191000.0,
+      "change": 9000.0,
+      "change_percent": 4.71,
+      "date": "2026-11-07",
+      "fetched_at": "2026-11-15T02:32:41.219410"
     },
     "gdp": {
       "series_id": "GDP",
@@ -80,7 +80,7 @@
       "change": 447.006,
       "change_percent": 1.37,
       "date": "2026-07-01",
-      "fetched_at": "2026-11-08T02:11:13.556857"
+      "fetched_at": "2026-11-15T02:32:41.508651"
     },
     "gdp_growth": {
       "series_id": "A191RL1Q225SBEA",
@@ -89,7 +89,7 @@
       "change": 1.2,
       "change_percent": 54.55,
       "date": "2026-07-01",
-      "fetched_at": "2026-11-08T02:11:13.921572"
+      "fetched_at": "2026-11-15T02:32:41.855890"
     },
     "industrial_production": {
       "series_id": "INDPRO",
@@ -98,7 +98,7 @@
       "change": 0.6842,
       "change_percent": 0.66,
       "date": "2026-09-01",
-      "fetched_at": "2026-11-08T02:11:14.216835"
+      "fetched_at": "2026-11-15T02:32:42.218697"
     },
     "consumer_sentiment": {
       "series_id": "UMCSENT",
@@ -107,7 +107,7 @@
       "change": -3.6,
       "change_percent": -6.96,
       "date": "2026-09-01",
-      "fetched_at": "2026-11-08T02:11:14.504818"
+      "fetched_at": "2026-11-15T02:32:42.593987"
     },
     "retail_sales": {
       "series_id": "RSXFS",
@@ -116,7 +116,7 @@
       "change": 4675.0,
       "change_percent": 0.72,
       "date": "2026-09-01",
-      "fetched_at": "2026-11-08T02:11:14.882335"
+      "fetched_at": "2026-11-15T02:32:42.942485"
     },
     "housing_starts": {
       "series_id": "HOUST",
@@ -125,34 +125,34 @@
       "change": -67.0,
       "change_percent": -5.2,
       "date": "2026-09-01",
-      "fetched_at": "2026-11-08T02:11:15.344230"
+      "fetched_at": "2026-11-15T02:32:43.258708"
     },
     "existing_home_sales": {
       "series_id": "EXHOSLUSM495S",
-      "value": 3990000.0,
-      "previous": 3930000.0,
-      "change": 60000.0,
-      "change_percent": 1.53,
-      "date": "2026-09-01",
-      "fetched_at": "2026-11-08T02:11:15.717614"
+      "value": 3750000.0,
+      "previous": 3970000.0,
+      "change": -220000.0,
+      "change_percent": -5.54,
+      "date": "2026-10-01",
+      "fetched_at": "2026-11-15T02:32:43.570411"
     },
     "vix": {
       "series_id": "VIXCLS",
-      "value": 28.18,
-      "previous": 16.61,
-      "change": 11.57,
-      "change_percent": 69.66,
-      "date": "2026-11-05",
-      "fetched_at": "2026-11-08T02:11:16.022539"
+      "value": 18.7,
+      "previous": 17.49,
+      "change": 1.21,
+      "change_percent": 6.92,
+      "date": "2026-11-12",
+      "fetched_at": "2026-11-15T02:32:43.619667"
     },
     "sp500": {
       "series_id": "SP500",
-      "value": 7353.73,
-      "previous": 7688.62,
-      "change": -334.89,
-      "change_percent": -4.36,
-      "date": "2026-11-05",
-      "fetched_at": "2026-11-08T02:11:16.308782"
+      "value": 7561.67,
+      "previous": 7592.4,
+      "change": -30.73,
+      "change_percent": -0.4,
+      "date": "2026-11-13",
+      "fetched_at": "2026-11-15T02:32:43.823141"
     }
   }
 }
