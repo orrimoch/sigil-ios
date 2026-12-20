@@ -1,6 +1,15 @@
 {
   "AAPL": [
     {
+      "date": "2026-12-20",
+      "total_score": 17.23,
+      "signal": "SELL",
+      "fundamental_score": 11.93,
+      "sentiment_score": 5.68,
+      "technical_score": 48.88,
+      "macro_score": 17.59
+    },
+    {
       "date": "2026-12-13",
       "total_score": 36.18,
       "signal": "SELL",
@@ -642,6 +651,15 @@
   ],
   "NVDA": [
     {
+      "date": "2026-12-20",
+      "total_score": 5,
+      "signal": "SELL",
+      "fundamental_score": 0.0,
+      "sentiment_score": 1.89,
+      "technical_score": 1.43,
+      "macro_score": 17.38
+    },
+    {
       "date": "2026-12-13",
       "total_score": 44.43,
       "signal": "HOLD",
@@ -1273,6 +1291,15 @@
     }
   ],
   "GOOG": [
+    {
+      "date": "2026-12-20",
+      "total_score": 13.07,
+      "signal": "SELL",
+      "fundamental_score": 6.06,
+      "sentiment_score": 5.14,
+      "technical_score": 4.7,
+      "macro_score": 53.17
+    },
     {
       "date": "2026-12-13",
       "total_score": 29.68,
@@ -1906,6 +1933,15 @@
   ],
   "GOOGL": [
     {
+      "date": "2026-12-20",
+      "total_score": 13.33,
+      "signal": "SELL",
+      "fundamental_score": 5.97,
+      "sentiment_score": 5.41,
+      "technical_score": 5.52,
+      "macro_score": 53.37
+    },
+    {
       "date": "2026-12-13",
       "total_score": 29.89,
       "signal": "SELL",
@@ -2537,6 +2573,15 @@
     }
   ],
   "MSFT": [
+    {
+      "date": "2026-12-20",
+      "total_score": 38.03,
+      "signal": "SELL",
+      "fundamental_score": 4.25,
+      "sentiment_score": 100.0,
+      "technical_score": 42.54,
+      "macro_score": 17.18
+    },
     {
       "date": "2026-12-13",
       "total_score": 27.11,
@@ -3178,6 +3223,15 @@
     }
   ],
   "AMZN": [
+    {
+      "date": "2026-12-20",
+      "total_score": 44.63,
+      "signal": "HOLD",
+      "fundamental_score": 24.95,
+      "sentiment_score": 1.08,
+      "technical_score": 78.12,
+      "macro_score": 100.0
+    },
     {
       "date": "2026-12-13",
       "total_score": 30.29,
@@ -4443,6 +4497,15 @@
   ],
   "META": [
     {
+      "date": "2026-12-20",
+      "total_score": 56.19,
+      "signal": "HOLD",
+      "fundamental_score": 5.24,
+      "sentiment_score": 99.46,
+      "technical_score": 91.0,
+      "macro_score": 52.97
+    },
+    {
       "date": "2026-12-13",
       "total_score": 14.2,
       "signal": "SELL",
@@ -5074,6 +5137,15 @@
     }
   ],
   "TSLA": [
+    {
+      "date": "2026-12-20",
+      "total_score": 93.85,
+      "signal": "BUY",
+      "fundamental_score": 97.65,
+      "sentiment_score": 99.19,
+      "technical_score": 59.71,
+      "macro_score": 99.8
+    },
     {
       "date": "2026-12-13",
       "total_score": 74.29,
@@ -5707,6 +5779,15 @@
   ],
   "AVGO": [
     {
+      "date": "2026-12-20",
+      "total_score": 36.38,
+      "signal": "SELL",
+      "fundamental_score": 2.71,
+      "sentiment_score": 99.73,
+      "technical_score": 38.04,
+      "macro_score": 16.97
+    },
+    {
       "date": "2026-12-13",
       "total_score": 54.55,
       "signal": "HOLD",
@@ -6338,6 +6419,15 @@
     }
   ],
   "BRK-B": [
+    {
+      "date": "2026-12-20",
+      "total_score": 67.6,
+      "signal": "HOLD",
+      "fundamental_score": 51.45,
+      "sentiment_score": 50.0,
+      "technical_score": 78.94,
+      "macro_score": 99.59
+    },
     {
       "date": "2026-12-13",
       "total_score": 66.28,
@@ -6971,6 +7061,15 @@
   ],
   "WMT": [
     {
+      "date": "2026-12-20",
+      "total_score": 86.28,
+      "signal": "BUY",
+      "fundamental_score": 65.1,
+      "sentiment_score": 98.65,
+      "technical_score": 82.21,
+      "macro_score": 99.39
+    },
+    {
       "date": "2026-12-13",
       "total_score": 58.11,
       "signal": "HOLD",
@@ -7603,6 +7702,15 @@
   ],
   "LLY": [
     {
+      "date": "2026-12-20",
+      "total_score": 49.17,
+      "signal": "HOLD",
+      "fundamental_score": 1.27,
+      "sentiment_score": 98.92,
+      "technical_score": 53.58,
+      "macro_score": 65.03
+    },
+    {
       "date": "2026-12-13",
       "total_score": 31.16,
       "signal": "SELL",
@@ -8225,6 +8333,15 @@
     }
   ],
   "JPM": [
+    {
+      "date": "2026-12-20",
+      "total_score": 65.37,
+      "signal": "HOLD",
+      "fundamental_score": 81.56,
+      "sentiment_score": 50.0,
+      "technical_score": 19.02,
+      "macro_score": 99.18
+    },
     {
       "date": "2026-12-13",
       "total_score": 67.43,
@@ -8849,6 +8966,15 @@
   ],
   "XOM": [
     {
+      "date": "2026-12-20",
+      "total_score": 61.31,
+      "signal": "HOLD",
+      "fundamental_score": 94.85,
+      "sentiment_score": 50.0,
+      "technical_score": 35.79,
+      "macro_score": 37.22
+    },
+    {
       "date": "2026-12-13",
       "total_score": 79.28,
       "signal": "BUY",
@@ -9471,6 +9597,15 @@
     }
   ],
   "V": [
+    {
+      "date": "2026-12-20",
+      "total_score": 52.5,
+      "signal": "HOLD",
+      "fundamental_score": 6.24,
+      "sentiment_score": 50.0,
+      "technical_score": 87.73,
+      "macro_score": 98.98
+    },
     {
       "date": "2026-12-13",
       "total_score": 49.23,
@@ -10103,6 +10238,15 @@
     }
   ],
   "JNJ": [
+    {
+      "date": "2026-12-20",
+      "total_score": 66.29,
+      "signal": "HOLD",
+      "fundamental_score": 32.46,
+      "sentiment_score": 97.84,
+      "technical_score": 80.98,
+      "macro_score": 64.83
+    },
     {
       "date": "2026-12-13",
       "total_score": 59.02,
@@ -11368,6 +11512,15 @@
   ],
   "MU": [
     {
+      "date": "2026-12-20",
+      "total_score": 47.02,
+      "signal": "HOLD",
+      "fundamental_score": 0.45,
+      "sentiment_score": 98.38,
+      "technical_score": 93.87,
+      "macro_score": 16.77
+    },
+    {
       "date": "2026-12-13",
       "total_score": 58.8,
       "signal": "HOLD",
@@ -11981,6 +12134,15 @@
     }
   ],
   "MA": [
+    {
+      "date": "2026-12-20",
+      "total_score": 51.82,
+      "signal": "HOLD",
+      "fundamental_score": 6.87,
+      "sentiment_score": 50.0,
+      "technical_score": 83.64,
+      "macro_score": 98.77
+    },
     {
       "date": "2026-12-13",
       "total_score": 54.66,
@@ -12614,6 +12776,15 @@
   ],
   "ORCL": [
     {
+      "date": "2026-12-20",
+      "total_score": 32.55,
+      "signal": "SELL",
+      "fundamental_score": 6.33,
+      "sentiment_score": 95.95,
+      "technical_score": 19.63,
+      "macro_score": 15.75
+    },
+    {
       "date": "2026-12-13",
       "total_score": 45.43,
       "signal": "HOLD",
@@ -13245,6 +13416,15 @@
     }
   ],
   "COST": [
+    {
+      "date": "2026-12-20",
+      "total_score": 55.43,
+      "signal": "HOLD",
+      "fundamental_score": 56.87,
+      "sentiment_score": 4.86,
+      "technical_score": 69.73,
+      "macro_score": 98.57
+    },
     {
       "date": "2026-12-13",
       "total_score": 56.41,
@@ -13878,6 +14058,15 @@
   ],
   "ABBV": [
     {
+      "date": "2026-12-20",
+      "total_score": 72.09,
+      "signal": "BUY",
+      "fundamental_score": 59.04,
+      "sentiment_score": 97.3,
+      "technical_score": 62.58,
+      "macro_score": 64.62
+    },
+    {
       "date": "2026-12-13",
       "total_score": 75.6,
       "signal": "BUY",
@@ -14510,6 +14699,15 @@
   ],
   "HD": [
     {
+      "date": "2026-12-20",
+      "total_score": 91.58,
+      "signal": "BUY",
+      "fundamental_score": 86.17,
+      "sentiment_score": 95.14,
+      "technical_score": 76.07,
+      "macro_score": 97.96
+    },
+    {
       "date": "2026-12-13",
       "total_score": 79.21,
       "signal": "BUY",
@@ -15123,6 +15321,15 @@
     }
   ],
   "BAC": [
+    {
+      "date": "2026-12-20",
+      "total_score": 44.22,
+      "signal": "HOLD",
+      "fundamental_score": 33.0,
+      "sentiment_score": 50.0,
+      "technical_score": 3.27,
+      "macro_score": 97.75
+    },
     {
       "date": "2026-12-13",
       "total_score": 44.64,
@@ -15746,6 +15953,15 @@
     }
   ],
   "PG": [
+    {
+      "date": "2026-12-20",
+      "total_score": 87.5,
+      "signal": "BUY",
+      "fundamental_score": 67.72,
+      "sentiment_score": 96.76,
+      "technical_score": 86.71,
+      "macro_score": 98.36
+    },
     {
       "date": "2026-12-13",
       "total_score": 63.32,
@@ -17002,6 +17218,15 @@
   ],
   "CVX": [
     {
+      "date": "2026-12-20",
+      "total_score": 64.3,
+      "signal": "HOLD",
+      "fundamental_score": 92.95,
+      "sentiment_score": 50.0,
+      "technical_score": 53.37,
+      "macro_score": 37.01
+    },
+    {
       "date": "2026-12-13",
       "total_score": 81.43,
       "signal": "BUY",
@@ -17634,6 +17859,15 @@
   ],
   "CAT": [
     {
+      "date": "2026-12-20",
+      "total_score": 42.71,
+      "signal": "HOLD",
+      "fundamental_score": 35.17,
+      "sentiment_score": 92.97,
+      "technical_score": 3.89,
+      "macro_score": 32.52
+    },
+    {
       "date": "2026-12-13",
       "total_score": 52.67,
       "signal": "HOLD",
@@ -18256,6 +18490,15 @@
     }
   ],
   "KO": [
+    {
+      "date": "2026-12-20",
+      "total_score": 65.96,
+      "signal": "HOLD",
+      "fundamental_score": 25.41,
+      "sentiment_score": 96.49,
+      "technical_score": 60.12,
+      "macro_score": 98.16
+    },
     {
       "date": "2026-12-13",
       "total_score": 45.26,
@@ -18889,6 +19132,15 @@
   ],
   "AMD": [
     {
+      "date": "2026-12-20",
+      "total_score": 50.72,
+      "signal": "HOLD",
+      "fundamental_score": 8.68,
+      "sentiment_score": 98.11,
+      "technical_score": 97.34,
+      "macro_score": 16.56
+    },
+    {
       "date": "2026-12-13",
       "total_score": 56.4,
       "signal": "HOLD",
@@ -19511,6 +19763,15 @@
     }
   ],
   "GE": [
+    {
+      "date": "2026-12-20",
+      "total_score": 47.07,
+      "signal": "HOLD",
+      "fundamental_score": 15.01,
+      "sentiment_score": 95.68,
+      "technical_score": 55.83,
+      "macro_score": 32.92
+    },
     {
       "date": "2026-12-13",
       "total_score": 55.31,
@@ -20152,6 +20413,15 @@
     }
   ],
   "NFLX": [
+    {
+      "date": "2026-12-20",
+      "total_score": 37.08,
+      "signal": "SELL",
+      "fundamental_score": 6.96,
+      "sentiment_score": 92.16,
+      "technical_score": 7.57,
+      "macro_score": 52.76
+    },
     {
       "date": "2026-12-13",
       "total_score": 27.21,
@@ -22672,6 +22942,15 @@
   ],
   "PLTR": [
     {
+      "date": "2026-12-20",
+      "total_score": 42.15,
+      "signal": "HOLD",
+      "fundamental_score": 0.36,
+      "sentiment_score": 97.03,
+      "technical_score": 73.42,
+      "macro_score": 16.16
+    },
+    {
       "date": "2026-12-13",
       "total_score": 53.83,
       "signal": "HOLD",
@@ -23303,6 +23582,15 @@
     }
   ],
   "CSCO": [
+    {
+      "date": "2026-12-20",
+      "total_score": 52.22,
+      "signal": "HOLD",
+      "fundamental_score": 31.56,
+      "sentiment_score": 97.57,
+      "technical_score": 65.24,
+      "macro_score": 16.36
+    },
     {
       "date": "2026-12-13",
       "total_score": 66.39,
@@ -23936,6 +24224,15 @@
   ],
   "MRK": [
     {
+      "date": "2026-12-20",
+      "total_score": 51.42,
+      "signal": "HOLD",
+      "fundamental_score": 10.76,
+      "sentiment_score": 95.41,
+      "technical_score": 52.56,
+      "macro_score": 64.42
+    },
+    {
       "date": "2026-12-13",
       "total_score": 55.44,
       "signal": "HOLD",
@@ -24549,6 +24846,15 @@
     }
   ],
   "LRCX": [
+    {
+      "date": "2026-12-20",
+      "total_score": 26.76,
+      "signal": "SELL",
+      "fundamental_score": 3.62,
+      "sentiment_score": 91.89,
+      "technical_score": 3.68,
+      "macro_score": 14.31
+    },
     {
       "date": "2026-12-13",
       "total_score": 44.02,
@@ -25814,6 +26120,15 @@
   ],
   "PM": [
     {
+      "date": "2026-12-20",
+      "total_score": 44.94,
+      "signal": "HOLD",
+      "fundamental_score": 49.46,
+      "sentiment_score": 4.59,
+      "technical_score": 34.76,
+      "macro_score": 97.55
+    },
+    {
       "date": "2026-12-13",
       "total_score": 34.69,
       "signal": "SELL",
@@ -26445,6 +26760,15 @@
     }
   ],
   "AMAT": [
+    {
+      "date": "2026-12-20",
+      "total_score": 37.32,
+      "signal": "SELL",
+      "fundamental_score": 29.75,
+      "sentiment_score": 92.7,
+      "technical_score": 6.34,
+      "macro_score": 14.52
+    },
     {
       "date": "2026-12-13",
       "total_score": 54.58,
@@ -27078,6 +27402,15 @@
   ],
   "GS": [
     {
+      "date": "2026-12-20",
+      "total_score": 40.17,
+      "signal": "HOLD",
+      "fundamental_score": 18.35,
+      "sentiment_score": 50.0,
+      "technical_score": 10.43,
+      "macro_score": 97.14
+    },
+    {
       "date": "2026-12-13",
       "total_score": 39.77,
       "signal": "SELL",
@@ -27700,6 +28033,15 @@
     }
   ],
   "WFC": [
+    {
+      "date": "2026-12-20",
+      "total_score": 54.75,
+      "signal": "HOLD",
+      "fundamental_score": 57.87,
+      "sentiment_score": 50.0,
+      "technical_score": 10.02,
+      "macro_score": 96.93
+    },
     {
       "date": "2026-12-13",
       "total_score": 56.5,
@@ -28333,6 +28675,15 @@
   ],
   "MS": [
     {
+      "date": "2026-12-20",
+      "total_score": 46.76,
+      "signal": "HOLD",
+      "fundamental_score": 38.16,
+      "sentiment_score": 50.0,
+      "technical_score": 6.54,
+      "macro_score": 97.34
+    },
+    {
       "date": "2026-12-13",
       "total_score": 46.72,
       "signal": "HOLD",
@@ -28964,6 +29315,15 @@
     }
   ],
   "RTX": [
+    {
+      "date": "2026-12-20",
+      "total_score": 65.17,
+      "signal": "HOLD",
+      "fundamental_score": 54.25,
+      "sentiment_score": 94.05,
+      "technical_score": 74.44,
+      "macro_score": 32.72
+    },
     {
       "date": "2026-12-13",
       "total_score": 70.08,
@@ -29597,6 +29957,15 @@
   ],
   "UNH": [
     {
+      "date": "2026-12-20",
+      "total_score": 77.54,
+      "signal": "BUY",
+      "fundamental_score": 96.93,
+      "sentiment_score": 94.86,
+      "technical_score": 25.36,
+      "macro_score": 64.21
+    },
+    {
       "date": "2026-12-13",
       "total_score": 77.74,
       "signal": "BUY",
@@ -30229,6 +30598,15 @@
   ],
   "TMUS": [
     {
+      "date": "2026-12-20",
+      "total_score": 60.1,
+      "signal": "HOLD",
+      "fundamental_score": 63.74,
+      "sentiment_score": 88.38,
+      "technical_score": 21.68,
+      "macro_score": 52.15
+    },
+    {
       "date": "2026-12-13",
       "total_score": 47.83,
       "signal": "HOLD",
@@ -30860,6 +31238,15 @@
     }
   ],
   "IBM": [
+    {
+      "date": "2026-12-20",
+      "total_score": 49.4,
+      "signal": "HOLD",
+      "fundamental_score": 14.47,
+      "sentiment_score": 93.24,
+      "technical_score": 88.96,
+      "macro_score": 14.72
+    },
     {
       "date": "2026-12-13",
       "total_score": 58.74,
@@ -32757,6 +33144,15 @@
   ],
   "MCD": [
     {
+      "date": "2026-12-20",
+      "total_score": 81.86,
+      "signal": "BUY",
+      "fundamental_score": 73.87,
+      "sentiment_score": 90.54,
+      "technical_score": 59.3,
+      "macro_score": 96.32
+    },
+    {
       "date": "2026-12-13",
       "total_score": 71.23,
       "signal": "BUY",
@@ -33370,6 +33766,15 @@
     }
   ],
   "INTC": [
+    {
+      "date": "2026-12-20",
+      "total_score": 29.93,
+      "signal": "SELL",
+      "fundamental_score": 74.14,
+      "sentiment_score": 2.97,
+      "technical_score": 5.11,
+      "macro_score": 15.54
+    },
     {
       "date": "2026-12-13",
       "total_score": 46.61,
@@ -34003,6 +34408,15 @@
   ],
   "AXP": [
     {
+      "date": "2026-12-20",
+      "total_score": 41.9,
+      "signal": "HOLD",
+      "fundamental_score": 24.77,
+      "sentiment_score": 50.0,
+      "technical_score": 7.98,
+      "macro_score": 96.52
+    },
+    {
       "date": "2026-12-13",
       "total_score": 42.77,
       "signal": "HOLD",
@@ -34635,6 +35049,15 @@
   ],
   "PEP": [
     {
+      "date": "2026-12-20",
+      "total_score": 76.71,
+      "signal": "BUY",
+      "fundamental_score": 78.21,
+      "sentiment_score": 89.46,
+      "technical_score": 29.04,
+      "macro_score": 96.11
+    },
+    {
       "date": "2026-12-13",
       "total_score": 50.0,
       "signal": "HOLD",
@@ -35266,6 +35689,15 @@
     }
   ],
   "LIN": [
+    {
+      "date": "2026-12-20",
+      "total_score": 69.64,
+      "signal": "HOLD",
+      "fundamental_score": 39.24,
+      "sentiment_score": 91.62,
+      "technical_score": 60.74,
+      "macro_score": 96.73
+    },
     {
       "date": "2026-12-13",
       "total_score": 47.29,
@@ -37795,6 +38227,15 @@
   ],
   "GEV": [
     {
+      "date": "2026-12-20",
+      "total_score": 42.07,
+      "signal": "HOLD",
+      "fundamental_score": 20.07,
+      "sentiment_score": 91.08,
+      "technical_score": 29.86,
+      "macro_score": 32.31
+    },
+    {
       "date": "2026-12-13",
       "total_score": 47.31,
       "signal": "HOLD",
@@ -38426,6 +38867,15 @@
     }
   ],
   "VZ": [
+    {
+      "date": "2026-12-20",
+      "total_score": 88.13,
+      "signal": "BUY",
+      "fundamental_score": 96.47,
+      "sentiment_score": 90.81,
+      "technical_score": 92.84,
+      "macro_score": 52.35
+    },
     {
       "date": "2026-12-13",
       "total_score": 72.4,
@@ -39059,6 +39509,15 @@
   ],
   "TXN": [
     {
+      "date": "2026-12-20",
+      "total_score": 51.41,
+      "signal": "HOLD",
+      "fundamental_score": 18.17,
+      "sentiment_score": 94.32,
+      "technical_score": 90.18,
+      "macro_score": 15.13
+    },
+    {
       "date": "2026-12-13",
       "total_score": 63.03,
       "signal": "HOLD",
@@ -39690,6 +40149,15 @@
     }
   ],
   "T": [
+    {
+      "date": "2026-12-20",
+      "total_score": 48.23,
+      "signal": "HOLD",
+      "fundamental_score": 83.45,
+      "sentiment_score": 4.05,
+      "technical_score": 37.22,
+      "macro_score": 51.74
+    },
     {
       "date": "2026-12-13",
       "total_score": 60.78,
@@ -40323,6 +40791,15 @@
   ],
   "AMGN": [
     {
+      "date": "2026-12-20",
+      "total_score": 61.04,
+      "signal": "HOLD",
+      "fundamental_score": 14.29,
+      "sentiment_score": 92.43,
+      "technical_score": 95.91,
+      "macro_score": 63.8
+    },
+    {
       "date": "2026-12-13",
       "total_score": 60.35,
       "signal": "HOLD",
@@ -40955,6 +41432,15 @@
   ],
   "C": [
     {
+      "date": "2026-12-20",
+      "total_score": 57.66,
+      "signal": "HOLD",
+      "fundamental_score": 69.98,
+      "sentiment_score": 50.0,
+      "technical_score": 3.48,
+      "macro_score": 95.91
+    },
+    {
       "date": "2026-12-13",
       "total_score": 56.99,
       "signal": "HOLD",
@@ -41586,6 +42072,15 @@
     }
   ],
   "ABT": [
+    {
+      "date": "2026-12-20",
+      "total_score": 75.76,
+      "signal": "BUY",
+      "fundamental_score": 82.28,
+      "sentiment_score": 89.19,
+      "technical_score": 50.51,
+      "macro_score": 63.39
+    },
     {
       "date": "2026-12-13",
       "total_score": 75.94,
@@ -42851,6 +43346,15 @@
   ],
   "NEE": [
     {
+      "date": "2026-12-20",
+      "total_score": 43.69,
+      "signal": "HOLD",
+      "fundamental_score": 25.14,
+      "sentiment_score": 88.11,
+      "technical_score": 15.95,
+      "macro_score": 48.67
+    },
+    {
       "date": "2026-12-13",
       "total_score": 44.93,
       "signal": "HOLD",
@@ -43482,6 +43986,15 @@
     }
   ],
   "KLAC": [
+    {
+      "date": "2026-12-20",
+      "total_score": 31.99,
+      "signal": "SELL",
+      "fundamental_score": 7.59,
+      "sentiment_score": 90.27,
+      "technical_score": 23.72,
+      "macro_score": 13.91
+    },
     {
       "date": "2026-12-13",
       "total_score": 47.62,
@@ -44115,6 +44628,15 @@
   ],
   "GILD": [
     {
+      "date": "2026-12-20",
+      "total_score": 58.7,
+      "signal": "HOLD",
+      "fundamental_score": 10.67,
+      "sentiment_score": 90.0,
+      "technical_score": 94.48,
+      "macro_score": 63.6
+    },
+    {
       "date": "2026-12-13",
       "total_score": 56.58,
       "signal": "HOLD",
@@ -44747,6 +45269,15 @@
   ],
   "BA": [
     {
+      "date": "2026-12-20",
+      "total_score": 47.61,
+      "signal": "HOLD",
+      "fundamental_score": 57.59,
+      "sentiment_score": 83.24,
+      "technical_score": 1.02,
+      "macro_score": 31.29
+    },
+    {
       "date": "2026-12-13",
       "total_score": 59.6,
       "signal": "HOLD",
@@ -45378,6 +45909,15 @@
     }
   ],
   "TMO": [
+    {
+      "date": "2026-12-20",
+      "total_score": 71.2,
+      "signal": "BUY",
+      "fundamental_score": 40.96,
+      "sentiment_score": 93.78,
+      "technical_score": 95.09,
+      "macro_score": 64.01
+    },
     {
       "date": "2026-12-13",
       "total_score": 64.97,
@@ -46634,6 +47174,15 @@
   ],
   "DIS": [
     {
+      "date": "2026-12-20",
+      "total_score": 59.74,
+      "signal": "HOLD",
+      "fundamental_score": 83.54,
+      "sentiment_score": 4.32,
+      "technical_score": 89.98,
+      "macro_score": 52.56
+    },
+    {
       "date": "2026-12-13",
       "total_score": 66.56,
       "signal": "HOLD",
@@ -47257,6 +47806,15 @@
   ],
   "CRM": [
     {
+      "date": "2026-12-20",
+      "total_score": 36.94,
+      "signal": "SELL",
+      "fundamental_score": 17.09,
+      "sentiment_score": 83.51,
+      "technical_score": 40.7,
+      "macro_score": 12.07
+    },
+    {
       "date": "2026-12-13",
       "total_score": 48.81,
       "signal": "HOLD",
@@ -47870,6 +48428,15 @@
     }
   ],
   "APH": [
+    {
+      "date": "2026-12-20",
+      "total_score": 39.84,
+      "signal": "SELL",
+      "fundamental_score": 4.07,
+      "sentiment_score": 89.73,
+      "technical_score": 67.69,
+      "macro_score": 13.7
+    },
     {
       "date": "2026-12-13",
       "total_score": 52.52,
@@ -48493,6 +49060,15 @@
     }
   ],
   "ANET": [
+    {
+      "date": "2026-12-20",
+      "total_score": 51.43,
+      "signal": "HOLD",
+      "fundamental_score": 26.31,
+      "sentiment_score": 94.59,
+      "technical_score": 75.46,
+      "macro_score": 15.34
+    },
     {
       "date": "2026-12-13",
       "total_score": 69.6,
@@ -49758,6 +50334,15 @@
   ],
   "ISRG": [
     {
+      "date": "2026-12-20",
+      "total_score": 48.47,
+      "signal": "HOLD",
+      "fundamental_score": 25.95,
+      "sentiment_score": 85.95,
+      "technical_score": 25.56,
+      "macro_score": 62.78
+    },
+    {
       "date": "2026-12-13",
       "total_score": 50.34,
       "signal": "HOLD",
@@ -50390,6 +50975,15 @@
   ],
   "TJX": [
     {
+      "date": "2026-12-20",
+      "total_score": 66.07,
+      "signal": "HOLD",
+      "fundamental_score": 53.44,
+      "sentiment_score": 86.49,
+      "technical_score": 26.99,
+      "macro_score": 95.3
+    },
+    {
       "date": "2026-12-13",
       "total_score": 51.9,
       "signal": "HOLD",
@@ -51021,6 +51615,15 @@
     }
   ],
   "SCHW": [
+    {
+      "date": "2026-12-20",
+      "total_score": 42.49,
+      "signal": "HOLD",
+      "fundamental_score": 16.64,
+      "sentiment_score": 50.0,
+      "technical_score": 25.97,
+      "macro_score": 95.5
+    },
     {
       "date": "2026-12-13",
       "total_score": 40.13,
@@ -52286,6 +52889,15 @@
   ],
   "BLK": [
     {
+      "date": "2026-12-20",
+      "total_score": 55.44,
+      "signal": "HOLD",
+      "fundamental_score": 40.78,
+      "sentiment_score": 50.0,
+      "technical_score": 44.38,
+      "macro_score": 95.71
+    },
+    {
       "date": "2026-12-13",
       "total_score": 56.26,
       "signal": "HOLD",
@@ -52908,6 +53520,15 @@
     }
   ],
   "ADI": [
+    {
+      "date": "2026-12-20",
+      "total_score": 33.57,
+      "signal": "SELL",
+      "fundamental_score": 4.7,
+      "sentiment_score": 88.65,
+      "technical_score": 38.85,
+      "macro_score": 13.29
+    },
     {
       "date": "2026-12-13",
       "total_score": 50.34,
@@ -54787,6 +55408,15 @@
   ],
   "DE": [
     {
+      "date": "2026-12-20",
+      "total_score": 59.91,
+      "signal": "HOLD",
+      "fundamental_score": 61.03,
+      "sentiment_score": 87.84,
+      "technical_score": 46.22,
+      "macro_score": 32.11
+    },
+    {
       "date": "2026-12-13",
       "total_score": 51.28,
       "signal": "HOLD",
@@ -56051,6 +56681,15 @@
   ],
   "HON": [
     {
+      "date": "2026-12-20",
+      "total_score": 66.21,
+      "signal": "HOLD",
+      "fundamental_score": 92.13,
+      "sentiment_score": 67.84,
+      "technical_score": 50.72,
+      "macro_score": 27.81
+    },
+    {
       "date": "2026-12-13",
       "total_score": 81.03,
       "signal": "BUY",
@@ -56682,6 +57321,15 @@
     }
   ],
   "LOW": [
+    {
+      "date": "2026-12-20",
+      "total_score": 87.55,
+      "signal": "BUY",
+      "fundamental_score": 78.39,
+      "sentiment_score": 82.7,
+      "technical_score": 90.39,
+      "macro_score": 93.87
+    },
     {
       "date": "2026-12-13",
       "total_score": 49.06,
@@ -57929,6 +58577,15 @@
   ],
   "BX": [
     {
+      "date": "2026-12-20",
+      "total_score": 32.85,
+      "signal": "SELL",
+      "fundamental_score": 2.44,
+      "sentiment_score": 50.0,
+      "technical_score": 5.93,
+      "macro_score": 95.09
+    },
+    {
       "date": "2026-12-13",
       "total_score": 34.23,
       "signal": "SELL",
@@ -58560,6 +59217,15 @@
     }
   ],
   "PFE": [
+    {
+      "date": "2026-12-20",
+      "total_score": 75.56,
+      "signal": "BUY",
+      "fundamental_score": 81.65,
+      "sentiment_score": 86.22,
+      "technical_score": 54.81,
+      "macro_score": 62.99
+    },
     {
       "date": "2026-12-13",
       "total_score": 76.7,
@@ -59816,6 +60482,15 @@
   ],
   "UNP": [
     {
+      "date": "2026-12-20",
+      "total_score": 56.64,
+      "signal": "HOLD",
+      "fundamental_score": 53.16,
+      "sentiment_score": 87.57,
+      "technical_score": 45.19,
+      "macro_score": 31.9
+    },
+    {
       "date": "2026-12-13",
       "total_score": 70.46,
       "signal": "BUY",
@@ -60447,6 +61122,15 @@
     }
   ],
   "ETN": [
+    {
+      "date": "2026-12-20",
+      "total_score": 41.04,
+      "signal": "HOLD",
+      "fundamental_score": 32.37,
+      "sentiment_score": 84.05,
+      "technical_score": 13.09,
+      "macro_score": 31.49
+    },
     {
       "date": "2026-12-13",
       "total_score": 51.37,
@@ -61703,6 +62387,15 @@
   ],
   "LMT": [
     {
+      "date": "2026-12-20",
+      "total_score": 51.88,
+      "signal": "HOLD",
+      "fundamental_score": 19.89,
+      "sentiment_score": 85.14,
+      "technical_score": 84.25,
+      "macro_score": 31.7
+    },
+    {
       "date": "2026-12-13",
       "total_score": 58.16,
       "signal": "HOLD",
@@ -62335,6 +63028,15 @@
   ],
   "QCOM": [
     {
+      "date": "2026-12-20",
+      "total_score": 37.24,
+      "signal": "SELL",
+      "fundamental_score": 23.96,
+      "sentiment_score": 88.92,
+      "technical_score": 21.88,
+      "macro_score": 13.5
+    },
+    {
       "date": "2026-12-13",
       "total_score": 52.13,
       "signal": "HOLD",
@@ -62966,6 +63668,15 @@
     }
   ],
   "DHR": [
+    {
+      "date": "2026-12-20",
+      "total_score": 69.69,
+      "signal": "HOLD",
+      "fundamental_score": 49.01,
+      "sentiment_score": 87.3,
+      "technical_score": 82.82,
+      "macro_score": 63.19
+    },
     {
       "date": "2026-12-13",
       "total_score": 64.58,
@@ -64231,6 +64942,15 @@
   ],
   "WELL": [
     {
+      "date": "2026-12-20",
+      "total_score": 59.66,
+      "signal": "HOLD",
+      "fundamental_score": 51.27,
+      "sentiment_score": 50.0,
+      "technical_score": 92.64,
+      "macro_score": 48.88
+    },
+    {
       "date": "2026-12-13",
       "total_score": 58.95,
       "signal": "HOLD",
@@ -64862,6 +65582,15 @@
     }
   ],
   "UBER": [
+    {
+      "date": "2026-12-20",
+      "total_score": 28.24,
+      "signal": "SELL",
+      "fundamental_score": 3.44,
+      "sentiment_score": 82.16,
+      "technical_score": 25.77,
+      "macro_score": 11.66
+    },
     {
       "date": "2026-12-13",
       "total_score": 41.59,
@@ -66127,6 +66856,15 @@
   ],
   "SYK": [
     {
+      "date": "2026-12-20",
+      "total_score": 44.11,
+      "signal": "HOLD",
+      "fundamental_score": 10.85,
+      "sentiment_score": 80.54,
+      "technical_score": 39.26,
+      "macro_score": 61.76
+    },
+    {
       "date": "2026-12-13",
       "total_score": 40.38,
       "signal": "HOLD",
@@ -66758,6 +67496,15 @@
     }
   ],
   "ACN": [
+    {
+      "date": "2026-12-20",
+      "total_score": 56.88,
+      "signal": "HOLD",
+      "fundamental_score": 52.62,
+      "sentiment_score": 84.32,
+      "technical_score": 70.96,
+      "macro_score": 12.27
+    },
     {
       "date": "2026-12-13",
       "total_score": 78.41,
@@ -68023,6 +68770,15 @@
   ],
   "NEM": [
     {
+      "date": "2026-12-20",
+      "total_score": 46.42,
+      "signal": "HOLD",
+      "fundamental_score": 2.17,
+      "sentiment_score": 80.27,
+      "technical_score": 34.36,
+      "macro_score": 93.05
+    },
+    {
       "date": "2026-12-13",
       "total_score": 30.53,
       "signal": "SELL",
@@ -68654,6 +69410,15 @@
     }
   ],
   "COP": [
+    {
+      "date": "2026-12-20",
+      "total_score": 52.21,
+      "signal": "HOLD",
+      "fundamental_score": 58.05,
+      "sentiment_score": 50.0,
+      "technical_score": 57.87,
+      "macro_score": 36.81
+    },
     {
       "date": "2026-12-13",
       "total_score": 67.22,
@@ -69622,6 +70387,15 @@
   ],
   "PANW": [
     {
+      "date": "2026-12-20",
+      "total_score": 57.17,
+      "signal": "HOLD",
+      "fundamental_score": 29.93,
+      "sentiment_score": 96.22,
+      "technical_score": 93.46,
+      "macro_score": 15.95
+    },
+    {
       "date": "2026-12-13",
       "total_score": 72.38,
       "signal": "BUY",
@@ -70253,6 +71027,15 @@
     }
   ],
   "BKNG": [
+    {
+      "date": "2026-12-20",
+      "total_score": 53.8,
+      "signal": "HOLD",
+      "fundamental_score": 32.64,
+      "sentiment_score": 81.08,
+      "technical_score": 14.31,
+      "macro_score": 93.46
+    },
     {
       "date": "2026-12-13",
       "total_score": 48.41,
@@ -72150,6 +72933,15 @@
   ],
   "APP": [
     {
+      "date": "2026-12-20",
+      "total_score": 40.52,
+      "signal": "HOLD",
+      "fundamental_score": 0.81,
+      "sentiment_score": 87.03,
+      "technical_score": 41.72,
+      "macro_score": 51.94
+    },
+    {
       "date": "2026-12-13",
       "total_score": 31.09,
       "signal": "SELL",
@@ -72781,6 +73573,15 @@
     }
   ],
   "COF": [
+    {
+      "date": "2026-12-20",
+      "total_score": 39.85,
+      "signal": "SELL",
+      "fundamental_score": 12.84,
+      "sentiment_score": 50.0,
+      "technical_score": 23.31,
+      "macro_score": 92.43
+    },
     {
       "date": "2026-12-13",
       "total_score": 32.46,
@@ -74046,6 +74847,15 @@
   ],
   "PLD": [
     {
+      "date": "2026-12-20",
+      "total_score": 53.6,
+      "signal": "HOLD",
+      "fundamental_score": 67.63,
+      "sentiment_score": 50.0,
+      "technical_score": 35.99,
+      "macro_score": 48.47
+    },
+    {
       "date": "2026-12-13",
       "total_score": 51.09,
       "signal": "HOLD",
@@ -75310,6 +76120,15 @@
   ],
   "CB": [
     {
+      "date": "2026-12-20",
+      "total_score": 60.65,
+      "signal": "HOLD",
+      "fundamental_score": 34.9,
+      "sentiment_score": 50.0,
+      "technical_score": 80.16,
+      "macro_score": 94.68
+    },
+    {
       "date": "2026-12-13",
       "total_score": 53.11,
       "signal": "HOLD",
@@ -75942,6 +76761,15 @@
   ],
   "MDT": [
     {
+      "date": "2026-12-20",
+      "total_score": 61.15,
+      "signal": "HOLD",
+      "fundamental_score": 48.55,
+      "sentiment_score": 81.35,
+      "technical_score": 51.94,
+      "macro_score": 62.17
+    },
+    {
       "date": "2026-12-13",
       "total_score": 65.64,
       "signal": "HOLD",
@@ -76555,6 +77383,15 @@
     }
   ],
   "IBKR": [
+    {
+      "date": "2026-12-20",
+      "total_score": 42.4,
+      "signal": "HOLD",
+      "fundamental_score": 12.3,
+      "sentiment_score": 50.0,
+      "technical_score": 34.15,
+      "macro_score": 94.89
+    },
     {
       "date": "2026-12-13",
       "total_score": 39.43,
@@ -77188,6 +78025,15 @@
   ],
   "PH": [
     {
+      "date": "2026-12-20",
+      "total_score": 53.07,
+      "signal": "HOLD",
+      "fundamental_score": 45.84,
+      "sentiment_score": 81.62,
+      "technical_score": 49.49,
+      "macro_score": 31.08
+    },
+    {
       "date": "2026-12-13",
       "total_score": 61.18,
       "signal": "HOLD",
@@ -77819,6 +78665,15 @@
     }
   ],
   "VRTX": [
+    {
+      "date": "2026-12-20",
+      "total_score": 50.51,
+      "signal": "HOLD",
+      "fundamental_score": 11.48,
+      "sentiment_score": 84.59,
+      "technical_score": 62.37,
+      "macro_score": 62.58
+    },
     {
       "date": "2026-12-13",
       "total_score": 50.78,
@@ -78452,6 +79307,15 @@
   ],
   "SPGI": [
     {
+      "date": "2026-12-20",
+      "total_score": 52.76,
+      "signal": "HOLD",
+      "fundamental_score": 17.45,
+      "sentiment_score": 50.0,
+      "technical_score": 73.82,
+      "macro_score": 94.48
+    },
+    {
       "date": "2026-12-13",
       "total_score": 52.61,
       "signal": "HOLD",
@@ -79083,6 +79947,15 @@
     }
   ],
   "BMY": [
+    {
+      "date": "2026-12-20",
+      "total_score": 48.44,
+      "signal": "HOLD",
+      "fundamental_score": 17.63,
+      "sentiment_score": 80.81,
+      "technical_score": 47.24,
+      "macro_score": 61.96
+    },
     {
       "date": "2026-12-13",
       "total_score": 51.91,
@@ -80348,6 +81221,15 @@
   ],
   "HCA": [
     {
+      "date": "2026-12-20",
+      "total_score": 62.93,
+      "signal": "HOLD",
+      "fundamental_score": 39.78,
+      "sentiment_score": 78.92,
+      "technical_score": 79.55,
+      "macro_score": 61.35
+    },
+    {
       "date": "2026-12-13",
       "total_score": 62.28,
       "signal": "HOLD",
@@ -80979,6 +81861,15 @@
     }
   ],
   "PGR": [
+    {
+      "date": "2026-12-20",
+      "total_score": 50.33,
+      "signal": "HOLD",
+      "fundamental_score": 25.77,
+      "sentiment_score": 50.0,
+      "technical_score": 48.06,
+      "macro_score": 94.27
+    },
     {
       "date": "2026-12-13",
       "total_score": 49.11,
@@ -82867,6 +83758,15 @@
   ],
   "MCK": [
     {
+      "date": "2026-12-20",
+      "total_score": 58.94,
+      "signal": "HOLD",
+      "fundamental_score": 21.07,
+      "sentiment_score": 82.43,
+      "technical_score": 88.14,
+      "macro_score": 62.37
+    },
+    {
       "date": "2026-12-13",
       "total_score": 58.85,
       "signal": "HOLD",
@@ -83489,6 +84389,15 @@
     }
   ],
   "CMCSA": [
+    {
+      "date": "2026-12-20",
+      "total_score": 78.66,
+      "signal": "BUY",
+      "fundamental_score": 97.02,
+      "sentiment_score": 76.22,
+      "technical_score": 66.46,
+      "macro_score": 51.53
+    },
     {
       "date": "2026-12-13",
       "total_score": 70.14,
@@ -84122,6 +85031,15 @@
   ],
   "GLW": [
     {
+      "date": "2026-12-20",
+      "total_score": 25.49,
+      "signal": "SELL",
+      "fundamental_score": 8.5,
+      "sentiment_score": 77.03,
+      "technical_score": 10.84,
+      "macro_score": 11.25
+    },
+    {
       "date": "2026-12-13",
       "total_score": 42.7,
       "signal": "HOLD",
@@ -84754,6 +85672,15 @@
   ],
   "NOW": [
     {
+      "date": "2026-12-20",
+      "total_score": 7.11,
+      "signal": "SELL",
+      "fundamental_score": 18.44,
+      "sentiment_score": 2.7,
+      "technical_score": 0.82,
+      "macro_score": 10.43
+    },
+    {
       "date": "2026-12-13",
       "total_score": 30.19,
       "signal": "SELL",
@@ -85385,6 +86312,15 @@
     }
   ],
   "MO": [
+    {
+      "date": "2026-12-20",
+      "total_score": 89.48,
+      "signal": "BUY",
+      "fundamental_score": 88.16,
+      "sentiment_score": 83.78,
+      "technical_score": 80.78,
+      "macro_score": 94.07
+    },
     {
       "date": "2026-12-13",
       "total_score": 67.74,
@@ -86650,6 +87586,15 @@
   ],
   "INTU": [
     {
+      "date": "2026-12-20",
+      "total_score": 33.03,
+      "signal": "SELL",
+      "fundamental_score": 34.45,
+      "sentiment_score": 68.38,
+      "technical_score": 13.29,
+      "macro_score": 9.61
+    },
+    {
       "date": "2026-12-13",
       "total_score": 51.43,
       "signal": "HOLD",
@@ -87282,6 +88227,15 @@
   ],
   "BSX": [
     {
+      "date": "2026-12-20",
+      "total_score": 34.74,
+      "signal": "SELL",
+      "fundamental_score": 9.04,
+      "sentiment_score": 64.59,
+      "technical_score": 20.04,
+      "macro_score": 60.12
+    },
+    {
       "date": "2026-12-13",
       "total_score": 38.82,
       "signal": "SELL",
@@ -87913,6 +88867,15 @@
     }
   ],
   "ADBE": [
+    {
+      "date": "2026-12-20",
+      "total_score": 22.32,
+      "signal": "SELL",
+      "fundamental_score": 9.31,
+      "sentiment_score": 71.35,
+      "technical_score": 2.66,
+      "macro_score": 10.22
+    },
     {
       "date": "2026-12-13",
       "total_score": 42.23,
@@ -89159,6 +90122,15 @@
     }
   ],
   "CME": [
+    {
+      "date": "2026-12-20",
+      "total_score": 68.87,
+      "signal": "HOLD",
+      "fundamental_score": 55.7,
+      "sentiment_score": 50.0,
+      "technical_score": 83.84,
+      "macro_score": 93.25
+    },
     {
       "date": "2026-12-13",
       "total_score": 65.94,
@@ -90424,6 +91396,15 @@
   ],
   "CRWD": [
     {
+      "date": "2026-12-20",
+      "total_score": 75.6,
+      "signal": "BUY",
+      "fundamental_score": 78.66,
+      "sentiment_score": 93.51,
+      "technical_score": 99.18,
+      "macro_score": 14.93
+    },
+    {
       "date": "2026-12-13",
       "total_score": 87.02,
       "signal": "BUY",
@@ -91679,6 +92660,15 @@
   ],
   "SBUX": [
     {
+      "date": "2026-12-20",
+      "total_score": 77.31,
+      "signal": "BUY",
+      "fundamental_score": 65.73,
+      "sentiment_score": 81.89,
+      "technical_score": 65.64,
+      "macro_score": 93.66
+    },
+    {
       "date": "2026-12-13",
       "total_score": 64.55,
       "signal": "HOLD",
@@ -92310,6 +93300,15 @@
     }
   ],
   "SO": [
+    {
+      "date": "2026-12-20",
+      "total_score": 39.64,
+      "signal": "SELL",
+      "fundamental_score": 59.31,
+      "sentiment_score": 3.78,
+      "technical_score": 42.94,
+      "macro_score": 48.26
+    },
     {
       "date": "2026-12-13",
       "total_score": 68.7,
@@ -92943,6 +93942,15 @@
   ],
   "CEG": [
     {
+      "date": "2026-12-20",
+      "total_score": 70.86,
+      "signal": "BUY",
+      "fundamental_score": 83.36,
+      "sentiment_score": 77.3,
+      "technical_score": 56.24,
+      "macro_score": 47.65
+    },
+    {
       "date": "2026-12-13",
       "total_score": 63.24,
       "signal": "HOLD",
@@ -93574,6 +94582,15 @@
     }
   ],
   "TT": [
+    {
+      "date": "2026-12-20",
+      "total_score": 43.88,
+      "signal": "HOLD",
+      "fundamental_score": 50.54,
+      "sentiment_score": 73.24,
+      "technical_score": 10.63,
+      "macro_score": 29.04
+    },
     {
       "date": "2026-12-13",
       "total_score": 58.04,
@@ -94838,6 +95855,15 @@
     }
   ],
   "UPS": [
+    {
+      "date": "2026-12-20",
+      "total_score": 71.42,
+      "signal": "BUY",
+      "fundamental_score": 89.06,
+      "sentiment_score": 75.68,
+      "technical_score": 68.71,
+      "macro_score": 29.86
+    },
     {
       "date": "2026-12-13",
       "total_score": 83.88,
@@ -96726,6 +97752,15 @@
   ],
   "HWM": [
     {
+      "date": "2026-12-20",
+      "total_score": 38.24,
+      "signal": "SELL",
+      "fundamental_score": 14.01,
+      "sentiment_score": 76.49,
+      "technical_score": 42.74,
+      "macro_score": 30.27
+    },
+    {
       "date": "2026-12-13",
       "total_score": 51.22,
       "signal": "HOLD",
@@ -97357,6 +98392,15 @@
     }
   ],
   "NOC": [
+    {
+      "date": "2026-12-20",
+      "total_score": 48.24,
+      "signal": "HOLD",
+      "fundamental_score": 48.92,
+      "sentiment_score": 71.08,
+      "technical_score": 37.01,
+      "macro_score": 28.63
+    },
     {
       "date": "2026-12-13",
       "total_score": 61.3,
@@ -97990,6 +99034,15 @@
   ],
   "CVS": [
     {
+      "date": "2026-12-20",
+      "total_score": 66.95,
+      "signal": "HOLD",
+      "fundamental_score": 91.41,
+      "sentiment_score": 78.65,
+      "technical_score": 8.59,
+      "macro_score": 61.15
+    },
+    {
       "date": "2026-12-13",
       "total_score": 67.29,
       "signal": "HOLD",
@@ -98621,6 +99674,15 @@
     }
   ],
   "DUK": [
+    {
+      "date": "2026-12-20",
+      "total_score": 72.56,
+      "signal": "BUY",
+      "fundamental_score": 75.14,
+      "sentiment_score": 77.84,
+      "technical_score": 77.71,
+      "macro_score": 47.85
+    },
     {
       "date": "2026-12-13",
       "total_score": 73.27,
@@ -100518,6 +101580,15 @@
   ],
   "WDC": [
     {
+      "date": "2026-12-20",
+      "total_score": 47.51,
+      "signal": "HOLD",
+      "fundamental_score": 44.03,
+      "sentiment_score": 84.86,
+      "technical_score": 41.1,
+      "macro_score": 12.47
+    },
+    {
       "date": "2026-12-13",
       "total_score": 59.95,
       "signal": "HOLD",
@@ -101131,6 +102202,15 @@
     }
   ],
   "WM": [
+    {
+      "date": "2026-12-20",
+      "total_score": 51.67,
+      "signal": "HOLD",
+      "fundamental_score": 38.79,
+      "sentiment_score": 75.95,
+      "technical_score": 63.39,
+      "macro_score": 30.06
+    },
     {
       "date": "2026-12-13",
       "total_score": 66.19,
@@ -103028,6 +104108,15 @@
   ],
   "KKR": [
     {
+      "date": "2026-12-20",
+      "total_score": 37.88,
+      "signal": "SELL",
+      "fundamental_score": 16.55,
+      "sentiment_score": 50.0,
+      "technical_score": 9.2,
+      "macro_score": 90.8
+    },
+    {
       "date": "2026-12-13",
       "total_score": 35.09,
       "signal": "SELL",
@@ -103659,6 +104748,15 @@
     }
   ],
   "GD": [
+    {
+      "date": "2026-12-20",
+      "total_score": 63.62,
+      "signal": "HOLD",
+      "fundamental_score": 63.38,
+      "sentiment_score": 78.38,
+      "technical_score": 72.6,
+      "macro_score": 30.88
+    },
     {
       "date": "2026-12-13",
       "total_score": 69.6,
@@ -104292,6 +105390,15 @@
   ],
   "EQIX": [
     {
+      "date": "2026-12-20",
+      "total_score": 56.25,
+      "signal": "HOLD",
+      "fundamental_score": 56.51,
+      "sentiment_score": 50.0,
+      "technical_score": 68.3,
+      "macro_score": 48.06
+    },
+    {
       "date": "2026-12-13",
       "total_score": 48.53,
       "signal": "HOLD",
@@ -104924,6 +106031,15 @@
   ],
   "MAR": [
     {
+      "date": "2026-12-20",
+      "total_score": 67.8,
+      "signal": "HOLD",
+      "fundamental_score": 49.37,
+      "sentiment_score": 79.19,
+      "technical_score": 53.99,
+      "macro_score": 92.64
+    },
+    {
       "date": "2026-12-13",
       "total_score": 64.08,
       "signal": "HOLD",
@@ -105546,6 +106662,15 @@
     }
   ],
   "NKE": [
+    {
+      "date": "2026-12-20",
+      "total_score": 69.12,
+      "signal": "HOLD",
+      "fundamental_score": 94.58,
+      "sentiment_score": 55.95,
+      "technical_score": 18.2,
+      "macro_score": 84.66
+    },
     {
       "date": "2026-12-13",
       "total_score": 58.19,
@@ -106179,6 +107304,15 @@
   ],
   "STX": [
     {
+      "date": "2026-12-20",
+      "total_score": 34.85,
+      "signal": "SELL",
+      "fundamental_score": 10.04,
+      "sentiment_score": 85.68,
+      "technical_score": 39.67,
+      "macro_score": 12.88
+    },
+    {
       "date": "2026-12-13",
       "total_score": 47.27,
       "signal": "HOLD",
@@ -106810,6 +107944,15 @@
     }
   ],
   "PNC": [
+    {
+      "date": "2026-12-20",
+      "total_score": 49.15,
+      "signal": "HOLD",
+      "fundamental_score": 35.8,
+      "sentiment_score": 50.0,
+      "technical_score": 29.45,
+      "macro_score": 89.78
+    },
     {
       "date": "2026-12-13",
       "total_score": 45.5,
@@ -107443,6 +108586,15 @@
   ],
   "SNDK": [
     {
+      "date": "2026-12-20",
+      "total_score": 30.72,
+      "signal": "SELL",
+      "fundamental_score": 8.77,
+      "sentiment_score": 79.46,
+      "technical_score": 31.7,
+      "macro_score": 11.45
+    },
+    {
       "date": "2026-12-13",
       "total_score": 47.69,
       "signal": "HOLD",
@@ -108074,6 +109226,15 @@
     }
   ],
   "SHW": [
+    {
+      "date": "2026-12-20",
+      "total_score": 67.71,
+      "signal": "HOLD",
+      "fundamental_score": 60.94,
+      "sentiment_score": 72.16,
+      "technical_score": 44.17,
+      "macro_score": 90.59
+    },
     {
       "date": "2026-12-13",
       "total_score": 57.38,
@@ -109339,6 +110500,15 @@
   ],
   "MMM": [
     {
+      "date": "2026-12-20",
+      "total_score": 65.97,
+      "signal": "HOLD",
+      "fundamental_score": 71.88,
+      "sentiment_score": 76.76,
+      "technical_score": 71.17,
+      "macro_score": 30.47
+    },
+    {
       "date": "2026-12-13",
       "total_score": 79.73,
       "signal": "BUY",
@@ -109971,6 +111141,15 @@
   ],
   "FCX": [
     {
+      "date": "2026-12-20",
+      "total_score": 49.24,
+      "signal": "HOLD",
+      "fundamental_score": 35.26,
+      "sentiment_score": 68.11,
+      "technical_score": 9.41,
+      "macro_score": 88.55
+    },
+    {
       "date": "2026-12-13",
       "total_score": 35.12,
       "signal": "SELL",
@@ -110593,6 +111772,15 @@
     }
   ],
   "AMT": [
+    {
+      "date": "2026-12-20",
+      "total_score": 41.32,
+      "signal": "HOLD",
+      "fundamental_score": 23.42,
+      "sentiment_score": 50.0,
+      "technical_score": 56.65,
+      "macro_score": 47.44
+    },
     {
       "date": "2026-12-13",
       "total_score": 45.8,
@@ -111226,6 +112414,15 @@
   ],
   "VRT": [
     {
+      "date": "2026-12-20",
+      "total_score": 25.28,
+      "signal": "SELL",
+      "fundamental_score": 3.8,
+      "sentiment_score": 68.92,
+      "technical_score": 11.45,
+      "macro_score": 28.02
+    },
+    {
       "date": "2026-12-13",
       "total_score": 35.27,
       "signal": "SELL",
@@ -111857,6 +113054,15 @@
     }
   ],
   "USB": [
+    {
+      "date": "2026-12-20",
+      "total_score": 59.05,
+      "signal": "HOLD",
+      "fundamental_score": 51.99,
+      "sentiment_score": 50.0,
+      "technical_score": 47.03,
+      "macro_score": 90.39
+    },
     {
       "date": "2026-12-13",
       "total_score": 49.38,
@@ -113122,6 +114328,15 @@
   ],
   "FDX": [
     {
+      "date": "2026-12-20",
+      "total_score": 48.81,
+      "signal": "HOLD",
+      "fundamental_score": 58.5,
+      "sentiment_score": 67.03,
+      "technical_score": 29.24,
+      "macro_score": 27.4
+    },
+    {
       "date": "2026-12-13",
       "total_score": 59.28,
       "signal": "HOLD",
@@ -113754,6 +114969,15 @@
   ],
   "WMB": [
     {
+      "date": "2026-12-20",
+      "total_score": 53.74,
+      "signal": "HOLD",
+      "fundamental_score": 58.77,
+      "sentiment_score": 50.0,
+      "technical_score": 64.62,
+      "macro_score": 35.99
+    },
+    {
       "date": "2026-12-13",
       "total_score": 61.24,
       "signal": "HOLD",
@@ -114385,6 +115609,15 @@
     }
   ],
   "ITW": [
+    {
+      "date": "2026-12-20",
+      "total_score": 58.1,
+      "signal": "HOLD",
+      "fundamental_score": 71.34,
+      "sentiment_score": 70.54,
+      "technical_score": 44.99,
+      "macro_score": 28.43
+    },
     {
       "date": "2026-12-13",
       "total_score": 72.17,
@@ -115650,6 +116883,15 @@
   ],
   "RCL": [
     {
+      "date": "2026-12-20",
+      "total_score": 59.9,
+      "signal": "HOLD",
+      "fundamental_score": 14.92,
+      "sentiment_score": 73.51,
+      "technical_score": 85.48,
+      "macro_score": 91.41
+    },
+    {
       "date": "2026-12-13",
       "total_score": 45.17,
       "signal": "HOLD",
@@ -116281,6 +117523,15 @@
     }
   ],
   "ICE": [
+    {
+      "date": "2026-12-20",
+      "total_score": 59.58,
+      "signal": "HOLD",
+      "fundamental_score": 34.18,
+      "sentiment_score": 50.0,
+      "technical_score": 83.44,
+      "macro_score": 92.02
+    },
     {
       "date": "2026-12-13",
       "total_score": 58.19,
@@ -116914,6 +118165,15 @@
   ],
   "ADP": [
     {
+      "date": "2026-12-20",
+      "total_score": 52.17,
+      "signal": "HOLD",
+      "fundamental_score": 31.01,
+      "sentiment_score": 82.97,
+      "technical_score": 88.75,
+      "macro_score": 11.86
+    },
+    {
       "date": "2026-12-13",
       "total_score": 70.44,
       "signal": "BUY",
@@ -117546,6 +118806,15 @@
   ],
   "MRSH": [
     {
+      "date": "2026-12-20",
+      "total_score": 60.33,
+      "signal": "HOLD",
+      "fundamental_score": 39.51,
+      "sentiment_score": 50.0,
+      "technical_score": 73.01,
+      "macro_score": 92.23
+    },
+    {
       "date": "2026-12-13",
       "total_score": 59.61,
       "signal": "HOLD",
@@ -118177,6 +119446,15 @@
     }
   ],
   "JCI": [
+    {
+      "date": "2026-12-20",
+      "total_score": 45.85,
+      "signal": "HOLD",
+      "fundamental_score": 28.39,
+      "sentiment_score": 72.7,
+      "technical_score": 59.51,
+      "macro_score": 28.83
+    },
     {
       "date": "2026-12-13",
       "total_score": 54.11,
@@ -119442,6 +120720,15 @@
   ],
   "REGN": [
     {
+      "date": "2026-12-20",
+      "total_score": 70.09,
+      "signal": "BUY",
+      "fundamental_score": 46.84,
+      "sentiment_score": 79.73,
+      "technical_score": 99.59,
+      "macro_score": 61.55
+    },
+    {
       "date": "2026-12-13",
       "total_score": 66.22,
       "signal": "HOLD",
@@ -120073,6 +121360,15 @@
     }
   ],
   "ECL": [
+    {
+      "date": "2026-12-20",
+      "total_score": 63.99,
+      "signal": "HOLD",
+      "fundamental_score": 36.26,
+      "sentiment_score": 72.43,
+      "technical_score": 69.12,
+      "macro_score": 91.0
+    },
     {
       "date": "2026-12-13",
       "total_score": 49.13,
@@ -121338,6 +122634,15 @@
   ],
   "CRH": [
     {
+      "date": "2026-12-20",
+      "total_score": 55.07,
+      "signal": "HOLD",
+      "fundamental_score": 61.66,
+      "sentiment_score": 61.08,
+      "technical_score": 2.04,
+      "macro_score": 85.89
+    },
+    {
       "date": "2026-12-13",
       "total_score": 46.69,
       "signal": "HOLD",
@@ -121969,6 +123274,15 @@
     }
   ],
   "SNPS": [
+    {
+      "date": "2026-12-20",
+      "total_score": 55.41,
+      "signal": "HOLD",
+      "fundamental_score": 47.29,
+      "sentiment_score": 75.14,
+      "technical_score": 86.3,
+      "macro_score": 10.84
+    },
     {
       "date": "2026-12-13",
       "total_score": 64.98,
@@ -122602,6 +123916,15 @@
   ],
   "EMR": [
     {
+      "date": "2026-12-20",
+      "total_score": 69.2,
+      "signal": "HOLD",
+      "fundamental_score": 80.29,
+      "sentiment_score": 74.86,
+      "technical_score": 74.85,
+      "macro_score": 29.65
+    },
+    {
       "date": "2026-12-13",
       "total_score": 76.47,
       "signal": "BUY",
@@ -123233,6 +124556,15 @@
     }
   ],
   "CMI": [
+    {
+      "date": "2026-12-20",
+      "total_score": 53.7,
+      "signal": "HOLD",
+      "fundamental_score": 90.24,
+      "sentiment_score": 61.89,
+      "technical_score": 4.29,
+      "macro_score": 26.18
+    },
     {
       "date": "2026-12-13",
       "total_score": 66.42,
@@ -125492,6 +126824,15 @@
   ],
   "CDNS": [
     {
+      "date": "2026-12-20",
+      "total_score": 29.74,
+      "signal": "SELL",
+      "fundamental_score": 8.05,
+      "sentiment_score": 74.32,
+      "technical_score": 35.58,
+      "macro_score": 10.63
+    },
+    {
       "date": "2026-12-13",
       "total_score": 45.5,
       "signal": "HOLD",
@@ -126123,6 +127464,15 @@
     }
   ],
   "ORLY": [
+    {
+      "date": "2026-12-20",
+      "total_score": 64.09,
+      "signal": "HOLD",
+      "fundamental_score": 53.53,
+      "sentiment_score": 66.49,
+      "technical_score": 49.9,
+      "macro_score": 87.93
+    },
     {
       "date": "2026-12-13",
       "total_score": 57.7,
@@ -127387,6 +128737,15 @@
     }
   ],
   "MDLZ": [
+    {
+      "date": "2026-12-20",
+      "total_score": 86.86,
+      "signal": "BUY",
+      "fundamental_score": 90.87,
+      "sentiment_score": 71.62,
+      "technical_score": 83.03,
+      "macro_score": 89.98
+    },
     {
       "date": "2026-12-13",
       "total_score": 62.82,
@@ -129266,6 +130625,15 @@
   ],
   "MNST": [
     {
+      "date": "2026-12-20",
+      "total_score": 51.05,
+      "signal": "HOLD",
+      "fundamental_score": 4.52,
+      "sentiment_score": 72.97,
+      "technical_score": 62.99,
+      "macro_score": 91.21
+    },
+    {
       "date": "2026-12-13",
       "total_score": 28.47,
       "signal": "SELL",
@@ -129897,6 +131265,15 @@
     }
   ],
   "DELL": [
+    {
+      "date": "2026-12-20",
+      "total_score": 48.07,
+      "signal": "HOLD",
+      "fundamental_score": 26.85,
+      "sentiment_score": 91.35,
+      "technical_score": 64.01,
+      "macro_score": 14.11
+    },
     {
       "date": "2026-12-13",
       "total_score": 61.14,
@@ -130530,6 +131907,15 @@
   ],
   "PWR": [
     {
+      "date": "2026-12-20",
+      "total_score": 53.3,
+      "signal": "HOLD",
+      "fundamental_score": 38.7,
+      "sentiment_score": 78.11,
+      "technical_score": 67.89,
+      "macro_score": 30.67
+    },
+    {
       "date": "2026-12-13",
       "total_score": 55.35,
       "signal": "HOLD",
@@ -131162,6 +132548,15 @@
   ],
   "CL": [
     {
+      "date": "2026-12-20",
+      "total_score": 57.88,
+      "signal": "HOLD",
+      "fundamental_score": 34.36,
+      "sentiment_score": 70.27,
+      "technical_score": 48.26,
+      "macro_score": 89.16
+    },
+    {
       "date": "2026-12-13",
       "total_score": 46.42,
       "signal": "HOLD",
@@ -131784,6 +133179,15 @@
     }
   ],
   "CI": [
+    {
+      "date": "2026-12-20",
+      "total_score": 45.7,
+      "signal": "HOLD",
+      "fundamental_score": 38.34,
+      "sentiment_score": 65.41,
+      "technical_score": 18.81,
+      "macro_score": 60.53
+    },
     {
       "date": "2026-12-13",
       "total_score": 47.89,
@@ -132416,6 +133820,15 @@
     }
   ],
   "CTAS": [
+    {
+      "date": "2026-12-20",
+      "total_score": 50.13,
+      "signal": "HOLD",
+      "fundamental_score": 23.69,
+      "sentiment_score": 74.59,
+      "technical_score": 84.87,
+      "macro_score": 29.45
+    },
     {
       "date": "2026-12-13",
       "total_score": 61.26,
@@ -133681,6 +135094,15 @@
   ],
   "MSI": [
     {
+      "date": "2026-12-20",
+      "total_score": 53.86,
+      "signal": "HOLD",
+      "fundamental_score": 36.71,
+      "sentiment_score": 75.41,
+      "technical_score": 96.93,
+      "macro_score": 11.04
+    },
+    {
       "date": "2026-12-13",
       "total_score": 71.37,
       "signal": "BUY",
@@ -134312,6 +135734,15 @@
     }
   ],
   "ELV": [
+    {
+      "date": "2026-12-20",
+      "total_score": 55.57,
+      "signal": "HOLD",
+      "fundamental_score": 57.05,
+      "sentiment_score": 71.89,
+      "technical_score": 24.13,
+      "macro_score": 60.74
+    },
     {
       "date": "2026-12-13",
       "total_score": 56.41,
@@ -134945,6 +136376,15 @@
   ],
   "MCO": [
     {
+      "date": "2026-12-20",
+      "total_score": 43.01,
+      "signal": "HOLD",
+      "fundamental_score": 9.86,
+      "sentiment_score": 50.0,
+      "technical_score": 45.6,
+      "macro_score": 90.18
+    },
+    {
       "date": "2026-12-13",
       "total_score": 41.72,
       "signal": "HOLD",
@@ -135576,6 +137016,15 @@
     }
   ],
   "CSX": [
+    {
+      "date": "2026-12-20",
+      "total_score": 56.38,
+      "signal": "HOLD",
+      "fundamental_score": 62.93,
+      "sentiment_score": 74.05,
+      "technical_score": 46.42,
+      "macro_score": 29.24
+    },
     {
       "date": "2026-12-13",
       "total_score": 70.04,
@@ -136209,6 +137658,15 @@
   ],
   "GM": [
     {
+      "date": "2026-12-20",
+      "total_score": 81.29,
+      "signal": "BUY",
+      "fundamental_score": 87.34,
+      "sentiment_score": 67.57,
+      "technical_score": 69.94,
+      "macro_score": 88.14
+    },
+    {
       "date": "2026-12-13",
       "total_score": 71.79,
       "signal": "BUY",
@@ -136840,6 +138298,15 @@
     }
   ],
   "SLB": [
+    {
+      "date": "2026-12-20",
+      "total_score": 49.29,
+      "signal": "HOLD",
+      "fundamental_score": 77.67,
+      "sentiment_score": 50.0,
+      "technical_score": 11.25,
+      "macro_score": 35.38
+    },
     {
       "date": "2026-12-13",
       "total_score": 60.43,
@@ -138105,6 +139572,15 @@
   ],
   "CVNA": [
     {
+      "date": "2026-12-20",
+      "total_score": 59.0,
+      "signal": "HOLD",
+      "fundamental_score": 8.32,
+      "sentiment_score": 73.78,
+      "technical_score": 92.23,
+      "macro_score": 91.62
+    },
+    {
       "date": "2026-12-13",
       "total_score": 19.17,
       "signal": "SELL",
@@ -138737,6 +140213,15 @@
   ],
   "SPG": [
     {
+      "date": "2026-12-20",
+      "total_score": 41.54,
+      "signal": "HOLD",
+      "fundamental_score": 20.98,
+      "sentiment_score": 50.0,
+      "technical_score": 62.17,
+      "macro_score": 47.24
+    },
+    {
       "date": "2026-12-13",
       "total_score": 46.63,
       "signal": "HOLD",
@@ -139350,6 +140835,15 @@
     }
   ],
   "HLT": [
+    {
+      "date": "2026-12-20",
+      "total_score": 71.99,
+      "signal": "BUY",
+      "fundamental_score": 51.18,
+      "sentiment_score": 70.81,
+      "technical_score": 84.05,
+      "macro_score": 89.57
+    },
     {
       "date": "2026-12-13",
       "total_score": 61.96,
@@ -139983,6 +141477,15 @@
   ],
   "ABNB": [
     {
+      "date": "2026-12-20",
+      "total_score": 65.85,
+      "signal": "HOLD",
+      "fundamental_score": 20.43,
+      "sentiment_score": 80.0,
+      "technical_score": 94.27,
+      "macro_score": 92.84
+    },
+    {
       "date": "2026-12-13",
       "total_score": 50.84,
       "signal": "HOLD",
@@ -140615,6 +142118,15 @@
   ],
   "TDG": [
     {
+      "date": "2026-12-20",
+      "total_score": 45.27,
+      "signal": "HOLD",
+      "fundamental_score": 29.2,
+      "sentiment_score": 66.76,
+      "technical_score": 64.42,
+      "macro_score": 27.2
+    },
+    {
       "date": "2026-12-13",
       "total_score": 52.23,
       "signal": "HOLD",
@@ -141237,6 +142749,15 @@
     }
   ],
   "APO": [
+    {
+      "date": "2026-12-20",
+      "total_score": 32.06,
+      "signal": "SELL",
+      "fundamental_score": 5.7,
+      "sentiment_score": 50.0,
+      "technical_score": 4.09,
+      "macro_score": 87.53
+    },
     {
       "date": "2026-12-13",
       "total_score": 27.95,
@@ -141869,6 +143390,15 @@
     }
   ],
   "KMI": [
+    {
+      "date": "2026-12-20",
+      "total_score": 44.21,
+      "signal": "HOLD",
+      "fundamental_score": 27.94,
+      "sentiment_score": 50.0,
+      "technical_score": 74.23,
+      "macro_score": 35.58
+    },
     {
       "date": "2026-12-13",
       "total_score": 50.84,
@@ -143766,6 +145296,15 @@
   ],
   "NSC": [
     {
+      "date": "2026-12-20",
+      "total_score": 59.88,
+      "signal": "HOLD",
+      "fundamental_score": 77.85,
+      "sentiment_score": 67.3,
+      "technical_score": 46.83,
+      "macro_score": 27.61
+    },
+    {
       "date": "2026-12-13",
       "total_score": 75.18,
       "signal": "BUY",
@@ -144398,6 +145937,15 @@
   ],
   "AEP": [
     {
+      "date": "2026-12-20",
+      "total_score": 51.67,
+      "signal": "HOLD",
+      "fundamental_score": 62.48,
+      "sentiment_score": 65.68,
+      "technical_score": 17.79,
+      "macro_score": 47.03
+    },
+    {
       "date": "2026-12-13",
       "total_score": 58.87,
       "signal": "HOLD",
@@ -145029,6 +146577,15 @@
     }
   ],
   "COR": [
+    {
+      "date": "2026-12-20",
+      "total_score": 67.1,
+      "signal": "HOLD",
+      "fundamental_score": 60.31,
+      "sentiment_score": 65.14,
+      "technical_score": 81.39,
+      "macro_score": 60.33
+    },
     {
       "date": "2026-12-13",
       "total_score": 63.59,
@@ -146294,6 +147851,15 @@
   ],
   "RSG": [
     {
+      "date": "2026-12-20",
+      "total_score": 63.64,
+      "signal": "HOLD",
+      "fundamental_score": 84.36,
+      "sentiment_score": 69.19,
+      "technical_score": 50.1,
+      "macro_score": 28.22
+    },
+    {
       "date": "2026-12-13",
       "total_score": 80.52,
       "signal": "BUY",
@@ -147459,6 +149025,15 @@
   ],
   "TEL": [
     {
+      "date": "2026-12-20",
+      "total_score": 17.23,
+      "signal": "SELL",
+      "fundamental_score": 8.59,
+      "sentiment_score": 3.51,
+      "technical_score": 66.26,
+      "macro_score": 8.79
+    },
+    {
       "date": "2026-12-13",
       "total_score": 47.28,
       "signal": "HOLD",
@@ -148091,6 +149666,15 @@
   ],
   "AON": [
     {
+      "date": "2026-12-20",
+      "total_score": 43.47,
+      "signal": "HOLD",
+      "fundamental_score": 15.64,
+      "sentiment_score": 50.0,
+      "technical_score": 40.08,
+      "macro_score": 87.73
+    },
+    {
       "date": "2026-12-13",
       "total_score": 36.36,
       "signal": "SELL",
@@ -148722,6 +150306,15 @@
     }
   ],
   "DASH": [
+    {
+      "date": "2026-12-20",
+      "total_score": 42.76,
+      "signal": "HOLD",
+      "fundamental_score": 13.38,
+      "sentiment_score": 69.46,
+      "technical_score": 15.34,
+      "macro_score": 88.75
+    },
     {
       "date": "2026-12-13",
       "total_score": 36.19,
@@ -149986,6 +151579,15 @@
     }
   ],
   "HOOD": [
+    {
+      "date": "2026-12-20",
+      "total_score": 30.34,
+      "signal": "SELL",
+      "fundamental_score": 3.35,
+      "sentiment_score": 50.0,
+      "technical_score": 3.07,
+      "macro_score": 87.32
+    },
     {
       "date": "2026-12-13",
       "total_score": 24.19,
@@ -152506,6 +154108,15 @@
   ],
   "PCAR": [
     {
+      "date": "2026-12-20",
+      "total_score": 57.79,
+      "signal": "HOLD",
+      "fundamental_score": 97.74,
+      "sentiment_score": 59.73,
+      "technical_score": 13.5,
+      "macro_score": 25.77
+    },
+    {
       "date": "2026-12-13",
       "total_score": 75.16,
       "signal": "BUY",
@@ -153138,6 +154749,15 @@
   ],
   "MRVL": [
     {
+      "date": "2026-12-20",
+      "total_score": 37.36,
+      "signal": "SELL",
+      "fundamental_score": 18.81,
+      "sentiment_score": 86.76,
+      "technical_score": 34.56,
+      "macro_score": 13.09
+    },
+    {
       "date": "2026-12-13",
       "total_score": 51.69,
       "signal": "HOLD",
@@ -153769,6 +155389,15 @@
     }
   ],
   "TFC": [
+    {
+      "date": "2026-12-20",
+      "total_score": 58.36,
+      "signal": "HOLD",
+      "fundamental_score": 61.93,
+      "sentiment_score": 50.0,
+      "technical_score": 31.49,
+      "macro_score": 85.28
+    },
     {
       "date": "2026-12-13",
       "total_score": 44.85,
@@ -155648,6 +157277,15 @@
   ],
   "EOG": [
     {
+      "date": "2026-12-20",
+      "total_score": 53.23,
+      "signal": "HOLD",
+      "fundamental_score": 66.73,
+      "sentiment_score": 50.0,
+      "technical_score": 48.47,
+      "macro_score": 35.79
+    },
+    {
       "date": "2026-12-13",
       "total_score": 62.63,
       "signal": "HOLD",
@@ -156912,6 +158550,15 @@
   ],
   "TRV": [
     {
+      "date": "2026-12-20",
+      "total_score": 59.81,
+      "signal": "HOLD",
+      "fundamental_score": 50.27,
+      "sentiment_score": 50.0,
+      "technical_score": 54.6,
+      "macro_score": 89.37
+    },
+    {
       "date": "2026-12-13",
       "total_score": 56.68,
       "signal": "HOLD",
@@ -157543,6 +159190,15 @@
     }
   ],
   "FTNT": [
+    {
+      "date": "2026-12-20",
+      "total_score": 51.6,
+      "signal": "HOLD",
+      "fundamental_score": 25.5,
+      "sentiment_score": 85.41,
+      "technical_score": 91.82,
+      "macro_score": 12.68
+    },
     {
       "date": "2026-12-13",
       "total_score": 65.33,
@@ -158176,6 +159832,15 @@
   ],
   "LHX": [
     {
+      "date": "2026-12-20",
+      "total_score": 59.34,
+      "signal": "HOLD",
+      "fundamental_score": 96.2,
+      "sentiment_score": 57.57,
+      "technical_score": 26.79,
+      "macro_score": 25.15
+    },
+    {
       "date": "2026-12-13",
       "total_score": 68.44,
       "signal": "HOLD",
@@ -158807,6 +160472,15 @@
     }
   ],
   "PSX": [
+    {
+      "date": "2026-12-20",
+      "total_score": 74.03,
+      "signal": "BUY",
+      "fundamental_score": 99.46,
+      "sentiment_score": 50.0,
+      "technical_score": 88.55,
+      "macro_score": 36.2
+    },
     {
       "date": "2026-12-13",
       "total_score": 83.64,
@@ -159981,6 +161655,15 @@
     }
   ],
   "AZO": [
+    {
+      "date": "2026-12-20",
+      "total_score": 53.77,
+      "signal": "HOLD",
+      "fundamental_score": 60.76,
+      "sentiment_score": 55.68,
+      "technical_score": 5.73,
+      "macro_score": 84.46
+    },
     {
       "date": "2026-12-13",
       "total_score": 51.5,
@@ -161824,6 +163507,15 @@
   ],
   "ROST": [
     {
+      "date": "2026-12-20",
+      "total_score": 57.07,
+      "signal": "HOLD",
+      "fundamental_score": 48.28,
+      "sentiment_score": 63.78,
+      "technical_score": 30.67,
+      "macro_score": 86.71
+    },
+    {
       "date": "2026-12-13",
       "total_score": 47.84,
       "signal": "HOLD",
@@ -162456,6 +164148,15 @@
   ],
   "BDX": [
     {
+      "date": "2026-12-20",
+      "total_score": 61.68,
+      "signal": "HOLD",
+      "fundamental_score": 46.02,
+      "sentiment_score": 60.54,
+      "technical_score": 87.53,
+      "macro_score": 59.51
+    },
+    {
       "date": "2026-12-13",
       "total_score": 62.93,
       "signal": "HOLD",
@@ -163078,6 +164779,15 @@
     }
   ],
   "DLR": [
+    {
+      "date": "2026-12-20",
+      "total_score": 42.52,
+      "signal": "HOLD",
+      "fundamental_score": 37.88,
+      "sentiment_score": 50.0,
+      "technical_score": 37.63,
+      "macro_score": 46.83
+    },
     {
       "date": "2026-12-13",
       "total_score": 38.96,
@@ -164957,6 +166667,15 @@
   ],
   "APD": [
     {
+      "date": "2026-12-20",
+      "total_score": 72.64,
+      "signal": "BUY",
+      "fundamental_score": 72.51,
+      "sentiment_score": 64.32,
+      "technical_score": 60.33,
+      "macro_score": 87.12
+    },
+    {
       "date": "2026-12-13",
       "total_score": 56.67,
       "signal": "HOLD",
@@ -165589,6 +167308,15 @@
   ],
   "VLO": [
     {
+      "date": "2026-12-20",
+      "total_score": 48.43,
+      "signal": "HOLD",
+      "fundamental_score": 26.04,
+      "sentiment_score": 50.0,
+      "technical_score": 96.32,
+      "macro_score": 36.61
+    },
+    {
       "date": "2026-12-13",
       "total_score": 58.19,
       "signal": "HOLD",
@@ -166220,6 +167948,15 @@
     }
   ],
   "SRE": [
+    {
+      "date": "2026-12-20",
+      "total_score": 51.49,
+      "signal": "HOLD",
+      "fundamental_score": 69.53,
+      "sentiment_score": 58.38,
+      "technical_score": 14.72,
+      "macro_score": 46.01
+    },
     {
       "date": "2026-12-13",
       "total_score": 61.48,
@@ -167476,6 +169213,15 @@
   ],
   "NXPI": [
     {
+      "date": "2026-12-20",
+      "total_score": 54.33,
+      "signal": "HOLD",
+      "fundamental_score": 56.15,
+      "sentiment_score": 66.22,
+      "technical_score": 78.32,
+      "macro_score": 9.41
+    },
+    {
       "date": "2026-12-13",
       "total_score": 70.95,
       "signal": "BUY",
@@ -168107,6 +169853,15 @@
     }
   ],
   "MPC": [
+    {
+      "date": "2026-12-20",
+      "total_score": 58.69,
+      "signal": "HOLD",
+      "fundamental_score": 59.67,
+      "sentiment_score": 50.0,
+      "technical_score": 85.89,
+      "macro_score": 36.4
+    },
     {
       "date": "2026-12-13",
       "total_score": 69.5,
@@ -169075,6 +170830,15 @@
   ],
   "BKR": [
     {
+      "date": "2026-12-20",
+      "total_score": 55.6,
+      "signal": "HOLD",
+      "fundamental_score": 94.39,
+      "sentiment_score": 50.0,
+      "technical_score": 12.68,
+      "macro_score": 34.36
+    },
+    {
       "date": "2026-12-13",
       "total_score": 65.25,
       "signal": "HOLD",
@@ -169707,6 +171471,15 @@
   ],
   "O": [
     {
+      "date": "2026-12-20",
+      "total_score": 38.19,
+      "signal": "SELL",
+      "fundamental_score": 33.73,
+      "sentiment_score": 50.0,
+      "technical_score": 25.15,
+      "macro_score": 46.22
+    },
+    {
       "date": "2026-12-13",
       "total_score": 42.88,
       "signal": "HOLD",
@@ -170329,6 +172102,15 @@
     }
   ],
   "AFL": [
+    {
+      "date": "2026-12-20",
+      "total_score": 48.96,
+      "signal": "HOLD",
+      "fundamental_score": 21.52,
+      "sentiment_score": 50.0,
+      "technical_score": 57.67,
+      "macro_score": 85.69
+    },
     {
       "date": "2026-12-13",
       "total_score": 46.43,
@@ -172723,6 +174505,15 @@
   ],
   "VST": [
     {
+      "date": "2026-12-20",
+      "total_score": 65.04,
+      "signal": "HOLD",
+      "fundamental_score": 96.56,
+      "sentiment_score": 56.76,
+      "technical_score": 33.95,
+      "macro_score": 45.19
+    },
+    {
       "date": "2026-12-13",
       "total_score": 70.29,
       "signal": "BUY",
@@ -173987,6 +175778,15 @@
   ],
   "MPWR": [
     {
+      "date": "2026-12-20",
+      "total_score": 37.25,
+      "signal": "SELL",
+      "fundamental_score": 4.97,
+      "sentiment_score": 69.73,
+      "technical_score": 82.62,
+      "macro_score": 10.02
+    },
+    {
       "date": "2026-12-13",
       "total_score": 52.05,
       "signal": "HOLD",
@@ -174619,6 +176419,15 @@
   ],
   "D": [
     {
+      "date": "2026-12-20",
+      "total_score": 51.41,
+      "signal": "HOLD",
+      "fundamental_score": 49.19,
+      "sentiment_score": 61.35,
+      "technical_score": 45.81,
+      "macro_score": 46.42
+    },
+    {
       "date": "2026-12-13",
       "total_score": 57.7,
       "signal": "HOLD",
@@ -175250,6 +177059,15 @@
     }
   ],
   "F": [
+    {
+      "date": "2026-12-20",
+      "total_score": 52.46,
+      "signal": "HOLD",
+      "fundamental_score": 52.89,
+      "sentiment_score": 56.22,
+      "technical_score": 12.27,
+      "macro_score": 84.87
+    },
     {
       "date": "2026-12-13",
       "total_score": 44.43,
@@ -176515,6 +178333,15 @@
   ],
   "ZTS": [
     {
+      "date": "2026-12-20",
+      "total_score": 37.77,
+      "signal": "SELL",
+      "fundamental_score": 36.62,
+      "sentiment_score": 42.43,
+      "technical_score": 16.77,
+      "macro_score": 57.06
+    },
+    {
       "date": "2026-12-13",
       "total_score": 45.8,
       "signal": "HOLD",
@@ -177769,6 +179596,15 @@
     }
   ],
   "URI": [
+    {
+      "date": "2026-12-20",
+      "total_score": 60.55,
+      "signal": "HOLD",
+      "fundamental_score": 62.39,
+      "sentiment_score": 65.95,
+      "technical_score": 79.35,
+      "macro_score": 26.99
+    },
     {
       "date": "2026-12-13",
       "total_score": 69.37,
@@ -179034,6 +180870,15 @@
   ],
   "CARR": [
     {
+      "date": "2026-12-20",
+      "total_score": 48.42,
+      "signal": "HOLD",
+      "fundamental_score": 86.71,
+      "sentiment_score": 50.27,
+      "technical_score": 2.25,
+      "macro_score": 24.13
+    },
+    {
       "date": "2026-12-13",
       "total_score": 63.1,
       "signal": "HOLD",
@@ -179665,6 +181510,15 @@
     }
   ],
   "ALL": [
+    {
+      "date": "2026-12-20",
+      "total_score": 37.81,
+      "signal": "SELL",
+      "fundamental_score": 24.5,
+      "sentiment_score": 2.43,
+      "technical_score": 58.28,
+      "macro_score": 86.91
+    },
     {
       "date": "2026-12-13",
       "total_score": 25.75,
@@ -180298,6 +182152,15 @@
   ],
   "OKE": [
     {
+      "date": "2026-12-20",
+      "total_score": 40.24,
+      "signal": "HOLD",
+      "fundamental_score": 23.6,
+      "sentiment_score": 50.0,
+      "technical_score": 63.8,
+      "macro_score": 34.97
+    },
+    {
       "date": "2026-12-13",
       "total_score": 48.06,
       "signal": "HOLD",
@@ -180930,6 +182793,15 @@
   ],
   "GWW": [
     {
+      "date": "2026-12-20",
+      "total_score": 60.51,
+      "signal": "HOLD",
+      "fundamental_score": 62.57,
+      "sentiment_score": 64.86,
+      "technical_score": 80.37,
+      "macro_score": 26.79
+    },
+    {
       "date": "2026-12-13",
       "total_score": 74.52,
       "signal": "BUY",
@@ -181553,6 +183425,15 @@
   ],
   "AJG": [
     {
+      "date": "2026-12-20",
+      "total_score": 63.85,
+      "signal": "HOLD",
+      "fundamental_score": 49.91,
+      "sentiment_score": 50.0,
+      "technical_score": 75.26,
+      "macro_score": 88.34
+    },
+    {
       "date": "2026-12-13",
       "total_score": 59.09,
       "signal": "HOLD",
@@ -182175,6 +184056,15 @@
     }
   ],
   "FAST": [
+    {
+      "date": "2026-12-20",
+      "total_score": 38.19,
+      "signal": "SELL",
+      "fundamental_score": 15.82,
+      "sentiment_score": 62.16,
+      "technical_score": 61.15,
+      "macro_score": 26.38
+    },
     {
       "date": "2026-12-13",
       "total_score": 36.28,
@@ -182808,6 +184698,15 @@
   ],
   "AME": [
     {
+      "date": "2026-12-20",
+      "total_score": 44.13,
+      "signal": "HOLD",
+      "fundamental_score": 27.58,
+      "sentiment_score": 60.0,
+      "technical_score": 71.57,
+      "macro_score": 25.97
+    },
+    {
       "date": "2026-12-13",
       "total_score": 51.46,
       "signal": "HOLD",
@@ -183439,6 +185338,15 @@
     }
   ],
   "PSA": [
+    {
+      "date": "2026-12-20",
+      "total_score": 49.81,
+      "signal": "HOLD",
+      "fundamental_score": 39.33,
+      "sentiment_score": 50.0,
+      "technical_score": 69.53,
+      "macro_score": 46.63
+    },
     {
       "date": "2026-12-13",
       "total_score": 52.19,
@@ -184072,6 +185980,15 @@
   ],
   "TGT": [
     {
+      "date": "2026-12-20",
+      "total_score": 90.61,
+      "signal": "BUY",
+      "fundamental_score": 98.92,
+      "sentiment_score": 70.0,
+      "technical_score": 89.57,
+      "macro_score": 88.96
+    },
+    {
       "date": "2026-12-13",
       "total_score": 72.77,
       "signal": "BUY",
@@ -184685,6 +186602,15 @@
     }
   ],
   "RKT": [
+    {
+      "date": "2026-12-20",
+      "total_score": 72.37,
+      "signal": "BUY",
+      "fundamental_score": 81.46,
+      "sentiment_score": 50.0,
+      "technical_score": 65.44,
+      "macro_score": 83.03
+    },
     {
       "date": "2026-12-13",
       "total_score": 64.51,
@@ -185308,6 +187234,15 @@
     }
   ],
   "FERG": [
+    {
+      "date": "2026-12-20",
+      "total_score": 46.94,
+      "signal": "HOLD",
+      "fundamental_score": 54.88,
+      "sentiment_score": 55.41,
+      "technical_score": 43.97,
+      "macro_score": 24.74
+    },
     {
       "date": "2026-12-13",
       "total_score": 67.06,
@@ -185940,6 +187875,15 @@
     }
   ],
   "CAH": [
+    {
+      "date": "2026-12-20",
+      "total_score": 52.17,
+      "signal": "HOLD",
+      "fundamental_score": 27.76,
+      "sentiment_score": 62.97,
+      "technical_score": 71.37,
+      "macro_score": 59.92
+    },
     {
       "date": "2026-12-13",
       "total_score": 54.96,
@@ -187837,6 +189781,15 @@
   ],
   "MET": [
     {
+      "date": "2026-12-20",
+      "total_score": 80.99,
+      "signal": "BUY",
+      "fundamental_score": 97.92,
+      "sentiment_score": 50.0,
+      "technical_score": 74.64,
+      "macro_score": 85.48
+    },
+    {
       "date": "2026-12-13",
       "total_score": 67.74,
       "signal": "HOLD",
@@ -189633,6 +191586,15 @@
     }
   ],
   "IDXX": [
+    {
+      "date": "2026-12-20",
+      "total_score": 48.53,
+      "signal": "HOLD",
+      "fundamental_score": 10.13,
+      "sentiment_score": 60.27,
+      "technical_score": 89.16,
+      "macro_score": 59.3
+    },
     {
       "date": "2026-12-13",
       "total_score": 50.91,
@@ -191991,6 +193953,15 @@
   ],
   "TER": [
     {
+      "date": "2026-12-20",
+      "total_score": 30.52,
+      "signal": "SELL",
+      "fundamental_score": 47.74,
+      "sentiment_score": 47.03,
+      "technical_score": 8.38,
+      "macro_score": 6.13
+    },
+    {
       "date": "2026-12-13",
       "total_score": 50.21,
       "signal": "HOLD",
@@ -193869,6 +195840,15 @@
   ],
   "ADSK": [
     {
+      "date": "2026-12-20",
+      "total_score": 21.0,
+      "signal": "SELL",
+      "fundamental_score": 7.87,
+      "sentiment_score": 55.14,
+      "technical_score": 21.47,
+      "macro_score": 7.98
+    },
+    {
       "date": "2026-12-13",
       "total_score": 44.06,
       "signal": "HOLD",
@@ -195115,6 +197095,15 @@
   ],
   "EXC": [
     {
+      "date": "2026-12-20",
+      "total_score": 51.51,
+      "signal": "HOLD",
+      "fundamental_score": 60.22,
+      "sentiment_score": 54.32,
+      "technical_score": 37.42,
+      "macro_score": 44.79
+    },
+    {
       "date": "2026-12-13",
       "total_score": 57.08,
       "signal": "HOLD",
@@ -195746,6 +197735,15 @@
     }
   ],
   "DHI": [
+    {
+      "date": "2026-12-20",
+      "total_score": 67.94,
+      "signal": "HOLD",
+      "fundamental_score": 94.21,
+      "sentiment_score": 44.59,
+      "technical_score": 32.11,
+      "macro_score": 79.96
+    },
     {
       "date": "2026-12-13",
       "total_score": 57.66,
@@ -198248,6 +200246,15 @@
   ],
   "FANG": [
     {
+      "date": "2026-12-20",
+      "total_score": 28.47,
+      "signal": "SELL",
+      "fundamental_score": 21.79,
+      "sentiment_score": 50.0,
+      "technical_score": 12.07,
+      "macro_score": 34.56
+    },
+    {
       "date": "2026-12-13",
       "total_score": 39.0,
       "signal": "SELL",
@@ -198879,6 +200886,15 @@
     }
   ],
   "XEL": [
+    {
+      "date": "2026-12-20",
+      "total_score": 63.58,
+      "signal": "HOLD",
+      "fundamental_score": 85.35,
+      "sentiment_score": 58.11,
+      "technical_score": 44.58,
+      "macro_score": 45.6
+    },
     {
       "date": "2026-12-13",
       "total_score": 69.38,
@@ -199512,6 +201528,15 @@
   ],
   "TRGP": [
     {
+      "date": "2026-12-20",
+      "total_score": 51.45,
+      "signal": "HOLD",
+      "fundamental_score": 35.44,
+      "sentiment_score": 50.0,
+      "technical_score": 95.5,
+      "macro_score": 35.17
+    },
+    {
       "date": "2026-12-13",
       "total_score": 58.36,
       "signal": "HOLD",
@@ -200143,6 +202168,15 @@
     }
   ],
   "CMG": [
+    {
+      "date": "2026-12-20",
+      "total_score": 64.24,
+      "signal": "HOLD",
+      "fundamental_score": 54.52,
+      "sentiment_score": 54.86,
+      "technical_score": 67.48,
+      "macro_score": 83.84
+    },
     {
       "date": "2026-12-13",
       "total_score": 54.73,
@@ -201408,6 +203442,15 @@
   ],
   "FITB": [
     {
+      "date": "2026-12-20",
+      "total_score": 47.42,
+      "signal": "HOLD",
+      "fundamental_score": 33.27,
+      "sentiment_score": 50.0,
+      "technical_score": 33.13,
+      "macro_score": 82.41
+    },
+    {
       "date": "2026-12-13",
       "total_score": 36.37,
       "signal": "SELL",
@@ -202039,6 +204082,15 @@
     }
   ],
   "ETR": [
+    {
+      "date": "2026-12-20",
+      "total_score": 47.7,
+      "signal": "HOLD",
+      "fundamental_score": 60.58,
+      "sentiment_score": 57.84,
+      "technical_score": 13.91,
+      "macro_score": 45.4
+    },
     {
       "date": "2026-12-13",
       "total_score": 57.68,
@@ -202672,6 +204724,15 @@
   ],
   "KR": [
     {
+      "date": "2026-12-20",
+      "total_score": 79.54,
+      "signal": "BUY",
+      "fundamental_score": 89.78,
+      "sentiment_score": 49.73,
+      "technical_score": 86.09,
+      "macro_score": 81.8
+    },
+    {
       "date": "2026-12-13",
       "total_score": 64.26,
       "signal": "HOLD",
@@ -203285,6 +205346,15 @@
     }
   ],
   "FIX": [
+    {
+      "date": "2026-12-20",
+      "total_score": 21.07,
+      "signal": "SELL",
+      "fundamental_score": 4.43,
+      "sentiment_score": 51.35,
+      "technical_score": 16.16,
+      "macro_score": 24.34
+    },
     {
       "date": "2026-12-13",
       "total_score": 32.44,
@@ -205164,6 +207234,15 @@
   ],
   "NDAQ": [
     {
+      "date": "2026-12-20",
+      "total_score": 59.49,
+      "signal": "HOLD",
+      "fundamental_score": 28.84,
+      "sentiment_score": 50.0,
+      "technical_score": 93.66,
+      "macro_score": 86.3
+    },
+    {
       "date": "2026-12-13",
       "total_score": 30.7,
       "signal": "SELL",
@@ -205795,6 +207874,15 @@
     }
   ],
   "OXY": [
+    {
+      "date": "2026-12-20",
+      "total_score": 65.92,
+      "signal": "HOLD",
+      "fundamental_score": 99.91,
+      "sentiment_score": 50.0,
+      "technical_score": 51.33,
+      "macro_score": 34.76
+    },
     {
       "date": "2026-12-13",
       "total_score": 69.66,
@@ -206428,6 +208516,15 @@
   ],
   "HSY": [
     {
+      "date": "2026-12-20",
+      "total_score": 58.61,
+      "signal": "HOLD",
+      "fundamental_score": 81.92,
+      "sentiment_score": 43.78,
+      "technical_score": 11.04,
+      "macro_score": 79.75
+    },
+    {
       "date": "2026-12-13",
       "total_score": 56.06,
       "signal": "HOLD",
@@ -207059,6 +209156,15 @@
     }
   ],
   "DAL": [
+    {
+      "date": "2026-12-20",
+      "total_score": 51.62,
+      "signal": "HOLD",
+      "fundamental_score": 62.3,
+      "sentiment_score": 59.19,
+      "technical_score": 47.65,
+      "macro_score": 25.36
+    },
     {
       "date": "2026-12-13",
       "total_score": 71.32,
@@ -208938,6 +211044,15 @@
   ],
   "YUM": [
     {
+      "date": "2026-12-20",
+      "total_score": 65.45,
+      "signal": "HOLD",
+      "fundamental_score": 53.98,
+      "sentiment_score": 53.24,
+      "technical_score": 76.48,
+      "macro_score": 83.44
+    },
+    {
       "date": "2026-12-13",
       "total_score": 53.15,
       "signal": "HOLD",
@@ -209569,6 +211684,15 @@
     }
   ],
   "EW": [
+    {
+      "date": "2026-12-20",
+      "total_score": 58.03,
+      "signal": "HOLD",
+      "fundamental_score": 34.09,
+      "sentiment_score": 62.7,
+      "technical_score": 88.34,
+      "macro_score": 59.71
+    },
     {
       "date": "2026-12-13",
       "total_score": 59.89,
@@ -210834,6 +212958,15 @@
   ],
   "ROK": [
     {
+      "date": "2026-12-20",
+      "total_score": 38.72,
+      "signal": "SELL",
+      "fundamental_score": 50.63,
+      "sentiment_score": 51.89,
+      "technical_score": 17.38,
+      "macro_score": 24.54
+    },
+    {
       "date": "2026-12-13",
       "total_score": 53.19,
       "signal": "HOLD",
@@ -211465,6 +213598,15 @@
     }
   ],
   "COIN": [
+    {
+      "date": "2026-12-20",
+      "total_score": 27.94,
+      "signal": "SELL",
+      "fundamental_score": 3.89,
+      "sentiment_score": 50.0,
+      "technical_score": 0.2,
+      "macro_score": 75.26
+    },
     {
       "date": "2026-12-13",
       "total_score": 16.57,
@@ -212098,6 +214240,15 @@
   ],
   "AMP": [
     {
+      "date": "2026-12-20",
+      "total_score": 46.21,
+      "signal": "HOLD",
+      "fundamental_score": 20.8,
+      "sentiment_score": 50.0,
+      "technical_score": 49.69,
+      "macro_score": 82.0
+    },
+    {
       "date": "2026-12-13",
       "total_score": 33.7,
       "signal": "SELL",
@@ -212729,6 +214880,15 @@
     }
   ],
   "CCL": [
+    {
+      "date": "2026-12-20",
+      "total_score": 66.41,
+      "signal": "HOLD",
+      "fundamental_score": 48.64,
+      "sentiment_score": 50.81,
+      "technical_score": 94.68,
+      "macro_score": 82.21
+    },
     {
       "date": "2026-12-13",
       "total_score": 55.25,
@@ -213362,6 +215522,15 @@
   ],
   "DDOG": [
     {
+      "date": "2026-12-20",
+      "total_score": 49.3,
+      "signal": "HOLD",
+      "fundamental_score": 60.4,
+      "sentiment_score": 68.65,
+      "technical_score": 43.76,
+      "macro_score": 9.82
+    },
+    {
       "date": "2026-12-13",
       "total_score": 62.9,
       "signal": "HOLD",
@@ -213994,6 +216163,15 @@
   ],
   "ARES": [
     {
+      "date": "2026-12-20",
+      "total_score": 42.62,
+      "signal": "HOLD",
+      "fundamental_score": 5.88,
+      "sentiment_score": 50.0,
+      "technical_score": 58.08,
+      "macro_score": 82.82
+    },
+    {
       "date": "2026-12-13",
       "total_score": 37.0,
       "signal": "SELL",
@@ -214625,6 +216803,15 @@
     }
   ],
   "WAB": [
+    {
+      "date": "2026-12-20",
+      "total_score": 45.94,
+      "signal": "HOLD",
+      "fundamental_score": 47.2,
+      "sentiment_score": 56.49,
+      "technical_score": 51.12,
+      "macro_score": 24.95
+    },
     {
       "date": "2026-12-13",
       "total_score": 63.06,
@@ -215890,6 +218077,15 @@
   ],
   "SYY": [
     {
+      "date": "2026-12-20",
+      "total_score": 65.35,
+      "signal": "HOLD",
+      "fundamental_score": 86.53,
+      "sentiment_score": 47.57,
+      "technical_score": 28.43,
+      "macro_score": 81.19
+    },
+    {
       "date": "2026-12-13",
       "total_score": 57.41,
       "signal": "HOLD",
@@ -216521,6 +218717,15 @@
     }
   ],
   "VMC": [
+    {
+      "date": "2026-12-20",
+      "total_score": 44.04,
+      "signal": "HOLD",
+      "fundamental_score": 13.74,
+      "sentiment_score": 45.68,
+      "technical_score": 59.1,
+      "macro_score": 80.16
+    },
     {
       "date": "2026-12-13",
       "total_score": 35.02,
@@ -217154,6 +219359,15 @@
   ],
   "PEG": [
     {
+      "date": "2026-12-20",
+      "total_score": 35.58,
+      "signal": "SELL",
+      "fundamental_score": 29.84,
+      "sentiment_score": 46.49,
+      "technical_score": 26.58,
+      "macro_score": 43.76
+    },
+    {
       "date": "2026-12-13",
       "total_score": 46.65,
       "signal": "HOLD",
@@ -217785,6 +219999,15 @@
     }
   ],
   "CIEN": [
+    {
+      "date": "2026-12-20",
+      "total_score": 40.81,
+      "signal": "HOLD",
+      "fundamental_score": 67.0,
+      "sentiment_score": 50.54,
+      "technical_score": 17.59,
+      "macro_score": 7.16
+    },
     {
       "date": "2026-12-13",
       "total_score": 56.31,
@@ -218418,6 +220641,15 @@
   ],
   "MCHP": [
     {
+      "date": "2026-12-20",
+      "total_score": 49.88,
+      "signal": "HOLD",
+      "fundamental_score": 98.82,
+      "sentiment_score": 44.86,
+      "technical_score": 12.88,
+      "macro_score": 5.93
+    },
+    {
       "date": "2026-12-13",
       "total_score": 68.09,
       "signal": "HOLD",
@@ -219050,6 +221282,15 @@
   ],
   "CBRE": [
     {
+      "date": "2026-12-20",
+      "total_score": 36.34,
+      "signal": "SELL",
+      "fundamental_score": 30.74,
+      "sentiment_score": 50.0,
+      "technical_score": 23.52,
+      "macro_score": 44.38
+    },
+    {
       "date": "2026-12-13",
       "total_score": 41.43,
       "signal": "HOLD",
@@ -219681,6 +221922,15 @@
     }
   ],
   "AIG": [
+    {
+      "date": "2026-12-20",
+      "total_score": 64.17,
+      "signal": "HOLD",
+      "fundamental_score": 70.98,
+      "sentiment_score": 50.0,
+      "technical_score": 47.44,
+      "macro_score": 80.78
+    },
     {
       "date": "2026-12-13",
       "total_score": 50.51,
@@ -221568,6 +223818,15 @@
     }
   ],
   "NUE": [
+    {
+      "date": "2026-12-20",
+      "total_score": 65.49,
+      "signal": "HOLD",
+      "fundamental_score": 37.61,
+      "sentiment_score": 62.43,
+      "technical_score": 91.21,
+      "macro_score": 86.09
+    },
     {
       "date": "2026-12-13",
       "total_score": 46.07,
@@ -223791,6 +226050,15 @@
   ],
   "GRMN": [
     {
+      "date": "2026-12-20",
+      "total_score": 34.35,
+      "signal": "SELL",
+      "fundamental_score": 22.78,
+      "sentiment_score": 58.92,
+      "technical_score": 53.17,
+      "macro_score": 8.18
+    },
+    {
       "date": "2026-12-13",
       "total_score": 58.2,
       "signal": "HOLD",
@@ -225046,6 +227314,15 @@
   ],
   "ED": [
     {
+      "date": "2026-12-20",
+      "total_score": 52.99,
+      "signal": "HOLD",
+      "fundamental_score": 59.58,
+      "sentiment_score": 51.62,
+      "technical_score": 49.08,
+      "macro_score": 44.58
+    },
+    {
       "date": "2026-12-13",
       "total_score": 69.02,
       "signal": "HOLD",
@@ -226300,6 +228577,15 @@
     }
   ],
   "MLM": [
+    {
+      "date": "2026-12-20",
+      "total_score": 43.14,
+      "signal": "HOLD",
+      "fundamental_score": 26.94,
+      "sentiment_score": 47.84,
+      "technical_score": 27.81,
+      "macro_score": 81.39
+    },
     {
       "date": "2026-12-13",
       "total_score": 35.45,
@@ -227565,6 +229851,15 @@
   ],
   "COHR": [
     {
+      "date": "2026-12-20",
+      "total_score": 50.11,
+      "signal": "HOLD",
+      "fundamental_score": 64.56,
+      "sentiment_score": 61.62,
+      "technical_score": 50.31,
+      "macro_score": 8.59
+    },
+    {
       "date": "2026-12-13",
       "total_score": 67.04,
       "signal": "HOLD",
@@ -228196,6 +230491,15 @@
     }
   ],
   "ODFL": [
+    {
+      "date": "2026-12-20",
+      "total_score": 42.22,
+      "signal": "HOLD",
+      "fundamental_score": 69.08,
+      "sentiment_score": 44.32,
+      "technical_score": 11.86,
+      "macro_score": 23.72
+    },
     {
       "date": "2026-12-13",
       "total_score": 56.9,
@@ -228829,6 +231133,15 @@
   ],
   "VTR": [
     {
+      "date": "2026-12-20",
+      "total_score": 51.5,
+      "signal": "HOLD",
+      "fundamental_score": 40.6,
+      "sentiment_score": 50.0,
+      "technical_score": 76.89,
+      "macro_score": 44.99
+    },
+    {
       "date": "2026-12-13",
       "total_score": 49.47,
       "signal": "HOLD",
@@ -229460,6 +231773,15 @@
     }
   ],
   "KDP": [
+    {
+      "date": "2026-12-20",
+      "total_score": 62.01,
+      "signal": "HOLD",
+      "fundamental_score": 53.07,
+      "sentiment_score": 57.3,
+      "technical_score": 55.21,
+      "macro_score": 85.07
+    },
     {
       "date": "2026-12-13",
       "total_score": 47.62,
@@ -230716,6 +233038,15 @@
   ],
   "LITE": [
     {
+      "date": "2026-12-20",
+      "total_score": 47.77,
+      "signal": "HOLD",
+      "fundamental_score": 71.61,
+      "sentiment_score": 63.24,
+      "technical_score": 24.54,
+      "macro_score": 9.0
+    },
+    {
       "date": "2026-12-13",
       "total_score": 65.17,
       "signal": "HOLD",
@@ -231347,6 +233678,15 @@
     }
   ],
   "KEYS": [
+    {
+      "date": "2026-12-20",
+      "total_score": 35.33,
+      "signal": "SELL",
+      "fundamental_score": 31.19,
+      "sentiment_score": 60.81,
+      "technical_score": 40.49,
+      "macro_score": 8.38
+    },
     {
       "date": "2026-12-13",
       "total_score": 52.92,
@@ -232593,6 +234933,15 @@
     }
   ],
   "PCG": [
+    {
+      "date": "2026-12-20",
+      "total_score": 46.3,
+      "signal": "HOLD",
+      "fundamental_score": 57.14,
+      "sentiment_score": 42.16,
+      "technical_score": 35.17,
+      "macro_score": 43.15
+    },
     {
       "date": "2026-12-13",
       "total_score": 58.99,
@@ -233858,6 +236207,15 @@
   ],
   "MSCI": [
     {
+      "date": "2026-12-20",
+      "total_score": 63.33,
+      "signal": "HOLD",
+      "fundamental_score": 51.9,
+      "sentiment_score": 50.0,
+      "technical_score": 73.62,
+      "macro_score": 84.05
+    },
+    {
       "date": "2026-12-13",
       "total_score": 57.48,
       "signal": "HOLD",
@@ -235122,6 +237480,15 @@
   ],
   "HIG": [
     {
+      "date": "2026-12-20",
+      "total_score": 45.16,
+      "signal": "HOLD",
+      "fundamental_score": 25.68,
+      "sentiment_score": 50.0,
+      "technical_score": 38.65,
+      "macro_score": 79.55
+    },
+    {
       "date": "2026-12-13",
       "total_score": 36.74,
       "signal": "SELL",
@@ -235753,6 +238120,15 @@
     }
   ],
   "CCI": [
+    {
+      "date": "2026-12-20",
+      "total_score": 62.41,
+      "signal": "HOLD",
+      "fundamental_score": 61.12,
+      "sentiment_score": 50.0,
+      "technical_score": 93.05,
+      "macro_score": 44.17
+    },
     {
       "date": "2026-12-13",
       "total_score": 59.11,
@@ -237000,6 +239376,15 @@
   ],
   "BE": [
     {
+      "date": "2026-12-20",
+      "total_score": 47.02,
+      "signal": "HOLD",
+      "fundamental_score": 84.99,
+      "sentiment_score": 1.62,
+      "technical_score": 57.06,
+      "macro_score": 26.58
+    },
+    {
       "date": "2026-12-13",
       "total_score": 49.93,
       "signal": "HOLD",
@@ -237631,6 +240016,15 @@
     }
   ],
   "EL": [
+    {
+      "date": "2026-12-20",
+      "total_score": 72.32,
+      "signal": "BUY",
+      "fundamental_score": 90.51,
+      "sentiment_score": 48.38,
+      "technical_score": 52.76,
+      "macro_score": 81.6
+    },
     {
       "date": "2026-12-13",
       "total_score": 67.63,
@@ -239510,6 +241904,15 @@
   ],
   "IR": [
     {
+      "date": "2026-12-20",
+      "total_score": 47.39,
+      "signal": "HOLD",
+      "fundamental_score": 52.71,
+      "sentiment_score": 41.62,
+      "technical_score": 68.51,
+      "macro_score": 23.31
+    },
+    {
       "date": "2026-12-13",
       "total_score": 64.61,
       "signal": "HOLD",
@@ -240765,6 +243168,15 @@
   ],
   "LVS": [
     {
+      "date": "2026-12-20",
+      "total_score": 25.95,
+      "signal": "SELL",
+      "fundamental_score": 16.46,
+      "sentiment_score": 25.41,
+      "technical_score": 1.23,
+      "macro_score": 73.62
+    },
+    {
       "date": "2026-12-13",
       "total_score": 21.6,
       "signal": "SELL",
@@ -241396,6 +243808,15 @@
     }
   ],
   "WDAY": [
+    {
+      "date": "2026-12-20",
+      "total_score": 31.27,
+      "signal": "SELL",
+      "fundamental_score": 29.57,
+      "sentiment_score": 48.65,
+      "technical_score": 41.31,
+      "macro_score": 6.54
+    },
     {
       "date": "2026-12-13",
       "total_score": 53.33,
@@ -243925,6 +246346,15 @@
   ],
   "PYPL": [
     {
+      "date": "2026-12-20",
+      "total_score": 49.4,
+      "signal": "HOLD",
+      "fundamental_score": 28.3,
+      "sentiment_score": 50.0,
+      "technical_score": 49.28,
+      "macro_score": 84.25
+    },
+    {
       "date": "2026-12-13",
       "total_score": 45.94,
       "signal": "HOLD",
@@ -244557,6 +246987,15 @@
   ],
   "WEC": [
     {
+      "date": "2026-12-20",
+      "total_score": 51.99,
+      "signal": "HOLD",
+      "fundamental_score": 53.35,
+      "sentiment_score": 46.76,
+      "technical_score": 61.96,
+      "macro_score": 43.97
+    },
+    {
       "date": "2026-12-13",
       "total_score": 65.86,
       "signal": "HOLD",
@@ -245188,6 +247627,15 @@
     }
   ],
   "EBAY": [
+    {
+      "date": "2026-12-20",
+      "total_score": 45.99,
+      "signal": "HOLD",
+      "fundamental_score": 32.91,
+      "sentiment_score": 52.97,
+      "technical_score": 22.49,
+      "macro_score": 83.23
+    },
     {
       "date": "2026-12-13",
       "total_score": 40.48,
@@ -246453,6 +248901,15 @@
   ],
   "NRG": [
     {
+      "date": "2026-12-20",
+      "total_score": 40.32,
+      "signal": "HOLD",
+      "fundamental_score": 54.61,
+      "sentiment_score": 27.3,
+      "technical_score": 32.31,
+      "macro_score": 40.9
+    },
+    {
       "date": "2026-12-13",
       "total_score": 54.2,
       "signal": "HOLD",
@@ -247708,6 +250165,15 @@
   ],
   "RMD": [
     {
+      "date": "2026-12-20",
+      "total_score": 40.98,
+      "signal": "HOLD",
+      "fundamental_score": 10.58,
+      "sentiment_score": 43.51,
+      "technical_score": 75.66,
+      "macro_score": 57.46
+    },
+    {
       "date": "2026-12-13",
       "total_score": 40.81,
       "signal": "HOLD",
@@ -248339,6 +250805,15 @@
     }
   ],
   "LYV": [
+    {
+      "date": "2026-12-20",
+      "total_score": 71.78,
+      "signal": "BUY",
+      "fundamental_score": 80.11,
+      "sentiment_score": 54.05,
+      "technical_score": 91.62,
+      "macro_score": 51.33
+    },
     {
       "date": "2026-12-13",
       "total_score": 56.65,
@@ -248972,6 +251447,15 @@
   ],
   "EQT": [
     {
+      "date": "2026-12-20",
+      "total_score": 36.28,
+      "signal": "SELL",
+      "fundamental_score": 33.63,
+      "sentiment_score": 50.0,
+      "technical_score": 28.63,
+      "macro_score": 33.95
+    },
+    {
       "date": "2026-12-13",
       "total_score": 41.42,
       "signal": "HOLD",
@@ -249603,6 +252087,15 @@
     }
   ],
   "GEHC": [
+    {
+      "date": "2026-12-20",
+      "total_score": 60.09,
+      "signal": "HOLD",
+      "fundamental_score": 76.49,
+      "sentiment_score": 45.14,
+      "technical_score": 47.85,
+      "macro_score": 57.67
+    },
     {
       "date": "2026-12-13",
       "total_score": 67.25,
@@ -250625,6 +253118,15 @@
   ],
   "PRU": [
     {
+      "date": "2026-12-20",
+      "total_score": 63.62,
+      "signal": "HOLD",
+      "fundamental_score": 66.46,
+      "sentiment_score": 50.0,
+      "technical_score": 52.97,
+      "macro_score": 80.57
+    },
+    {
       "date": "2026-12-13",
       "total_score": 53.6,
       "signal": "HOLD",
@@ -251247,6 +253749,15 @@
     }
   ],
   "KMB": [
+    {
+      "date": "2026-12-20",
+      "total_score": 67.8,
+      "signal": "HOLD",
+      "fundamental_score": 70.16,
+      "sentiment_score": 63.51,
+      "technical_score": 43.35,
+      "macro_score": 86.5
+    },
     {
       "date": "2026-12-13",
       "total_score": 55.45,
@@ -251879,6 +254390,15 @@
     }
   ],
   "CPRT": [
+    {
+      "date": "2026-12-20",
+      "total_score": 34.11,
+      "signal": "SELL",
+      "fundamental_score": 30.11,
+      "sentiment_score": 37.3,
+      "technical_score": 51.53,
+      "macro_score": 22.9
+    },
     {
       "date": "2026-12-13",
       "total_score": 48.71,
@@ -253776,6 +256296,15 @@
   ],
   "TTWO": [
     {
+      "date": "2026-12-20",
+      "total_score": 56.94,
+      "signal": "HOLD",
+      "fundamental_score": 92.77,
+      "sentiment_score": 49.46,
+      "technical_score": 6.13,
+      "macro_score": 50.72
+    },
+    {
       "date": "2026-12-13",
       "total_score": 62.92,
       "signal": "HOLD",
@@ -254407,6 +256936,15 @@
     }
   ],
   "EME": [
+    {
+      "date": "2026-12-20",
+      "total_score": 30.39,
+      "signal": "SELL",
+      "fundamental_score": 29.66,
+      "sentiment_score": 39.46,
+      "technical_score": 31.9,
+      "macro_score": 23.11
+    },
     {
       "date": "2026-12-13",
       "total_score": 41.43,
@@ -255618,6 +258156,15 @@
   ],
   "STT": [
     {
+      "date": "2026-12-20",
+      "total_score": 54.24,
+      "signal": "HOLD",
+      "fundamental_score": 58.23,
+      "sentiment_score": 50.0,
+      "technical_score": 21.27,
+      "macro_score": 82.62
+    },
+    {
       "date": "2026-12-13",
       "total_score": 49.42,
       "signal": "HOLD",
@@ -256249,6 +258796,15 @@
     }
   ],
   "MTB": [
+    {
+      "date": "2026-12-20",
+      "total_score": 53.95,
+      "signal": "HOLD",
+      "fundamental_score": 54.43,
+      "sentiment_score": 50.0,
+      "technical_score": 32.52,
+      "macro_score": 76.69
+    },
     {
       "date": "2026-12-13",
       "total_score": 42.77,
@@ -256882,6 +259438,15 @@
   ],
   "ACGL": [
     {
+      "date": "2026-12-20",
+      "total_score": 53.19,
+      "signal": "HOLD",
+      "fundamental_score": 21.88,
+      "sentiment_score": 50.0,
+      "technical_score": 83.23,
+      "macro_score": 79.35
+    },
+    {
       "date": "2026-12-13",
       "total_score": 42.86,
       "signal": "HOLD",
@@ -257513,6 +260078,15 @@
     }
   ],
   "A": [
+    {
+      "date": "2026-12-20",
+      "total_score": 35.71,
+      "signal": "SELL",
+      "fundamental_score": 15.37,
+      "sentiment_score": 0.27,
+      "technical_score": 94.89,
+      "macro_score": 59.1
+    },
     {
       "date": "2026-12-13",
       "total_score": 34.58,
@@ -258778,6 +261352,15 @@
   ],
   "UAL": [
     {
+      "date": "2026-12-20",
+      "total_score": 46.79,
+      "signal": "HOLD",
+      "fundamental_score": 74.5,
+      "sentiment_score": 44.05,
+      "technical_score": 24.34,
+      "macro_score": 23.52
+    },
+    {
       "date": "2026-12-13",
       "total_score": 68.17,
       "signal": "HOLD",
@@ -259409,6 +261992,15 @@
     }
   ],
   "HBAN": [
+    {
+      "date": "2026-12-20",
+      "total_score": 52.09,
+      "signal": "HOLD",
+      "fundamental_score": 56.33,
+      "sentiment_score": 50.0,
+      "technical_score": 21.06,
+      "macro_score": 76.07
+    },
     {
       "date": "2026-12-13",
       "total_score": 40.6,
@@ -260042,6 +262634,15 @@
   ],
   "OTIS": [
     {
+      "date": "2026-12-20",
+      "total_score": 43.97,
+      "signal": "HOLD",
+      "fundamental_score": 57.78,
+      "sentiment_score": 32.97,
+      "technical_score": 55.62,
+      "macro_score": 22.09
+    },
+    {
       "date": "2026-12-13",
       "total_score": 52.54,
       "signal": "HOLD",
@@ -260673,6 +263274,15 @@
     }
   ],
   "ROP": [
+    {
+      "date": "2026-12-20",
+      "total_score": 47.64,
+      "signal": "HOLD",
+      "fundamental_score": 51.72,
+      "sentiment_score": 54.59,
+      "technical_score": 70.76,
+      "macro_score": 7.77
+    },
     {
       "date": "2026-12-13",
       "total_score": 70.85,
@@ -262570,6 +265180,15 @@
   ],
   "AXON": [
     {
+      "date": "2026-12-20",
+      "total_score": 38.88,
+      "signal": "SELL",
+      "fundamental_score": 57.32,
+      "sentiment_score": 46.22,
+      "technical_score": 14.11,
+      "macro_score": 23.93
+    },
+    {
       "date": "2026-12-13",
       "total_score": 49.3,
       "signal": "HOLD",
@@ -263201,6 +265820,15 @@
     }
   ],
   "PAYX": [
+    {
+      "date": "2026-12-20",
+      "total_score": 26.89,
+      "signal": "SELL",
+      "fundamental_score": 16.91,
+      "sentiment_score": 48.92,
+      "technical_score": 42.33,
+      "macro_score": 6.75
+    },
     {
       "date": "2026-12-13",
       "total_score": 49.72,
@@ -263834,6 +266462,15 @@
   ],
   "DG": [
     {
+      "date": "2026-12-20",
+      "total_score": 68.77,
+      "signal": "HOLD",
+      "fundamental_score": 69.44,
+      "sentiment_score": 40.81,
+      "technical_score": 85.07,
+      "macro_score": 78.94
+    },
+    {
       "date": "2026-12-13",
       "total_score": 59.25,
       "signal": "HOLD",
@@ -264465,6 +267102,15 @@
     }
   ],
   "ADM": [
+    {
+      "date": "2026-12-20",
+      "total_score": 52.83,
+      "signal": "HOLD",
+      "fundamental_score": 59.76,
+      "sentiment_score": 37.84,
+      "technical_score": 31.29,
+      "macro_score": 78.53
+    },
     {
       "date": "2026-12-13",
       "total_score": 38.61,
@@ -268656,6 +271302,15 @@
   ],
   "IRM": [
     {
+      "date": "2026-12-20",
+      "total_score": 45.3,
+      "signal": "HOLD",
+      "fundamental_score": 43.94,
+      "sentiment_score": 50.0,
+      "technical_score": 43.56,
+      "macro_score": 43.35
+    },
+    {
       "date": "2026-12-13",
       "total_score": 41.29,
       "signal": "HOLD",
@@ -269287,6 +271942,15 @@
     }
   ],
   "EXR": [
+    {
+      "date": "2026-12-20",
+      "total_score": 64.88,
+      "signal": "HOLD",
+      "fundamental_score": 80.02,
+      "sentiment_score": 50.0,
+      "technical_score": 72.19,
+      "macro_score": 43.56
+    },
     {
       "date": "2026-12-13",
       "total_score": 66.98,
@@ -270552,6 +273216,15 @@
   ],
   "FISV": [
     {
+      "date": "2026-12-20",
+      "total_score": 54.95,
+      "signal": "HOLD",
+      "fundamental_score": 46.47,
+      "sentiment_score": 50.0,
+      "technical_score": 52.15,
+      "macro_score": 75.66
+    },
+    {
       "date": "2026-12-13",
       "total_score": 34.11,
       "signal": "SELL",
@@ -271184,6 +273857,15 @@
   ],
   "CTSH": [
     {
+      "date": "2026-12-20",
+      "total_score": 43.77,
+      "signal": "HOLD",
+      "fundamental_score": 68.44,
+      "sentiment_score": 35.14,
+      "technical_score": 50.92,
+      "macro_score": 4.5
+    },
+    {
       "date": "2026-12-13",
       "total_score": 66.84,
       "signal": "HOLD",
@@ -271815,6 +274497,15 @@
     }
   ],
   "FICO": [
+    {
+      "date": "2026-12-20",
+      "total_score": 12.49,
+      "signal": "SELL",
+      "fundamental_score": 31.74,
+      "sentiment_score": 12.16,
+      "technical_score": 0.41,
+      "macro_score": 1.02
+    },
     {
       "date": "2026-12-13",
       "total_score": 33.48,
@@ -273080,6 +275771,15 @@
   ],
   "DOV": [
     {
+      "date": "2026-12-20",
+      "total_score": 36.84,
+      "signal": "SELL",
+      "fundamental_score": 61.21,
+      "sentiment_score": 33.78,
+      "technical_score": 14.93,
+      "macro_score": 22.29
+    },
+    {
       "date": "2026-12-13",
       "total_score": 52.56,
       "signal": "HOLD",
@@ -274344,6 +277044,15 @@
   ],
   "WAT": [
     {
+      "date": "2026-12-20",
+      "total_score": 57.1,
+      "signal": "HOLD",
+      "fundamental_score": 33.45,
+      "sentiment_score": 57.03,
+      "technical_score": 93.25,
+      "macro_score": 58.69
+    },
+    {
       "date": "2026-12-13",
       "total_score": 56.54,
       "signal": "HOLD",
@@ -274975,6 +277684,15 @@
     }
   ],
   "TPR": [
+    {
+      "date": "2026-12-20",
+      "total_score": 29.93,
+      "signal": "SELL",
+      "fundamental_score": 18.63,
+      "sentiment_score": 29.46,
+      "technical_score": 9.82,
+      "macro_score": 74.85
+    },
     {
       "date": "2026-12-13",
       "total_score": 25.59,
@@ -275608,6 +278326,15 @@
   ],
   "RJF": [
     {
+      "date": "2026-12-20",
+      "total_score": 59.86,
+      "signal": "HOLD",
+      "fundamental_score": 60.13,
+      "sentiment_score": 50.0,
+      "technical_score": 48.67,
+      "macro_score": 78.32
+    },
+    {
       "date": "2026-12-13",
       "total_score": 45.1,
       "signal": "HOLD",
@@ -276240,6 +278967,15 @@
   ],
   "VICI": [
     {
+      "date": "2026-12-20",
+      "total_score": 37.41,
+      "signal": "SELL",
+      "fundamental_score": 43.22,
+      "sentiment_score": 50.0,
+      "technical_score": 9.61,
+      "macro_score": 41.51
+    },
+    {
       "date": "2026-12-13",
       "total_score": 39.8,
       "signal": "SELL",
@@ -276871,6 +279607,15 @@
     }
   ],
   "XYL": [
+    {
+      "date": "2026-12-20",
+      "total_score": 30.75,
+      "signal": "SELL",
+      "fundamental_score": 54.7,
+      "sentiment_score": 27.03,
+      "technical_score": 7.16,
+      "macro_score": 21.27
+    },
     {
       "date": "2026-12-13",
       "total_score": 47.33,
@@ -278136,6 +280881,15 @@
   ],
   "TDY": [
     {
+      "date": "2026-12-20",
+      "total_score": 37.7,
+      "signal": "SELL",
+      "fundamental_score": 28.66,
+      "sentiment_score": 40.54,
+      "technical_score": 84.46,
+      "macro_score": 5.32
+    },
+    {
       "date": "2026-12-13",
       "total_score": 58.46,
       "signal": "HOLD",
@@ -278758,6 +281512,15 @@
     }
   ],
   "CHTR": [
+    {
+      "date": "2026-12-20",
+      "total_score": 62.56,
+      "signal": "HOLD",
+      "fundamental_score": 82.55,
+      "sentiment_score": 42.97,
+      "technical_score": 58.9,
+      "macro_score": 50.31
+    },
     {
       "date": "2026-12-13",
       "total_score": 53.38,
@@ -279390,6 +282153,15 @@
     }
   ],
   "AEE": [
+    {
+      "date": "2026-12-20",
+      "total_score": 36.7,
+      "signal": "SELL",
+      "fundamental_score": 22.15,
+      "sentiment_score": 38.38,
+      "technical_score": 56.44,
+      "macro_score": 42.74
+    },
     {
       "date": "2026-12-13",
       "total_score": 52.06,
@@ -280628,6 +283400,15 @@
   ],
   "ULTA": [
     {
+      "date": "2026-12-20",
+      "total_score": 58.71,
+      "signal": "HOLD",
+      "fundamental_score": 50.09,
+      "sentiment_score": 34.86,
+      "technical_score": 81.8,
+      "macro_score": 76.28
+    },
+    {
       "date": "2026-12-13",
       "total_score": 51.65,
       "signal": "HOLD",
@@ -281259,6 +284040,15 @@
     }
   ],
   "XYZ": [
+    {
+      "date": "2026-12-20",
+      "total_score": 38.97,
+      "signal": "SELL",
+      "fundamental_score": 53.89,
+      "sentiment_score": 53.51,
+      "technical_score": 28.02,
+      "macro_score": 7.36
+    },
     {
       "date": "2026-12-13",
       "total_score": 66.38,
@@ -282524,6 +285314,15 @@
   ],
   "HPE": [
     {
+      "date": "2026-12-20",
+      "total_score": 65.5,
+      "signal": "HOLD",
+      "fundamental_score": 90.69,
+      "sentiment_score": 64.05,
+      "technical_score": 73.21,
+      "macro_score": 9.2
+    },
+    {
       "date": "2026-12-13",
       "total_score": 77.12,
       "signal": "BUY",
@@ -283155,6 +285954,15 @@
     }
   ],
   "LEN": [
+    {
+      "date": "2026-12-20",
+      "total_score": 56.72,
+      "signal": "HOLD",
+      "fundamental_score": 99.1,
+      "sentiment_score": 14.05,
+      "technical_score": 20.45,
+      "macro_score": 68.51
+    },
     {
       "date": "2026-12-13",
       "total_score": 47.99,
@@ -284410,6 +287218,15 @@
     }
   ],
   "DTE": [
+    {
+      "date": "2026-12-20",
+      "total_score": 43.6,
+      "signal": "HOLD",
+      "fundamental_score": 65.37,
+      "sentiment_score": 36.49,
+      "technical_score": 15.75,
+      "macro_score": 42.54
+    },
     {
       "date": "2026-12-13",
       "total_score": 58.39,
@@ -286307,6 +289124,15 @@
   ],
   "TPL": [
     {
+      "date": "2026-12-20",
+      "total_score": 20.24,
+      "signal": "SELL",
+      "fundamental_score": 2.26,
+      "sentiment_score": 50.0,
+      "technical_score": 8.79,
+      "macro_score": 33.33
+    },
+    {
       "date": "2026-12-13",
       "total_score": 21.03,
       "signal": "SELL",
@@ -286938,6 +289764,15 @@
     }
   ],
   "ATO": [
+    {
+      "date": "2026-12-20",
+      "total_score": 34.08,
+      "signal": "SELL",
+      "fundamental_score": 28.93,
+      "sentiment_score": 35.41,
+      "technical_score": 36.4,
+      "macro_score": 42.33
+    },
     {
       "date": "2026-12-13",
       "total_score": 46.76,
@@ -287571,6 +290406,15 @@
   ],
   "PPG": [
     {
+      "date": "2026-12-20",
+      "total_score": 46.05,
+      "signal": "HOLD",
+      "fundamental_score": 41.95,
+      "sentiment_score": 31.08,
+      "technical_score": 42.13,
+      "macro_score": 75.46
+    },
+    {
       "date": "2026-12-13",
       "total_score": 48.14,
       "signal": "HOLD",
@@ -288202,6 +291046,15 @@
     }
   ],
   "KHC": [
+    {
+      "date": "2026-12-20",
+      "total_score": 60.36,
+      "signal": "HOLD",
+      "fundamental_score": 75.95,
+      "sentiment_score": 35.95,
+      "technical_score": 41.92,
+      "macro_score": 77.3
+    },
     {
       "date": "2026-12-13",
       "total_score": 58.63,
@@ -288835,6 +291688,15 @@
   ],
   "TSCO": [
     {
+      "date": "2026-12-20",
+      "total_score": 64.55,
+      "signal": "HOLD",
+      "fundamental_score": 84.81,
+      "sentiment_score": 20.81,
+      "technical_score": 71.78,
+      "macro_score": 70.55
+    },
+    {
       "date": "2026-12-13",
       "total_score": 52.14,
       "signal": "HOLD",
@@ -289467,6 +292329,15 @@
   ],
   "ON": [
     {
+      "date": "2026-12-20",
+      "total_score": 39.2,
+      "signal": "SELL",
+      "fundamental_score": 94.48,
+      "sentiment_score": 0.0,
+      "technical_score": 28.22,
+      "macro_score": 4.7
+    },
+    {
       "date": "2026-12-13",
       "total_score": 52.6,
       "signal": "HOLD",
@@ -290098,6 +292969,15 @@
     }
   ],
   "FE": [
+    {
+      "date": "2026-12-20",
+      "total_score": 48.55,
+      "signal": "HOLD",
+      "fundamental_score": 68.99,
+      "sentiment_score": 32.7,
+      "technical_score": 38.24,
+      "macro_score": 41.72
+    },
     {
       "date": "2026-12-13",
       "total_score": 66.67,
@@ -291353,6 +294233,15 @@
     }
   ],
   "BIIB": [
+    {
+      "date": "2026-12-20",
+      "total_score": 60.32,
+      "signal": "HOLD",
+      "fundamental_score": 42.04,
+      "sentiment_score": 52.16,
+      "technical_score": 100.0,
+      "macro_score": 58.08
+    },
     {
       "date": "2026-12-13",
       "total_score": 59.82,
@@ -293250,6 +296139,15 @@
   ],
   "CBOE": [
     {
+      "date": "2026-12-20",
+      "total_score": 53.54,
+      "signal": "HOLD",
+      "fundamental_score": 13.11,
+      "sentiment_score": 50.0,
+      "technical_score": 98.57,
+      "macro_score": 80.98
+    },
+    {
       "date": "2026-12-13",
       "total_score": 44.13,
       "signal": "HOLD",
@@ -295146,6 +298044,15 @@
   ],
   "VEEV": [
     {
+      "date": "2026-12-20",
+      "total_score": 43.97,
+      "signal": "HOLD",
+      "fundamental_score": 6.6,
+      "sentiment_score": 52.43,
+      "technical_score": 84.66,
+      "macro_score": 58.28
+    },
+    {
       "date": "2026-12-13",
       "total_score": 43.73,
       "signal": "HOLD",
@@ -295778,6 +298685,15 @@
   ],
   "HAL": [
     {
+      "date": "2026-12-20",
+      "total_score": 49.21,
+      "signal": "HOLD",
+      "fundamental_score": 80.83,
+      "sentiment_score": 50.0,
+      "technical_score": 6.95,
+      "macro_score": 33.74
+    },
+    {
       "date": "2026-12-13",
       "total_score": 51.77,
       "signal": "HOLD",
@@ -296409,6 +299325,15 @@
     }
   ],
   "IQV": [
+    {
+      "date": "2026-12-20",
+      "total_score": 64.06,
+      "signal": "HOLD",
+      "fundamental_score": 53.71,
+      "sentiment_score": 52.7,
+      "technical_score": 96.11,
+      "macro_score": 58.49
+    },
     {
       "date": "2026-12-13",
       "total_score": 60.5,
@@ -297674,6 +300599,15 @@
   ],
   "STLD": [
     {
+      "date": "2026-12-20",
+      "total_score": 39.12,
+      "signal": "SELL",
+      "fundamental_score": 22.69,
+      "sentiment_score": 40.0,
+      "technical_score": 28.83,
+      "macro_score": 78.73
+    },
+    {
       "date": "2026-12-13",
       "total_score": 32.38,
       "signal": "SELL",
@@ -298305,6 +301239,15 @@
     }
   ],
   "DVN": [
+    {
+      "date": "2026-12-20",
+      "total_score": 45.27,
+      "signal": "HOLD",
+      "fundamental_score": 68.17,
+      "sentiment_score": 50.0,
+      "technical_score": 10.22,
+      "macro_score": 34.15
+    },
     {
       "date": "2026-12-13",
       "total_score": 59.54,
@@ -299561,6 +302504,15 @@
   ],
   "PPL": [
     {
+      "date": "2026-12-20",
+      "total_score": 36.44,
+      "signal": "SELL",
+      "fundamental_score": 39.96,
+      "sentiment_score": 30.81,
+      "technical_score": 34.97,
+      "macro_score": 41.31
+    },
+    {
       "date": "2026-12-13",
       "total_score": 48.5,
       "signal": "HOLD",
@@ -300174,6 +303126,15 @@
     }
   ],
   "CFG": [
+    {
+      "date": "2026-12-20",
+      "total_score": 42.18,
+      "signal": "HOLD",
+      "fundamental_score": 25.05,
+      "sentiment_score": 50.0,
+      "technical_score": 31.08,
+      "macro_score": 74.23
+    },
     {
       "date": "2026-12-13",
       "total_score": 23.73,
@@ -300807,6 +303768,15 @@
   ],
   "ROL": [
     {
+      "date": "2026-12-20",
+      "total_score": 29.61,
+      "signal": "SELL",
+      "fundamental_score": 21.34,
+      "sentiment_score": 19.73,
+      "technical_score": 20.25,
+      "macro_score": 70.35
+    },
+    {
       "date": "2026-12-13",
       "total_score": 24.11,
       "signal": "SELL",
@@ -301438,6 +304408,15 @@
     }
   ],
   "HUBB": [
+    {
+      "date": "2026-12-20",
+      "total_score": 27.33,
+      "signal": "SELL",
+      "fundamental_score": 40.05,
+      "sentiment_score": 27.84,
+      "technical_score": 15.54,
+      "macro_score": 21.47
+    },
     {
       "date": "2026-12-13",
       "total_score": 44.32,
@@ -302071,6 +305050,15 @@
   ],
   "MTD": [
     {
+      "date": "2026-12-20",
+      "total_score": 56.63,
+      "signal": "HOLD",
+      "fundamental_score": 57.69,
+      "sentiment_score": 43.24,
+      "technical_score": 67.28,
+      "macro_score": 57.26
+    },
+    {
       "date": "2026-12-13",
       "total_score": 63.03,
       "signal": "HOLD",
@@ -302693,6 +305681,15 @@
     }
   ],
   "CNP": [
+    {
+      "date": "2026-12-20",
+      "total_score": 38.1,
+      "signal": "SELL",
+      "fundamental_score": 51.08,
+      "sentiment_score": 34.05,
+      "technical_score": 18.4,
+      "macro_score": 42.13
+    },
     {
       "date": "2026-12-13",
       "total_score": 56.42,
@@ -303958,6 +306955,15 @@
   ],
   "NTRS": [
     {
+      "date": "2026-12-20",
+      "total_score": 48.84,
+      "signal": "HOLD",
+      "fundamental_score": 54.16,
+      "sentiment_score": 50.0,
+      "technical_score": 7.77,
+      "macro_score": 77.91
+    },
+    {
       "date": "2026-12-13",
       "total_score": 42.23,
       "signal": "HOLD",
@@ -305222,6 +308228,15 @@
   ],
   "WTW": [
     {
+      "date": "2026-12-20",
+      "total_score": 53.1,
+      "signal": "HOLD",
+      "fundamental_score": 27.03,
+      "sentiment_score": 50.0,
+      "technical_score": 74.03,
+      "macro_score": 79.14
+    },
+    {
       "date": "2026-12-13",
       "total_score": 46.51,
       "signal": "HOLD",
@@ -305853,6 +308868,15 @@
     }
   ],
   "ES": [
+    {
+      "date": "2026-12-20",
+      "total_score": 50.98,
+      "signal": "HOLD",
+      "fundamental_score": 61.39,
+      "sentiment_score": 33.51,
+      "technical_score": 61.76,
+      "macro_score": 41.92
+    },
     {
       "date": "2026-12-13",
       "total_score": 58.32,
@@ -306486,6 +309510,15 @@
   ],
   "EIX": [
     {
+      "date": "2026-12-20",
+      "total_score": 32.28,
+      "signal": "SELL",
+      "fundamental_score": 28.03,
+      "sentiment_score": 30.54,
+      "technical_score": 36.81,
+      "macro_score": 41.1
+    },
+    {
       "date": "2026-12-13",
       "total_score": 49.38,
       "signal": "HOLD",
@@ -307118,6 +310151,15 @@
   ],
   "PHM": [
     {
+      "date": "2026-12-20",
+      "total_score": 62.79,
+      "signal": "HOLD",
+      "fundamental_score": 90.05,
+      "sentiment_score": 25.14,
+      "technical_score": 46.01,
+      "macro_score": 73.42
+    },
+    {
       "date": "2026-12-13",
       "total_score": 60.52,
       "signal": "HOLD",
@@ -307731,6 +310773,15 @@
     }
   ],
   "DXCM": [
+    {
+      "date": "2026-12-20",
+      "total_score": 32.4,
+      "signal": "SELL",
+      "fundamental_score": 5.42,
+      "sentiment_score": 38.11,
+      "technical_score": 52.35,
+      "macro_score": 56.24
+    },
     {
       "date": "2026-12-13",
       "total_score": 35.92,
@@ -308996,6 +312047,15 @@
   ],
   "JBL": [
     {
+      "date": "2026-12-20",
+      "total_score": 23.62,
+      "signal": "SELL",
+      "fundamental_score": 17.36,
+      "sentiment_score": 41.89,
+      "technical_score": 36.2,
+      "macro_score": 5.52
+    },
+    {
       "date": "2026-12-13",
       "total_score": 35.98,
       "signal": "SELL",
@@ -309627,6 +312687,15 @@
     }
   ],
   "SW": [
+    {
+      "date": "2026-12-20",
+      "total_score": 53.14,
+      "signal": "HOLD",
+      "fundamental_score": 77.4,
+      "sentiment_score": 22.97,
+      "technical_score": 27.2,
+      "macro_score": 71.78
+    },
     {
       "date": "2026-12-13",
       "total_score": 45.79,
@@ -311524,6 +314593,15 @@
   ],
   "RDDT": [
     {
+      "date": "2026-12-20",
+      "total_score": 14.52,
+      "signal": "SELL",
+      "fundamental_score": 1.18,
+      "sentiment_score": 24.86,
+      "technical_score": 0.0,
+      "macro_score": 49.49
+    },
+    {
       "date": "2026-12-13",
       "total_score": 8.56,
       "signal": "SELL",
@@ -312788,6 +315866,15 @@
   ],
   "WRB": [
     {
+      "date": "2026-12-20",
+      "total_score": 78.39,
+      "signal": "BUY",
+      "fundamental_score": 93.49,
+      "sentiment_score": 50.0,
+      "technical_score": 79.14,
+      "macro_score": 76.48
+    },
+    {
       "date": "2026-12-13",
       "total_score": 66.33,
       "signal": "HOLD",
@@ -313419,6 +316506,15 @@
     }
   ],
   "LUV": [
+    {
+      "date": "2026-12-20",
+      "total_score": 34.38,
+      "signal": "SELL",
+      "fundamental_score": 58.59,
+      "sentiment_score": 24.59,
+      "technical_score": 20.65,
+      "macro_score": 21.06
+    },
     {
       "date": "2026-12-13",
       "total_score": 59.6,
@@ -316580,6 +319676,15 @@
   ],
   "RF": [
     {
+      "date": "2026-12-20",
+      "total_score": 49.12,
+      "signal": "HOLD",
+      "fundamental_score": 42.86,
+      "sentiment_score": 50.0,
+      "technical_score": 33.74,
+      "macro_score": 73.01
+    },
+    {
       "date": "2026-12-13",
       "total_score": 28.72,
       "signal": "SELL",
@@ -317202,6 +320307,15 @@
     }
   ],
   "EXPE": [
+    {
+      "date": "2026-12-20",
+      "total_score": 34.0,
+      "signal": "SELL",
+      "fundamental_score": 17.72,
+      "sentiment_score": 36.22,
+      "technical_score": 19.43,
+      "macro_score": 77.51
+    },
     {
       "date": "2026-12-13",
       "total_score": 34.09,
@@ -317835,6 +320949,15 @@
   ],
   "AWK": [
     {
+      "date": "2026-12-20",
+      "total_score": 55.07,
+      "signal": "HOLD",
+      "fundamental_score": 52.8,
+      "sentiment_score": 40.27,
+      "technical_score": 86.5,
+      "macro_score": 42.94
+    },
+    {
       "date": "2026-12-13",
       "total_score": 70.66,
       "signal": "BUY",
@@ -318467,6 +321590,15 @@
   ],
   "STZ": [
     {
+      "date": "2026-12-20",
+      "total_score": 58.54,
+      "signal": "HOLD",
+      "fundamental_score": 83.09,
+      "sentiment_score": 28.11,
+      "technical_score": 33.54,
+      "macro_score": 74.44
+    },
+    {
       "date": "2026-12-13",
       "total_score": 57.98,
       "signal": "HOLD",
@@ -319098,6 +322230,15 @@
     }
   ],
   "IP": [
+    {
+      "date": "2026-12-20",
+      "total_score": 52.95,
+      "signal": "HOLD",
+      "fundamental_score": 88.25,
+      "sentiment_score": 14.59,
+      "technical_score": 20.86,
+      "macro_score": 68.71
+    },
     {
       "date": "2026-12-13",
       "total_score": 43.46,
@@ -320354,6 +323495,15 @@
   ],
   "GIS": [
     {
+      "date": "2026-12-20",
+      "total_score": 59.15,
+      "signal": "HOLD",
+      "fundamental_score": 97.83,
+      "sentiment_score": 15.95,
+      "technical_score": 30.47,
+      "macro_score": 69.73
+    },
+    {
       "date": "2026-12-13",
       "total_score": 58.68,
       "signal": "HOLD",
@@ -320967,6 +324117,15 @@
     }
   ],
   "DLTR": [
+    {
+      "date": "2026-12-20",
+      "total_score": 72.17,
+      "signal": "BUY",
+      "fundamental_score": 76.85,
+      "sentiment_score": 37.03,
+      "technical_score": 94.07,
+      "macro_score": 77.71
+    },
     {
       "date": "2026-12-13",
       "total_score": 63.36,
@@ -321600,6 +324759,15 @@
   ],
   "SYF": [
     {
+      "date": "2026-12-20",
+      "total_score": 55.14,
+      "signal": "HOLD",
+      "fundamental_score": 66.27,
+      "sentiment_score": 50.0,
+      "technical_score": 22.7,
+      "macro_score": 71.37
+    },
+    {
       "date": "2026-12-13",
       "total_score": 42.2,
       "signal": "HOLD",
@@ -322231,6 +325399,15 @@
     }
   ],
   "WSM": [
+    {
+      "date": "2026-12-20",
+      "total_score": 48.86,
+      "signal": "HOLD",
+      "fundamental_score": 55.33,
+      "sentiment_score": 25.68,
+      "technical_score": 40.29,
+      "macro_score": 73.82
+    },
     {
       "date": "2026-12-13",
       "total_score": 43.45,
@@ -324128,6 +327305,15 @@
   ],
   "CINF": [
     {
+      "date": "2026-12-20",
+      "total_score": 49.44,
+      "signal": "HOLD",
+      "fundamental_score": 17.9,
+      "sentiment_score": 50.0,
+      "technical_score": 75.05,
+      "macro_score": 76.89
+    },
+    {
       "date": "2026-12-13",
       "total_score": 32.96,
       "signal": "SELL",
@@ -324759,6 +327945,15 @@
     }
   ],
   "VRSK": [
+    {
+      "date": "2026-12-20",
+      "total_score": 40.13,
+      "signal": "HOLD",
+      "fundamental_score": 31.83,
+      "sentiment_score": 34.59,
+      "technical_score": 80.57,
+      "macro_score": 22.49
+    },
     {
       "date": "2026-12-13",
       "total_score": 54.83,
@@ -329935,6 +333130,15 @@
   ],
   "EXE": [
     {
+      "date": "2026-12-20",
+      "total_score": 38.48,
+      "signal": "SELL",
+      "fundamental_score": 52.26,
+      "sentiment_score": 50.0,
+      "technical_score": 6.75,
+      "macro_score": 33.54
+    },
+    {
       "date": "2026-12-13",
       "total_score": 42.02,
       "signal": "HOLD",
@@ -331822,6 +335026,15 @@
   ],
   "CASY": [
     {
+      "date": "2026-12-20",
+      "total_score": 53.02,
+      "signal": "HOLD",
+      "fundamental_score": 56.24,
+      "sentiment_score": 37.57,
+      "technical_score": 39.06,
+      "macro_score": 78.12
+    },
+    {
       "date": "2026-12-13",
       "total_score": 47.89,
       "signal": "HOLD",
@@ -332453,6 +335666,15 @@
     }
   ],
   "DRI": [
+    {
+      "date": "2026-12-20",
+      "total_score": 64.06,
+      "signal": "HOLD",
+      "fundamental_score": 60.49,
+      "sentiment_score": 35.68,
+      "technical_score": 86.91,
+      "macro_score": 77.1
+    },
     {
       "date": "2026-12-13",
       "total_score": 54.8,
@@ -334964,6 +338186,15 @@
   ],
   "FIS": [
     {
+      "date": "2026-12-20",
+      "total_score": 24.56,
+      "signal": "SELL",
+      "fundamental_score": 66.18,
+      "sentiment_score": 9.46,
+      "technical_score": 0.61,
+      "macro_score": 0.61
+    },
+    {
       "date": "2026-12-13",
       "total_score": 42.57,
       "signal": "HOLD",
@@ -335913,6 +339144,15 @@
   ],
   "STE": [
     {
+      "date": "2026-12-20",
+      "total_score": 40.35,
+      "signal": "HOLD",
+      "fundamental_score": 23.78,
+      "sentiment_score": 30.0,
+      "technical_score": 68.1,
+      "macro_score": 55.83
+    },
+    {
       "date": "2026-12-13",
       "total_score": 45.32,
       "signal": "HOLD",
@@ -336545,6 +339785,15 @@
   ],
   "CHD": [
     {
+      "date": "2026-12-20",
+      "total_score": 66.41,
+      "signal": "HOLD",
+      "fundamental_score": 76.31,
+      "sentiment_score": 32.16,
+      "technical_score": 75.87,
+      "macro_score": 75.87
+    },
+    {
       "date": "2026-12-13",
       "total_score": 61.23,
       "signal": "HOLD",
@@ -337167,6 +340416,15 @@
     }
   ],
   "FSLR": [
+    {
+      "date": "2026-12-20",
+      "total_score": 5,
+      "signal": "SELL",
+      "fundamental_score": 2.62,
+      "sentiment_score": 16.22,
+      "technical_score": 1.64,
+      "macro_score": 1.43
+    },
     {
       "date": "2026-12-13",
       "total_score": 23.95,
@@ -338432,6 +341690,15 @@
   ],
   "FOX": [
     {
+      "date": "2026-12-20",
+      "total_score": 59.96,
+      "signal": "HOLD",
+      "fundamental_score": 67.81,
+      "sentiment_score": 31.62,
+      "technical_score": 87.12,
+      "macro_score": 49.9
+    },
+    {
       "date": "2026-12-13",
       "total_score": 47.21,
       "signal": "HOLD",
@@ -339696,6 +342963,15 @@
   ],
   "FOXA": [
     {
+      "date": "2026-12-20",
+      "total_score": 64.42,
+      "signal": "HOLD",
+      "fundamental_score": 67.18,
+      "sentiment_score": 48.11,
+      "technical_score": 87.93,
+      "macro_score": 50.51
+    },
+    {
       "date": "2026-12-13",
       "total_score": 50.4,
       "signal": "HOLD",
@@ -340327,6 +343603,15 @@
     }
   ],
   "KEY": [
+    {
+      "date": "2026-12-20",
+      "total_score": 34.95,
+      "signal": "SELL",
+      "fundamental_score": 42.77,
+      "sentiment_score": 3.24,
+      "technical_score": 27.61,
+      "macro_score": 71.17
+    },
     {
       "date": "2026-12-13",
       "total_score": 19.18,
@@ -341304,6 +344589,15 @@
   ],
   "CPAY": [
     {
+      "date": "2026-12-20",
+      "total_score": 35.91,
+      "signal": "SELL",
+      "fundamental_score": 17.54,
+      "sentiment_score": 39.73,
+      "technical_score": 96.73,
+      "macro_score": 5.11
+    },
+    {
       "date": "2026-12-13",
       "total_score": 53.5,
       "signal": "HOLD",
@@ -341936,6 +345230,15 @@
   ],
   "FLEX": [
     {
+      "date": "2026-12-20",
+      "total_score": 48.7,
+      "signal": "HOLD",
+      "fundamental_score": 85.99,
+      "sentiment_score": 42.7,
+      "technical_score": 32.72,
+      "macro_score": 5.73
+    },
+    {
       "date": "2026-12-13",
       "total_score": 60.36,
       "signal": "HOLD",
@@ -342567,6 +345870,15 @@
     }
   ],
   "BG": [
+    {
+      "date": "2026-12-20",
+      "total_score": 43.63,
+      "signal": "HOLD",
+      "fundamental_score": 69.17,
+      "sentiment_score": 17.57,
+      "technical_score": 5.32,
+      "macro_score": 70.14
+    },
     {
       "date": "2026-12-13",
       "total_score": 41.02,
@@ -343562,6 +346874,15 @@
   ],
   "EFX": [
     {
+      "date": "2026-12-20",
+      "total_score": 31.41,
+      "signal": "SELL",
+      "fundamental_score": 50.72,
+      "sentiment_score": 22.16,
+      "technical_score": 23.93,
+      "macro_score": 20.65
+    },
+    {
       "date": "2026-12-13",
       "total_score": 55.46,
       "signal": "HOLD",
@@ -344193,6 +347514,15 @@
     }
   ],
   "CMS": [
+    {
+      "date": "2026-12-20",
+      "total_score": 35.19,
+      "signal": "SELL",
+      "fundamental_score": 52.17,
+      "sentiment_score": 26.49,
+      "technical_score": 13.7,
+      "macro_score": 40.7
+    },
     {
       "date": "2026-12-13",
       "total_score": 58.06,
@@ -344826,6 +348156,15 @@
   ],
   "LH": [
     {
+      "date": "2026-12-20",
+      "total_score": 54.2,
+      "signal": "HOLD",
+      "fundamental_score": 35.08,
+      "sentiment_score": 41.35,
+      "technical_score": 98.16,
+      "macro_score": 56.85
+    },
+    {
       "date": "2026-12-13",
       "total_score": 55.48,
       "signal": "HOLD",
@@ -345457,6 +348796,15 @@
     }
   ],
   "Q": [
+    {
+      "date": "2026-12-20",
+      "total_score": 31.36,
+      "signal": "SELL",
+      "fundamental_score": 50.99,
+      "sentiment_score": 30.27,
+      "technical_score": 30.06,
+      "macro_score": 3.68
+    },
     {
       "date": "2026-12-13",
       "total_score": 49.32,
@@ -346090,6 +349438,15 @@
   ],
   "BRO": [
     {
+      "date": "2026-12-20",
+      "total_score": 52.43,
+      "signal": "HOLD",
+      "fundamental_score": 32.82,
+      "sentiment_score": 50.0,
+      "technical_score": 64.83,
+      "macro_score": 75.05
+    },
+    {
       "date": "2026-12-13",
       "total_score": 42.19,
       "signal": "HOLD",
@@ -346721,6 +350078,15 @@
     }
   ],
   "DOW": [
+    {
+      "date": "2026-12-20",
+      "total_score": 53.71,
+      "signal": "HOLD",
+      "fundamental_score": 87.7,
+      "sentiment_score": 1.35,
+      "technical_score": 39.88,
+      "macro_score": 70.76
+    },
     {
       "date": "2026-12-13",
       "total_score": 41.64,
@@ -347354,6 +350720,15 @@
   ],
   "AMCR": [
     {
+      "date": "2026-12-20",
+      "total_score": 54.68,
+      "signal": "HOLD",
+      "fundamental_score": 64.65,
+      "sentiment_score": 21.08,
+      "technical_score": 59.92,
+      "macro_score": 70.96
+    },
+    {
       "date": "2026-12-13",
       "total_score": 48.35,
       "signal": "HOLD",
@@ -347986,6 +351361,15 @@
   ],
   "DGX": [
     {
+      "date": "2026-12-20",
+      "total_score": 59.75,
+      "signal": "HOLD",
+      "fundamental_score": 52.35,
+      "sentiment_score": 39.19,
+      "technical_score": 97.14,
+      "macro_score": 56.44
+    },
+    {
       "date": "2026-12-13",
       "total_score": 60.86,
       "signal": "HOLD",
@@ -348617,6 +352001,15 @@
     }
   ],
   "VLTO": [
+    {
+      "date": "2026-12-20",
+      "total_score": 42.33,
+      "signal": "HOLD",
+      "fundamental_score": 38.07,
+      "sentiment_score": 36.76,
+      "technical_score": 77.1,
+      "macro_score": 22.7
+    },
     {
       "date": "2026-12-13",
       "total_score": 58.13,
@@ -351146,6 +354539,15 @@
   ],
   "LDOS": [
     {
+      "date": "2026-12-20",
+      "total_score": 43.63,
+      "signal": "HOLD",
+      "fundamental_score": 62.12,
+      "sentiment_score": 18.11,
+      "technical_score": 85.28,
+      "macro_score": 1.84
+    },
+    {
       "date": "2026-12-13",
       "total_score": 54.9,
       "signal": "HOLD",
@@ -351778,6 +355180,15 @@
   ],
   "TSN": [
     {
+      "date": "2026-12-20",
+      "total_score": 72.36,
+      "signal": "BUY",
+      "fundamental_score": 97.11,
+      "sentiment_score": 26.22,
+      "technical_score": 76.69,
+      "macro_score": 74.03
+    },
+    {
       "date": "2026-12-13",
       "total_score": 62.49,
       "signal": "HOLD",
@@ -352400,6 +355811,15 @@
     }
   ],
   "L": [
+    {
+      "date": "2026-12-20",
+      "total_score": 63.07,
+      "signal": "HOLD",
+      "fundamental_score": 78.57,
+      "sentiment_score": 50.0,
+      "technical_score": 36.61,
+      "macro_score": 73.21
+    },
     {
       "date": "2026-12-13",
       "total_score": 43.46,
@@ -353637,6 +357057,15 @@
     }
   ],
   "RL": [
+    {
+      "date": "2026-12-20",
+      "total_score": 40.15,
+      "signal": "HOLD",
+      "fundamental_score": 14.83,
+      "sentiment_score": 28.38,
+      "technical_score": 66.05,
+      "macro_score": 74.64
+    },
     {
       "date": "2026-12-13",
       "total_score": 36.27,
@@ -355869,6 +359298,15 @@
   ],
   "PKG": [
     {
+      "date": "2026-12-20",
+      "total_score": 57.28,
+      "signal": "HOLD",
+      "fundamental_score": 68.63,
+      "sentiment_score": 23.51,
+      "technical_score": 60.53,
+      "macro_score": 72.6
+    },
+    {
       "date": "2026-12-13",
       "total_score": 51.88,
       "signal": "HOLD",
@@ -356500,6 +359938,15 @@
     }
   ],
   "HUM": [
+    {
+      "date": "2026-12-20",
+      "total_score": 82.09,
+      "signal": "BUY",
+      "fundamental_score": 97.38,
+      "sentiment_score": 58.65,
+      "technical_score": 96.52,
+      "macro_score": 58.9
+    },
     {
       "date": "2026-12-13",
       "total_score": 78.1,
@@ -360275,6 +363722,15 @@
   ],
   "NI": [
     {
+      "date": "2026-12-20",
+      "total_score": 41.93,
+      "signal": "HOLD",
+      "fundamental_score": 57.96,
+      "sentiment_score": 24.05,
+      "technical_score": 38.45,
+      "macro_score": 40.49
+    },
+    {
       "date": "2026-12-13",
       "total_score": 62.43,
       "signal": "HOLD",
@@ -362171,6 +365627,15 @@
   ],
   "OMC": [
     {
+      "date": "2026-12-20",
+      "total_score": 59.15,
+      "signal": "HOLD",
+      "fundamental_score": 76.94,
+      "sentiment_score": 29.19,
+      "technical_score": 70.55,
+      "macro_score": 49.69
+    },
+    {
       "date": "2026-12-13",
       "total_score": 56.83,
       "signal": "HOLD",
@@ -363434,6 +366899,15 @@
     }
   ],
   "SBAC": [
+    {
+      "date": "2026-12-20",
+      "total_score": 55.69,
+      "signal": "HOLD",
+      "fundamental_score": 63.65,
+      "sentiment_score": 50.0,
+      "technical_score": 60.94,
+      "macro_score": 40.29
+    },
     {
       "date": "2026-12-13",
       "total_score": 52.75,
@@ -364699,6 +368173,15 @@
   ],
   "NVR": [
     {
+      "date": "2026-12-20",
+      "total_score": 45.84,
+      "signal": "HOLD",
+      "fundamental_score": 72.15,
+      "sentiment_score": 10.27,
+      "technical_score": 22.9,
+      "macro_score": 66.87
+    },
+    {
       "date": "2026-12-13",
       "total_score": 34.94,
       "signal": "SELL",
@@ -365963,6 +369446,15 @@
   ],
   "IFF": [
     {
+      "date": "2026-12-20",
+      "total_score": 64.3,
+      "signal": "HOLD",
+      "fundamental_score": 98.55,
+      "sentiment_score": 22.7,
+      "technical_score": 43.15,
+      "macro_score": 71.57
+    },
+    {
       "date": "2026-12-13",
       "total_score": 64.85,
       "signal": "HOLD",
@@ -367217,6 +370709,15 @@
     }
   ],
   "JBHT": [
+    {
+      "date": "2026-12-20",
+      "total_score": 38.62,
+      "signal": "SELL",
+      "fundamental_score": 75.41,
+      "sentiment_score": 24.32,
+      "technical_score": 11.66,
+      "macro_score": 20.86
+    },
     {
       "date": "2026-12-13",
       "total_score": 54.41,
@@ -369114,6 +372615,15 @@
   ],
   "DD": [
     {
+      "date": "2026-12-20",
+      "total_score": 61.12,
+      "signal": "HOLD",
+      "fundamental_score": 66.37,
+      "sentiment_score": 23.78,
+      "technical_score": 82.0,
+      "macro_score": 72.8
+    },
+    {
       "date": "2026-12-13",
       "total_score": 57.65,
       "signal": "HOLD",
@@ -370368,6 +373878,15 @@
     }
   ],
   "CHRW": [
+    {
+      "date": "2026-12-20",
+      "total_score": 44.77,
+      "signal": "HOLD",
+      "fundamental_score": 91.68,
+      "sentiment_score": 17.3,
+      "technical_score": 22.29,
+      "macro_score": 19.43
+    },
     {
       "date": "2026-12-13",
       "total_score": 61.31,
@@ -372888,6 +376407,15 @@
   ],
   "TROW": [
     {
+      "date": "2026-12-20",
+      "total_score": 44.14,
+      "signal": "HOLD",
+      "fundamental_score": 22.6,
+      "sentiment_score": 50.0,
+      "technical_score": 46.63,
+      "macro_score": 72.19
+    },
+    {
       "date": "2026-12-13",
       "total_score": 26.14,
       "signal": "SELL",
@@ -373520,6 +377048,15 @@
   ],
   "GPC": [
     {
+      "date": "2026-12-20",
+      "total_score": 53.35,
+      "signal": "HOLD",
+      "fundamental_score": 86.26,
+      "sentiment_score": 15.41,
+      "technical_score": 24.74,
+      "macro_score": 69.12
+    },
+    {
       "date": "2026-12-13",
       "total_score": 54.32,
       "signal": "HOLD",
@@ -374151,6 +377688,15 @@
     }
   ],
   "NTAP": [
+    {
+      "date": "2026-12-20",
+      "total_score": 47.27,
+      "signal": "HOLD",
+      "fundamental_score": 41.32,
+      "sentiment_score": 47.3,
+      "technical_score": 97.75,
+      "macro_score": 6.34
+    },
     {
       "date": "2026-12-13",
       "total_score": 57.94,
@@ -376048,6 +379594,15 @@
   ],
   "VRSN": [
     {
+      "date": "2026-12-20",
+      "total_score": 49.79,
+      "signal": "HOLD",
+      "fundamental_score": 58.14,
+      "sentiment_score": 38.65,
+      "technical_score": 92.43,
+      "macro_score": 4.91
+    },
+    {
       "date": "2026-12-13",
       "total_score": 69.72,
       "signal": "HOLD",
@@ -376679,6 +380234,15 @@
     }
   ],
   "BR": [
+    {
+      "date": "2026-12-20",
+      "total_score": 31.26,
+      "signal": "SELL",
+      "fundamental_score": 19.35,
+      "sentiment_score": 26.76,
+      "technical_score": 89.78,
+      "macro_score": 3.27
+    },
     {
       "date": "2026-12-13",
       "total_score": 46.87,
@@ -378567,6 +382131,15 @@
   ],
   "INCY": [
     {
+      "date": "2026-12-20",
+      "total_score": 29.16,
+      "signal": "SELL",
+      "fundamental_score": 1.9,
+      "sentiment_score": 29.73,
+      "technical_score": 54.4,
+      "macro_score": 55.62
+    },
+    {
       "date": "2026-12-13",
       "total_score": 35.11,
       "signal": "SELL",
@@ -379198,6 +382771,15 @@
     }
   ],
   "SNA": [
+    {
+      "date": "2026-12-20",
+      "total_score": 28.43,
+      "signal": "SELL",
+      "fundamental_score": 41.23,
+      "sentiment_score": 19.19,
+      "technical_score": 30.88,
+      "macro_score": 20.04
+    },
     {
       "date": "2026-12-13",
       "total_score": 40.41,
@@ -380463,6 +384045,15 @@
   ],
   "CNC": [
     {
+      "date": "2026-12-20",
+      "total_score": 65.29,
+      "signal": "HOLD",
+      "fundamental_score": 89.6,
+      "sentiment_score": 41.08,
+      "technical_score": 55.42,
+      "macro_score": 56.65
+    },
+    {
       "date": "2026-12-13",
       "total_score": 66.53,
       "signal": "HOLD",
@@ -381095,6 +384686,15 @@
   ],
   "EXPD": [
     {
+      "date": "2026-12-20",
+      "total_score": 58.58,
+      "signal": "HOLD",
+      "fundamental_score": 81.1,
+      "sentiment_score": 31.35,
+      "technical_score": 85.69,
+      "macro_score": 21.88
+    },
+    {
       "date": "2026-12-13",
       "total_score": 73.79,
       "signal": "BUY",
@@ -381726,6 +385326,15 @@
     }
   ],
   "LII": [
+    {
+      "date": "2026-12-20",
+      "total_score": 36.35,
+      "signal": "SELL",
+      "fundamental_score": 86.44,
+      "sentiment_score": 8.38,
+      "technical_score": 4.5,
+      "macro_score": 18.0
+    },
     {
       "date": "2026-12-13",
       "total_score": 54.3,
@@ -382990,6 +386599,15 @@
     }
   ],
   "PFG": [
+    {
+      "date": "2026-12-20",
+      "total_score": 52.73,
+      "signal": "HOLD",
+      "fundamental_score": 48.46,
+      "sentiment_score": 50.0,
+      "technical_score": 41.51,
+      "macro_score": 72.39
+    },
     {
       "date": "2026-12-13",
       "total_score": 39.31,
@@ -388942,6 +392560,15 @@
   ],
   "WY": [
     {
+      "date": "2026-12-20",
+      "total_score": 56.21,
+      "signal": "HOLD",
+      "fundamental_score": 99.28,
+      "sentiment_score": 50.0,
+      "technical_score": 2.86,
+      "macro_score": 38.45
+    },
+    {
       "date": "2026-12-13",
       "total_score": 64.29,
       "signal": "HOLD",
@@ -390196,6 +393823,15 @@
     }
   ],
   "MKC": [
+    {
+      "date": "2026-12-20",
+      "total_score": 46.61,
+      "signal": "HOLD",
+      "fundamental_score": 80.47,
+      "sentiment_score": 10.0,
+      "technical_score": 12.47,
+      "macro_score": 66.67
+    },
     {
       "date": "2026-12-13",
       "total_score": 51.33,
@@ -391461,6 +395097,15 @@
   ],
   "GPN": [
     {
+      "date": "2026-12-20",
+      "total_score": 30.62,
+      "signal": "SELL",
+      "fundamental_score": 27.31,
+      "sentiment_score": 28.92,
+      "technical_score": 51.74,
+      "macro_score": 21.68
+    },
+    {
       "date": "2026-12-13",
       "total_score": 46.2,
       "signal": "HOLD",
@@ -392716,6 +396361,15 @@
   ],
   "ZBH": [
     {
+      "date": "2026-12-20",
+      "total_score": 49.1,
+      "signal": "HOLD",
+      "fundamental_score": 53.62,
+      "sentiment_score": 22.43,
+      "technical_score": 67.08,
+      "macro_score": 55.21
+    },
+    {
       "date": "2026-12-13",
       "total_score": 56.07,
       "signal": "HOLD",
@@ -393348,6 +397002,15 @@
   ],
   "CSGP": [
     {
+      "date": "2026-12-20",
+      "total_score": 46.61,
+      "signal": "HOLD",
+      "fundamental_score": 72.69,
+      "sentiment_score": 50.0,
+      "technical_score": 4.91,
+      "macro_score": 37.83
+    },
+    {
       "date": "2026-12-13",
       "total_score": 54.57,
       "signal": "HOLD",
@@ -393979,6 +397642,15 @@
     }
   ],
   "EVRG": [
+    {
+      "date": "2026-12-20",
+      "total_score": 58.05,
+      "signal": "HOLD",
+      "fundamental_score": 91.77,
+      "sentiment_score": 21.62,
+      "technical_score": 58.49,
+      "macro_score": 40.08
+    },
     {
       "date": "2026-12-13",
       "total_score": 76.74,
@@ -399009,6 +402681,15 @@
   ],
   "PTC": [
     {
+      "date": "2026-12-20",
+      "total_score": 25.83,
+      "signal": "SELL",
+      "fundamental_score": 2.08,
+      "sentiment_score": 25.95,
+      "technical_score": 95.71,
+      "macro_score": 3.07
+    },
+    {
       "date": "2026-12-13",
       "total_score": 47.38,
       "signal": "HOLD",
@@ -400273,6 +403954,15 @@
   ],
   "LYB": [
     {
+      "date": "2026-12-20",
+      "total_score": 55.13,
+      "signal": "HOLD",
+      "fundamental_score": 86.62,
+      "sentiment_score": 13.78,
+      "technical_score": 35.38,
+      "macro_score": 68.3
+    },
+    {
       "date": "2026-12-13",
       "total_score": 52.71,
       "signal": "HOLD",
@@ -400895,6 +404585,15 @@
     }
   ],
   "SN": [
+    {
+      "date": "2026-12-20",
+      "total_score": 52.12,
+      "signal": "HOLD",
+      "fundamental_score": 11.84,
+      "sentiment_score": 45.95,
+      "technical_score": 99.8,
+      "macro_score": 80.37
+    },
     {
       "date": "2026-12-13",
       "total_score": 42.73,
@@ -404409,6 +408108,15 @@
   ],
   "BALL": [
     {
+      "date": "2026-12-20",
+      "total_score": 54.96,
+      "signal": "HOLD",
+      "fundamental_score": 58.32,
+      "sentiment_score": 16.76,
+      "technical_score": 78.73,
+      "macro_score": 69.94
+    },
+    {
       "date": "2026-12-13",
       "total_score": 48.43,
       "signal": "HOLD",
@@ -405041,6 +408749,15 @@
   ],
   "LNT": [
     {
+      "date": "2026-12-20",
+      "total_score": 45.36,
+      "signal": "HOLD",
+      "fundamental_score": 61.57,
+      "sentiment_score": 20.0,
+      "technical_score": 54.19,
+      "macro_score": 39.67
+    },
+    {
       "date": "2026-12-13",
       "total_score": 61.44,
       "signal": "HOLD",
@@ -405672,6 +409389,15 @@
     }
   ],
   "SMCI": [
+    {
+      "date": "2026-12-20",
+      "total_score": 40.68,
+      "signal": "HOLD",
+      "fundamental_score": 97.29,
+      "sentiment_score": 18.65,
+      "technical_score": 9.0,
+      "macro_score": 2.04
+    },
     {
       "date": "2026-12-13",
       "total_score": 56.95,
@@ -407551,6 +411277,15 @@
   ],
   "VTRS": [
     {
+      "date": "2026-12-20",
+      "total_score": 67.45,
+      "signal": "HOLD",
+      "fundamental_score": 85.53,
+      "sentiment_score": 27.57,
+      "technical_score": 90.8,
+      "macro_score": 55.42
+    },
+    {
       "date": "2026-12-13",
       "total_score": 68.7,
       "signal": "HOLD",
@@ -409150,6 +412885,15 @@
   ],
   "FTV": [
     {
+      "date": "2026-12-20",
+      "total_score": 52.22,
+      "signal": "HOLD",
+      "fundamental_score": 91.23,
+      "sentiment_score": 21.89,
+      "technical_score": 68.92,
+      "macro_score": 2.86
+    },
+    {
       "date": "2026-12-13",
       "total_score": 73.8,
       "signal": "BUY",
@@ -410414,6 +414158,15 @@
   ],
   "WST": [
     {
+      "date": "2026-12-20",
+      "total_score": 45.39,
+      "signal": "HOLD",
+      "fundamental_score": 35.71,
+      "sentiment_score": 33.24,
+      "technical_score": 66.67,
+      "macro_score": 56.03
+    },
+    {
       "date": "2026-12-13",
       "total_score": 45.59,
       "signal": "HOLD",
@@ -411045,6 +414798,15 @@
     }
   ],
   "HPQ": [
+    {
+      "date": "2026-12-20",
+      "total_score": 52.01,
+      "signal": "HOLD",
+      "fundamental_score": 75.5,
+      "sentiment_score": 34.32,
+      "technical_score": 78.53,
+      "macro_score": 4.29
+    },
     {
       "date": "2026-12-13",
       "total_score": 67.91,
@@ -412282,6 +416044,15 @@
     }
   ],
   "ILMN": [
+    {
+      "date": "2026-12-20",
+      "total_score": 74.46,
+      "signal": "BUY",
+      "fundamental_score": 86.35,
+      "sentiment_score": 45.41,
+      "technical_score": 97.55,
+      "macro_score": 57.87
+    },
     {
       "date": "2026-12-13",
       "total_score": 68.2,
@@ -419028,6 +422799,15 @@
   ],
   "ESS": [
     {
+      "date": "2026-12-20",
+      "total_score": 40.12,
+      "signal": "HOLD",
+      "fundamental_score": 33.54,
+      "sentiment_score": 50.0,
+      "technical_score": 40.9,
+      "macro_score": 39.88
+    },
+    {
       "date": "2026-12-13",
       "total_score": 41.88,
       "signal": "HOLD",
@@ -419659,6 +423439,15 @@
     }
   ],
   "TWLO": [
+    {
+      "date": "2026-12-20",
+      "total_score": 35.48,
+      "signal": "SELL",
+      "fundamental_score": 68.08,
+      "sentiment_score": 32.43,
+      "technical_score": 16.36,
+      "macro_score": 4.09
+    },
     {
       "date": "2026-12-13",
       "total_score": 58.23,
@@ -421999,6 +425788,15 @@
   ],
   "TXT": [
     {
+      "date": "2026-12-20",
+      "total_score": 13.92,
+      "signal": "SELL",
+      "fundamental_score": 22.06,
+      "sentiment_score": 11.62,
+      "technical_score": 7.36,
+      "macro_score": 18.4
+    },
+    {
       "date": "2026-12-13",
       "total_score": 34.25,
       "signal": "SELL",
@@ -423263,6 +427061,15 @@
   ],
   "TKO": [
     {
+      "date": "2026-12-20",
+      "total_score": 62.97,
+      "signal": "HOLD",
+      "fundamental_score": 62.03,
+      "sentiment_score": 50.0,
+      "technical_score": 87.32,
+      "macro_score": 50.92
+    },
+    {
       "date": "2026-12-13",
       "total_score": 45.1,
       "signal": "HOLD",
@@ -424526,6 +428333,15 @@
     }
   ],
   "DECK": [
+    {
+      "date": "2026-12-20",
+      "total_score": 20.75,
+      "signal": "SELL",
+      "fundamental_score": 20.52,
+      "sentiment_score": 6.22,
+      "technical_score": 1.84,
+      "macro_score": 65.44
+    },
     {
       "date": "2026-12-13",
       "total_score": 10.49,
@@ -426731,6 +430547,15 @@
   ],
   "NDSN": [
     {
+      "date": "2026-12-20",
+      "total_score": 36.86,
+      "signal": "SELL",
+      "fundamental_score": 36.44,
+      "sentiment_score": 20.27,
+      "technical_score": 77.3,
+      "macro_score": 20.25
+    },
+    {
       "date": "2026-12-13",
       "total_score": 53.3,
       "signal": "HOLD",
@@ -427363,6 +431188,15 @@
   ],
   "CDW": [
     {
+      "date": "2026-12-20",
+      "total_score": 56.97,
+      "signal": "HOLD",
+      "fundamental_score": 82.01,
+      "sentiment_score": 28.65,
+      "technical_score": 98.36,
+      "macro_score": 3.48
+    },
+    {
       "date": "2026-12-13",
       "total_score": 73.07,
       "signal": "BUY",
@@ -427985,6 +431819,15 @@
     }
   ],
   "PNR": [
+    {
+      "date": "2026-12-20",
+      "total_score": 27.73,
+      "signal": "SELL",
+      "fundamental_score": 47.92,
+      "sentiment_score": 7.03,
+      "technical_score": 33.33,
+      "macro_score": 17.79
+    },
     {
       "date": "2026-12-13",
       "total_score": 39.69,
@@ -429801,6 +433644,15 @@
   ],
   "INVH": [
     {
+      "date": "2026-12-20",
+      "total_score": 39.25,
+      "signal": "SELL",
+      "fundamental_score": 46.75,
+      "sentiment_score": 50.0,
+      "technical_score": 14.52,
+      "macro_score": 39.06
+    },
+    {
       "date": "2026-12-13",
       "total_score": 47.66,
       "signal": "HOLD",
@@ -430432,6 +434284,15 @@
     }
   ],
   "MRNA": [
+    {
+      "date": "2026-12-20",
+      "total_score": 80.46,
+      "signal": "BUY",
+      "fundamental_score": 77.03,
+      "sentiment_score": 77.57,
+      "technical_score": 98.77,
+      "macro_score": 60.94
+    },
     {
       "date": "2026-12-13",
       "total_score": 78.99,
@@ -431065,6 +434926,15 @@
   ],
   "COO": [
     {
+      "date": "2026-12-20",
+      "total_score": 42.16,
+      "signal": "HOLD",
+      "fundamental_score": 79.66,
+      "sentiment_score": 7.84,
+      "technical_score": 8.18,
+      "macro_score": 54.19
+    },
+    {
       "date": "2026-12-13",
       "total_score": 48.32,
       "signal": "HOLD",
@@ -431678,6 +435548,15 @@
     }
   ],
   "HII": [
+    {
+      "date": "2026-12-20",
+      "total_score": 25.79,
+      "signal": "SELL",
+      "fundamental_score": 37.43,
+      "sentiment_score": 9.19,
+      "technical_score": 39.47,
+      "macro_score": 18.2
+    },
     {
       "date": "2026-12-13",
       "total_score": 33.73,
@@ -432310,6 +436189,15 @@
     }
   ],
   "MAA": [
+    {
+      "date": "2026-12-20",
+      "total_score": 57.28,
+      "signal": "HOLD",
+      "fundamental_score": 93.4,
+      "sentiment_score": 50.0,
+      "technical_score": 18.0,
+      "macro_score": 38.65
+    },
     {
       "date": "2026-12-13",
       "total_score": 59.15,
@@ -436103,6 +439991,15 @@
   ],
   "AKAM": [
     {
+      "date": "2026-12-20",
+      "total_score": 18.88,
+      "signal": "SELL",
+      "fundamental_score": 21.97,
+      "sentiment_score": 18.92,
+      "technical_score": 37.83,
+      "macro_score": 2.25
+    },
+    {
       "date": "2026-12-13",
       "total_score": 35.18,
       "signal": "SELL",
@@ -438631,6 +442528,15 @@
   ],
   "IEX": [
     {
+      "date": "2026-12-20",
+      "total_score": 38.87,
+      "signal": "SELL",
+      "fundamental_score": 52.53,
+      "sentiment_score": 18.38,
+      "technical_score": 61.35,
+      "macro_score": 19.84
+    },
+    {
       "date": "2026-12-13",
       "total_score": 53.34,
       "signal": "HOLD",
@@ -439262,6 +443168,15 @@
     }
   ],
   "TRMB": [
+    {
+      "date": "2026-12-20",
+      "total_score": 15.85,
+      "signal": "SELL",
+      "fundamental_score": 30.92,
+      "sentiment_score": 10.54,
+      "technical_score": 19.84,
+      "macro_score": 0.82
+    },
     {
       "date": "2026-12-13",
       "total_score": 35.23,
@@ -442369,6 +446284,15 @@
   ],
   "J": [
     {
+      "date": "2026-12-20",
+      "total_score": 44.48,
+      "signal": "HOLD",
+      "fundamental_score": 67.27,
+      "sentiment_score": 17.84,
+      "technical_score": 62.78,
+      "macro_score": 19.63
+    },
+    {
       "date": "2026-12-13",
       "total_score": 61.27,
       "signal": "HOLD",
@@ -444265,6 +448189,15 @@
   ],
   "FFIV": [
     {
+      "date": "2026-12-20",
+      "total_score": 27.87,
+      "signal": "SELL",
+      "fundamental_score": 20.34,
+      "sentiment_score": 31.89,
+      "technical_score": 65.03,
+      "macro_score": 3.89
+    },
+    {
       "date": "2026-12-13",
       "total_score": 45.92,
       "signal": "HOLD",
@@ -446125,6 +450058,15 @@
   ],
   "MAS": [
     {
+      "date": "2026-12-20",
+      "total_score": 48.85,
+      "signal": "HOLD",
+      "fundamental_score": 67.45,
+      "sentiment_score": 13.24,
+      "technical_score": 89.37,
+      "macro_score": 19.02
+    },
+    {
       "date": "2026-12-13",
       "total_score": 61.58,
       "signal": "HOLD",
@@ -447173,6 +451115,15 @@
   ],
   "OKTA": [
     {
+      "date": "2026-12-20",
+      "total_score": 40.84,
+      "signal": "HOLD",
+      "fundamental_score": 21.43,
+      "sentiment_score": 49.19,
+      "technical_score": 99.39,
+      "macro_score": 6.95
+    },
+    {
       "date": "2026-12-13",
       "total_score": 58.57,
       "signal": "HOLD",
@@ -447804,6 +451755,15 @@
     }
   ],
   "ALLE": [
+    {
+      "date": "2026-12-20",
+      "total_score": 30.77,
+      "signal": "SELL",
+      "fundamental_score": 27.49,
+      "sentiment_score": 14.32,
+      "technical_score": 72.8,
+      "macro_score": 19.22
+    },
     {
       "date": "2026-12-13",
       "total_score": 48.22,
@@ -450713,6 +454673,15 @@
   ],
   "KIM": [
     {
+      "date": "2026-12-20",
+      "total_score": 58.4,
+      "signal": "HOLD",
+      "fundamental_score": 68.72,
+      "sentiment_score": 50.0,
+      "technical_score": 65.85,
+      "macro_score": 39.26
+    },
+    {
       "date": "2026-12-13",
       "total_score": 61.16,
       "signal": "HOLD",
@@ -451335,6 +455304,15 @@
     }
   ],
   "CLX": [
+    {
+      "date": "2026-12-20",
+      "total_score": 66.06,
+      "signal": "HOLD",
+      "fundamental_score": 93.13,
+      "sentiment_score": 11.08,
+      "technical_score": 79.75,
+      "macro_score": 67.28
+    },
     {
       "date": "2026-12-13",
       "total_score": 62.35,
@@ -452572,6 +456550,15 @@
     }
   ],
   "CF": [
+    {
+      "date": "2026-12-20",
+      "total_score": 22.62,
+      "signal": "SELL",
+      "fundamental_score": 8.14,
+      "sentiment_score": 15.68,
+      "technical_score": 16.56,
+      "macro_score": 69.33
+    },
     {
       "date": "2026-12-13",
       "total_score": 20.98,
@@ -455436,6 +459423,15 @@
   ],
   "AVY": [
     {
+      "date": "2026-12-20",
+      "total_score": 60.17,
+      "signal": "HOLD",
+      "fundamental_score": 77.49,
+      "sentiment_score": 10.81,
+      "technical_score": 79.96,
+      "macro_score": 67.08
+    },
+    {
       "date": "2026-12-13",
       "total_score": 50.45,
       "signal": "HOLD",
@@ -457910,6 +461906,15 @@
   ],
   "UHS": [
     {
+      "date": "2026-12-20",
+      "total_score": 36.56,
+      "signal": "SELL",
+      "fundamental_score": 28.48,
+      "sentiment_score": 7.57,
+      "technical_score": 71.98,
+      "macro_score": 53.99
+    },
+    {
       "date": "2026-12-13",
       "total_score": 31.81,
       "signal": "SELL",
@@ -459707,6 +463712,15 @@
   ],
   "GEN": [
     {
+      "date": "2026-12-20",
+      "total_score": 28.14,
+      "signal": "SELL",
+      "fundamental_score": 25.86,
+      "sentiment_score": 2.16,
+      "technical_score": 95.3,
+      "macro_score": 2.45
+    },
+    {
       "date": "2026-12-13",
       "total_score": 44.53,
       "signal": "HOLD",
@@ -460952,6 +464966,15 @@
     }
   ],
   "ERIE": [
+    {
+      "date": "2026-12-20",
+      "total_score": 51.11,
+      "signal": "HOLD",
+      "fundamental_score": 26.13,
+      "sentiment_score": 50.0,
+      "technical_score": 77.91,
+      "macro_score": 67.48
+    },
     {
       "date": "2026-12-13",
       "total_score": 32.24,
@@ -464745,6 +468768,15 @@
   ],
   "NWS": [
     {
+      "date": "2026-12-20",
+      "total_score": 47.96,
+      "signal": "HOLD",
+      "fundamental_score": 84.27,
+      "sentiment_score": 15.14,
+      "technical_score": 23.11,
+      "macro_score": 49.28
+    },
+    {
       "date": "2026-12-13",
       "total_score": 46.55,
       "signal": "HOLD",
@@ -466640,6 +470672,15 @@
     }
   ],
   "HAS": [
+    {
+      "date": "2026-12-20",
+      "total_score": 59.17,
+      "signal": "HOLD",
+      "fundamental_score": 79.48,
+      "sentiment_score": 0.81,
+      "technical_score": 82.41,
+      "macro_score": 68.92
+    },
     {
       "date": "2026-12-13",
       "total_score": 50.71,
@@ -468537,6 +472578,15 @@
   ],
   "UDR": [
     {
+      "date": "2026-12-20",
+      "total_score": 53.93,
+      "signal": "HOLD",
+      "fundamental_score": 58.68,
+      "sentiment_score": 50.0,
+      "technical_score": 63.6,
+      "macro_score": 38.04
+    },
+    {
       "date": "2026-12-13",
       "total_score": 54.49,
       "signal": "HOLD",
@@ -469801,6 +473851,15 @@
   ],
   "REG": [
     {
+      "date": "2026-12-20",
+      "total_score": 43.78,
+      "signal": "HOLD",
+      "fundamental_score": 56.69,
+      "sentiment_score": 50.0,
+      "technical_score": 19.22,
+      "macro_score": 38.24
+    },
+    {
       "date": "2026-12-13",
       "total_score": 46.97,
       "signal": "HOLD",
@@ -471038,6 +475097,15 @@
   ],
   "EG": [
     {
+      "date": "2026-12-20",
+      "total_score": 81.29,
+      "signal": "BUY",
+      "fundamental_score": 99.19,
+      "sentiment_score": 50.0,
+      "technical_score": 91.41,
+      "macro_score": 67.89
+    },
+    {
       "date": "2026-12-13",
       "total_score": 60.86,
       "signal": "HOLD",
@@ -471670,6 +475738,15 @@
   ],
   "SWK": [
     {
+      "date": "2026-12-20",
+      "total_score": 53.08,
+      "signal": "HOLD",
+      "fundamental_score": 97.47,
+      "sentiment_score": 12.97,
+      "technical_score": 57.26,
+      "macro_score": 18.81
+    },
+    {
       "date": "2026-12-13",
       "total_score": 68.62,
       "signal": "HOLD",
@@ -472301,6 +476378,15 @@
     }
   ],
   "BEN": [
+    {
+      "date": "2026-12-20",
+      "total_score": 54.13,
+      "signal": "HOLD",
+      "fundamental_score": 34.0,
+      "sentiment_score": 50.0,
+      "technical_score": 76.28,
+      "macro_score": 69.53
+    },
     {
       "date": "2026-12-13",
       "total_score": 34.04,
@@ -474767,6 +478853,15 @@
   ],
   "BF-B": [
     {
+      "date": "2026-12-20",
+      "total_score": 51.25,
+      "signal": "HOLD",
+      "fundamental_score": 74.77,
+      "sentiment_score": 9.73,
+      "technical_score": 44.79,
+      "macro_score": 66.46
+    },
+    {
       "date": "2026-12-13",
       "total_score": 55.56,
       "signal": "HOLD",
@@ -475399,6 +479494,15 @@
   ],
   "HST": [
     {
+      "date": "2026-12-20",
+      "total_score": 57.16,
+      "signal": "HOLD",
+      "fundamental_score": 71.43,
+      "sentiment_score": 50.0,
+      "technical_score": 55.01,
+      "macro_score": 39.47
+    },
+    {
       "date": "2026-12-13",
       "total_score": 65.53,
       "signal": "HOLD",
@@ -476012,6 +480116,15 @@
     }
   ],
   "BBY": [
+    {
+      "date": "2026-12-20",
+      "total_score": 67.0,
+      "signal": "HOLD",
+      "fundamental_score": 94.67,
+      "sentiment_score": 23.24,
+      "technical_score": 61.55,
+      "macro_score": 71.98
+    },
     {
       "date": "2026-12-13",
       "total_score": 61.48,
@@ -480383,6 +484496,15 @@
   ],
   "ALGN": [
     {
+      "date": "2026-12-20",
+      "total_score": 47.13,
+      "signal": "HOLD",
+      "fundamental_score": 81.37,
+      "sentiment_score": 6.76,
+      "technical_score": 30.27,
+      "macro_score": 53.78
+    },
+    {
       "date": "2026-12-13",
       "total_score": 41.53,
       "signal": "HOLD",
@@ -482631,6 +486753,15 @@
     }
   ],
   "ZBRA": [
+    {
+      "date": "2026-12-20",
+      "total_score": 42.38,
+      "signal": "HOLD",
+      "fundamental_score": 71.97,
+      "sentiment_score": 14.86,
+      "technical_score": 66.87,
+      "macro_score": 1.23
+    },
     {
       "date": "2026-12-13",
       "total_score": 61.43,
@@ -488763,6 +492894,15 @@
   ],
   "NWSA": [
     {
+      "date": "2026-12-20",
+      "total_score": 48.62,
+      "signal": "HOLD",
+      "fundamental_score": 84.18,
+      "sentiment_score": 12.7,
+      "technical_score": 29.65,
+      "macro_score": 49.08
+    },
+    {
       "date": "2026-12-13",
       "total_score": 45.13,
       "signal": "HOLD",
@@ -490641,6 +494781,15 @@
   ],
   "GNRC": [
     {
+      "date": "2026-12-20",
+      "total_score": 55.23,
+      "signal": "HOLD",
+      "fundamental_score": 96.84,
+      "sentiment_score": 12.43,
+      "technical_score": 69.33,
+      "macro_score": 18.61
+    },
+    {
       "date": "2026-12-13",
       "total_score": 60.53,
       "signal": "HOLD",
@@ -492428,6 +496577,15 @@
     }
   ],
   "TYL": [
+    {
+      "date": "2026-12-20",
+      "total_score": 33.58,
+      "signal": "SELL",
+      "fundamental_score": 38.52,
+      "sentiment_score": 16.49,
+      "technical_score": 81.6,
+      "macro_score": 1.64
+    },
     {
       "date": "2026-12-13",
       "total_score": 55.21,
@@ -494822,6 +498980,15 @@
   ],
   "SOLV": [
     {
+      "date": "2026-12-20",
+      "total_score": 43.95,
+      "signal": "HOLD",
+      "fundamental_score": 38.43,
+      "sentiment_score": 13.51,
+      "technical_score": 81.19,
+      "macro_score": 54.6
+    },
+    {
       "date": "2026-12-13",
       "total_score": 40.01,
       "signal": "HOLD",
@@ -495453,6 +499620,15 @@
     }
   ],
   "HRL": [
+    {
+      "date": "2026-12-20",
+      "total_score": 42.02,
+      "signal": "HOLD",
+      "fundamental_score": 63.92,
+      "sentiment_score": 5.95,
+      "technical_score": 26.38,
+      "macro_score": 65.24
+    },
     {
       "date": "2026-12-13",
       "total_score": 44.79,
@@ -500900,6 +505076,15 @@
     }
   ],
   "DPZ": [
+    {
+      "date": "2026-12-20",
+      "total_score": 47.14,
+      "signal": "HOLD",
+      "fundamental_score": 56.6,
+      "sentiment_score": 8.92,
+      "technical_score": 58.69,
+      "macro_score": 66.05
+    },
     {
       "date": "2026-12-13",
       "total_score": 40.54,
@@ -510668,6 +514853,15 @@
   ],
   "GDDY": [
     {
+      "date": "2026-12-20",
+      "total_score": 19.12,
+      "signal": "SELL",
+      "fundamental_score": 20.16,
+      "sentiment_score": 8.11,
+      "technical_score": 57.46,
+      "macro_score": 0.41
+    },
+    {
       "date": "2026-12-13",
       "total_score": 39.42,
       "signal": "SELL",
@@ -516358,6 +520552,15 @@
   ],
   "PNW": [
     {
+      "date": "2026-12-20",
+      "total_score": 47.81,
+      "signal": "HOLD",
+      "fundamental_score": 94.12,
+      "sentiment_score": 8.65,
+      "technical_score": 24.95,
+      "macro_score": 37.63
+    },
+    {
       "date": "2026-12-13",
       "total_score": 72.44,
       "signal": "BUY",
@@ -518751,6 +522954,15 @@
   ],
   "IVZ": [
     {
+      "date": "2026-12-20",
+      "total_score": 45.94,
+      "signal": "HOLD",
+      "fundamental_score": 42.5,
+      "sentiment_score": 50.0,
+      "technical_score": 26.18,
+      "macro_score": 66.26
+    },
+    {
       "date": "2026-12-13",
       "total_score": 29.7,
       "signal": "SELL",
@@ -519382,6 +523594,15 @@
     }
   ],
   "SJM": [
+    {
+      "date": "2026-12-20",
+      "total_score": 58.12,
+      "signal": "HOLD",
+      "fundamental_score": 84.09,
+      "sentiment_score": 11.89,
+      "technical_score": 56.85,
+      "macro_score": 67.69
+    },
     {
       "date": "2026-12-13",
       "total_score": 60.53,
@@ -521668,6 +525889,15 @@
   ],
   "GL": [
     {
+      "date": "2026-12-20",
+      "total_score": 41.88,
+      "signal": "HOLD",
+      "fundamental_score": 28.12,
+      "sentiment_score": 50.0,
+      "technical_score": 32.92,
+      "macro_score": 65.64
+    },
+    {
       "date": "2026-12-13",
       "total_score": 15.96,
       "signal": "SELL",
@@ -522670,6 +526900,15 @@
     }
   ],
   "DOC": [
+    {
+      "date": "2026-12-20",
+      "total_score": 54.31,
+      "signal": "HOLD",
+      "fundamental_score": 55.52,
+      "sentiment_score": 50.0,
+      "technical_score": 70.14,
+      "macro_score": 38.85
+    },
     {
       "date": "2026-12-13",
       "total_score": 57.2,
@@ -527432,6 +531671,15 @@
   ],
   "IT": [
     {
+      "date": "2026-12-20",
+      "total_score": 34.83,
+      "signal": "SELL",
+      "fundamental_score": 76.22,
+      "sentiment_score": 0.54,
+      "technical_score": 45.4,
+      "macro_score": 0.2
+    },
+    {
       "date": "2026-12-13",
       "total_score": 54.14,
       "signal": "HOLD",
@@ -530820,6 +535068,15 @@
     }
   ],
   "JKHY": [
+    {
+      "date": "2026-12-20",
+      "total_score": 18.92,
+      "signal": "SELL",
+      "fundamental_score": 21.25,
+      "sentiment_score": 7.3,
+      "technical_score": 56.03,
+      "macro_score": 0.0
+    },
     {
       "date": "2026-12-13",
       "total_score": 31.63,
@@ -536992,6 +541249,15 @@
   ],
   "RVTY": [
     {
+      "date": "2026-12-20",
+      "total_score": 55.11,
+      "signal": "HOLD",
+      "fundamental_score": 54.34,
+      "sentiment_score": 19.46,
+      "technical_score": 97.96,
+      "macro_score": 55.01
+    },
+    {
       "date": "2026-12-13",
       "total_score": 52.66,
       "signal": "HOLD",
@@ -541391,6 +545657,15 @@
   ],
   "AIZ": [
     {
+      "date": "2026-12-20",
+      "total_score": 55.2,
+      "signal": "HOLD",
+      "fundamental_score": 29.48,
+      "sentiment_score": 50.0,
+      "technical_score": 90.59,
+      "macro_score": 68.1
+    },
+    {
       "date": "2026-12-13",
       "total_score": 33.57,
       "signal": "SELL",
@@ -544462,6 +548737,15 @@
     }
   ],
   "BXP": [
+    {
+      "date": "2026-12-20",
+      "total_score": 54.14,
+      "signal": "HOLD",
+      "fundamental_score": 59.86,
+      "sentiment_score": 50.0,
+      "technical_score": 63.19,
+      "macro_score": 37.42
+    },
     {
       "date": "2026-12-13",
       "total_score": 56.92,
@@ -561581,6 +565865,15 @@
   ],
   "BAX": [
     {
+      "date": "2026-12-20",
+      "total_score": 58.94,
+      "signal": "HOLD",
+      "fundamental_score": 82.46,
+      "sentiment_score": 11.35,
+      "technical_score": 77.51,
+      "macro_score": 54.4
+    },
+    {
       "date": "2026-12-13",
       "total_score": 60.89,
       "signal": "HOLD",
@@ -564927,6 +569220,15 @@
   ],
   "APA": [
     {
+      "date": "2026-12-20",
+      "total_score": 41.99,
+      "signal": "HOLD",
+      "fundamental_score": 25.59,
+      "sentiment_score": 50.0,
+      "technical_score": 70.35,
+      "macro_score": 33.13
+    },
+    {
       "date": "2026-12-13",
       "total_score": 34.38,
       "signal": "SELL",
@@ -567833,6 +572135,15 @@
     }
   ],
   "DVA": [
+    {
+      "date": "2026-12-20",
+      "total_score": 28.97,
+      "signal": "SELL",
+      "fundamental_score": 41.59,
+      "sentiment_score": 6.49,
+      "technical_score": 15.13,
+      "macro_score": 53.58
+    },
     {
       "date": "2026-12-13",
       "total_score": 28.95,
@@ -570753,6 +575064,15 @@
   ],
   "P": [
     {
+      "date": "2026-12-20",
+      "total_score": 56.21,
+      "signal": "HOLD",
+      "fundamental_score": 63.29,
+      "sentiment_score": 53.78,
+      "technical_score": 92.02,
+      "macro_score": 7.57
+    },
+    {
       "date": "2026-12-13",
       "total_score": 71.11,
       "signal": "BUY",
@@ -573134,6 +577454,15 @@
     }
   ],
   "SWKS": [
+    {
+      "date": "2026-12-20",
+      "total_score": 48.33,
+      "signal": "HOLD",
+      "fundamental_score": 89.96,
+      "sentiment_score": 21.35,
+      "technical_score": 53.78,
+      "macro_score": 2.66
+    },
     {
       "date": "2026-12-13",
       "total_score": 69.38,
@@ -575889,6 +580218,15 @@
   ],
   "BNY": [
     {
+      "date": "2026-12-20",
+      "total_score": 43.15,
+      "signal": "HOLD",
+      "fundamental_score": 19.71,
+      "sentiment_score": 50.0,
+      "technical_score": 27.4,
+      "macro_score": 91.82
+    },
+    {
       "date": "2026-12-13",
       "total_score": 42.21,
       "signal": "HOLD",
@@ -577309,6 +581647,15 @@
     }
   ],
   "FDXF": [
+    {
+      "date": "2026-12-20",
+      "total_score": 26.79,
+      "signal": "SELL",
+      "fundamental_score": 43.58,
+      "sentiment_score": 20.54,
+      "technical_score": 16.97,
+      "macro_score": 20.45
+    },
     {
       "date": "2026-12-13",
       "total_score": 43.64,
@@ -579547,6 +583894,15 @@
   ],
   "ECHO": [
     {
+      "date": "2026-12-20",
+      "total_score": 56.19,
+      "signal": "HOLD",
+      "fundamental_score": 92.31,
+      "sentiment_score": 38.92,
+      "technical_score": 17.18,
+      "macro_score": 50.1
+    },
+    {
       "date": "2026-12-13",
       "total_score": 54.32,
       "signal": "HOLD",
@@ -580295,6 +584651,15 @@
   ],
   "CRL": [
     {
+      "date": "2026-12-20",
+      "total_score": 63.86,
+      "signal": "HOLD",
+      "fundamental_score": 79.11,
+      "sentiment_score": 17.03,
+      "technical_score": 98.98,
+      "macro_score": 54.81
+    },
+    {
       "date": "2026-12-13",
       "total_score": 63.93,
       "signal": "HOLD",
@@ -580595,6 +584960,15 @@
     }
   ],
   "HONA": [
+    {
+      "date": "2026-12-20",
+      "total_score": 39.73,
+      "signal": "SELL",
+      "fundamental_score": 44.67,
+      "sentiment_score": 59.46,
+      "technical_score": 22.09,
+      "macro_score": 25.56
+    },
     {
       "date": "2026-12-13",
       "total_score": 54.31,
@@ -583149,6 +587523,15 @@
   ],
   "FDS": [
     {
+      "date": "2026-12-20",
+      "total_score": 52.97,
+      "signal": "HOLD",
+      "fundamental_score": 39.87,
+      "sentiment_score": 50.0,
+      "technical_score": 64.21,
+      "macro_score": 65.85
+    },
+    {
       "date": "2026-12-13",
       "total_score": 31.47,
       "signal": "SELL",
@@ -583774,6 +588157,15 @@
   ],
   "VMRK": [
     {
+      "date": "2026-12-20",
+      "total_score": 48.49,
+      "signal": "HOLD",
+      "fundamental_score": 34.63,
+      "sentiment_score": 50.0,
+      "technical_score": 72.39,
+      "macro_score": 45.81
+    },
+    {
       "date": "2026-12-13",
       "total_score": 42.93,
       "signal": "HOLD",
@@ -584303,6 +588695,15 @@
   ],
   "VYLR": [
     {
+      "date": "2026-12-20",
+      "total_score": 62.44,
+      "signal": "HOLD",
+      "fundamental_score": 81.19,
+      "sentiment_score": 50.0,
+      "technical_score": 18.61,
+      "macro_score": 83.64
+    },
+    {
       "date": "2026-12-13",
       "total_score": 55.04,
       "signal": "HOLD",
@@ -584394,6 +588795,15 @@
     }
   ],
   "SKYD": [
+    {
+      "date": "2026-12-20",
+      "total_score": 58.7,
+      "signal": "HOLD",
+      "fundamental_score": 98.19,
+      "sentiment_score": 51.08,
+      "technical_score": 2.45,
+      "macro_score": 51.12
+    },
     {
       "date": "2026-12-13",
       "total_score": 49.5,
