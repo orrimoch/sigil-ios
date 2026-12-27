@@ -1,4 +1,158 @@
 {
-  "updated_at": "2026-12-20T01:45:20.150925",
-  "indicators": {}
+  "updated_at": "2026-12-27T02:17:50.979103",
+  "indicators": {
+    "fed_funds_rate": {
+      "series_id": "FEDFUNDS",
+      "value": 3.88,
+      "previous": 3.88,
+      "change": 0.0,
+      "change_percent": 0.0,
+      "date": "2026-11-01",
+      "fetched_at": "2026-12-27T02:17:16.510986"
+    },
+    "treasury_10y": {
+      "series_id": "DGS10",
+      "value": 5.02,
+      "previous": 5.02,
+      "change": 0.0,
+      "change_percent": 0.0,
+      "date": "2026-12-22",
+      "fetched_at": "2026-12-27T02:17:18.799722"
+    },
+    "treasury_2y": {
+      "series_id": "DGS2",
+      "value": 4.85,
+      "previous": 4.86,
+      "change": -0.01,
+      "change_percent": -0.21,
+      "date": "2026-12-22",
+      "fetched_at": "2026-12-27T02:17:20.782817"
+    },
+    "cpi_yoy": {
+      "series_id": "CPIAUCSL",
+      "value": 337.196,
+      "previous": 337.476,
+      "change": -0.28,
+      "change_percent": -0.08,
+      "date": "2026-11-01",
+      "fetched_at": "2026-12-27T02:17:22.133520"
+    },
+    "core_pce": {
+      "series_id": "PCEPILFE",
+      "value": 131.71,
+      "previous": 131.387,
+      "change": 0.323,
+      "change_percent": 0.25,
+      "date": "2026-11-01",
+      "fetched_at": "2026-12-27T02:17:24.587914"
+    },
+    "unemployment_rate": {
+      "series_id": "UNRATE",
+      "value": 4.0,
+      "previous": 4.1,
+      "change": -0.1,
+      "change_percent": -2.44,
+      "date": "2026-11-01",
+      "fetched_at": "2026-12-27T02:17:25.890375"
+    },
+    "nonfarm_payrolls": {
+      "series_id": "PAYEMS",
+      "value": 159209.0,
+      "previous": 159215.0,
+      "change": -6.0,
+      "change_percent": -0.0,
+      "date": "2026-11-01",
+      "fetched_at": "2026-12-27T02:17:29.238374"
+    },
+    "initial_claims": {
+      "series_id": "ICSA",
+      "value": 181000.0,
+      "previous": 181000.0,
+      "change": 0.0,
+      "change_percent": 0.0,
+      "date": "2026-12-19",
+      "fetched_at": "2026-12-27T02:17:32.523057"
+    },
+    "gdp": {
+      "series_id": "GDP",
+      "value": 33067.806,
+      "previous": 32563.03,
+      "change": 504.776,
+      "change_percent": 1.55,
+      "date": "2026-07-01",
+      "fetched_at": "2026-12-27T02:17:34.846962"
+    },
+    "gdp_growth": {
+      "series_id": "A191RL1Q225SBEA",
+      "value": 4.3,
+      "previous": 2.2,
+      "change": 2.1,
+      "change_percent": 95.45,
+      "date": "2026-07-01",
+      "fetched_at": "2026-12-27T02:17:36.296266"
+    },
+    "industrial_production": {
+      "series_id": "INDPRO",
+      "value": 102.2902,
+      "previous": 102.4152,
+      "change": -0.125,
+      "change_percent": -0.12,
+      "date": "2026-11-01",
+      "fetched_at": "2026-12-27T02:17:37.633426"
+    },
+    "consumer_sentiment": {
+      "series_id": "UMCSENT",
+      "value": 51.5,
+      "previous": 48.0,
+      "change": 3.5,
+      "change_percent": 7.29,
+      "date": "2026-11-01",
+      "fetched_at": "2026-12-27T02:17:38.985359"
+    },
+    "retail_sales": {
+      "series_id": "RSXFS",
+      "value": 654679.0,
+      "previous": 655392.0,
+      "change": -713.0,
+      "change_percent": -0.11,
+      "date": "2026-11-01",
+      "fetched_at": "2026-12-27T02:17:40.498629"
+    },
+    "housing_starts": {
+      "series_id": "HOUST",
+      "value": 1191.0,
+      "previous": 1282.0,
+      "change": -91.0,
+      "change_percent": -7.1,
+      "date": "2026-11-01",
+      "fetched_at": "2026-12-27T02:17:43.899275"
+    },
+    "existing_home_sales": {
+      "series_id": "EXHOSLUSM495S",
+      "value": 3490000.0,
+      "previous": 3720000.0,
+      "change": -230000.0,
+      "change_percent": -6.18,
+      "date": "2026-11-01",
+      "fetched_at": "2026-12-27T02:17:47.225384"
+    },
+    "vix": {
+      "series_id": "VIXCLS",
+      "value": 15.68,
+      "previous": 17.35,
+      "change": -1.67,
+      "change_percent": -9.63,
+      "date": "2026-12-23",
+      "fetched_at": "2026-12-27T02:17:48.609640"
+    },
+    "sp500": {
+      "series_id": "SP500",
+      "value": 7378.44,
+      "previous": 7318.07,
+      "change": 60.37,
+      "change_percent": 0.82,
+      "date": "2026-12-23",
+      "fetched_at": "2026-12-27T02:17:50.978863"
+    }
+  }
 }
